@@ -1,0 +1,14 @@
+START F_fastpath repeat 0
+END F_fastpath repeat 0 returncode 0
+{'reference_condition': 'A_full_fp32', 'optimized_condition': 'F_fastpath', 'n_pairs': 5, 'matched_points_hash_identical': True, 'inlier_count_identical': True, 'pose_identical_atol_1e9': True, 'success_identical': True, 'error_identical_atol_1e9': True, 'all_development_pairs_identical': True, 'reference_repeat_predictions_identical': True, 'optimized_repeat_predictions_identical': True, 'scope': 'same model and precision; matched points only CPU transfer and one common outer MAGSAC; no GT input'}
+START F_fastpath repeat 0
+END F_fastpath repeat 0 returncode 0
+START F_fastpath repeat 1
+END F_fastpath repeat 1 returncode 0
+START F_fastpath repeat 2
+END F_fastpath repeat 2 returncode 0
+START F_fastpath repeat 3
+END F_fastpath repeat 3 returncode 0
+START F_fastpath repeat 4
+END F_fastpath repeat 4 returncode 0
+{'reference_condition': 'A_full_fp32', 'optimized_condition': 'F_fastpath', 'n_pairs': 100, 'matched_points_hash_identical': True, 'inlier_count_identical': True, 'pose_identical_atol_1e9': True, 'success_identical': True, 'error_identical_atol_1e9': True, 'all_development_pairs_identical': True, 'reference_repeat_predictions_identical': True, 'optimized_repeat_predictions_identical': True, 'scope': 'same model and precision; matched points only CPU transfer and one common outer MAGSAC; no GT input'}

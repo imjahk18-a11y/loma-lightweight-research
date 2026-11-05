@@ -1,0 +1,11 @@
+test_center_fallback_success_is_not_pose_success (test_analysis.AnalysisGuards.test_center_fallback_success_is_not_pose_success) ... ok
+test_geographic_neighbor_not_row_neighbor (test_analysis.AnalysisGuards.test_geographic_neighbor_not_row_neighbor) ... ok
+test_heading_wrapping (test_analysis.AnalysisGuards.test_heading_wrapping) ... ok
+test_inlier_guard (test_analysis.AnalysisGuards.test_inlier_guard) ... ok
+test_partition (test_analysis.AnalysisGuards.test_partition) ... ok
+test_strict_ten_meter_boundary (test_analysis.AnalysisGuards.test_strict_ten_meter_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

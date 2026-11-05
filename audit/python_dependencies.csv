@@ -1,0 +1,669 @@
+file,import,resolution
+phase10/scripts/analyze.py,csv,stdlib
+phase10/scripts/analyze.py,json,stdlib
+phase10/scripts/analyze.py,statistics,stdlib
+phase10/scripts/analyze.py,sys,stdlib
+phase10/scripts/analyze.py,collections,stdlib
+phase10/scripts/analyze.py,pathlib,stdlib
+phase10/scripts/analyze.py,numpy,numpy
+phase10/scripts/analyze.py,common,bundled local module
+phase10/scripts/analyze.py,analyze_settings,bundled local module
+phase10/scripts/check_unique100.py,csv,stdlib
+phase10/scripts/check_unique100.py,json,stdlib
+phase10/scripts/check_unique100.py,sys,stdlib
+phase10/scripts/check_unique100.py,collections,stdlib
+phase10/scripts/check_unique100.py,pathlib,stdlib
+phase10/scripts/check_unique100.py,common,bundled local module
+phase10/scripts/check_unique100.py,dataset,bundled local module
+phase10/scripts/controller.py,json,stdlib
+phase10/scripts/controller.py,subprocess,stdlib
+phase10/scripts/controller.py,sys,stdlib
+phase10/scripts/controller.py,time,stdlib
+phase10/scripts/controller.py,datetime,stdlib
+phase10/scripts/controller.py,pathlib,stdlib
+phase10/scripts/controller_repaired.py,json,stdlib
+phase10/scripts/controller_repaired.py,subprocess,stdlib
+phase10/scripts/controller_repaired.py,pathlib,stdlib
+phase10/scripts/controller_repaired.py,datetime,stdlib
+phase10/scripts/export_targets.py,os,stdlib
+phase10/scripts/export_targets.py,json,stdlib
+phase10/scripts/export_targets.py,sys,stdlib
+phase10/scripts/export_targets.py,pathlib,stdlib
+phase10/scripts/export_targets.py,types,stdlib
+phase10/scripts/export_targets.py,common,bundled local module
+phase10/scripts/export_targets.py,dataset,bundled local module
+phase10/scripts/export_targets.py,torch,torch
+phase10/scripts/export_targets.py,numpy,numpy
+phase10/scripts/export_targets.py,cv2,opencv-python
+phase10/scripts/export_targets.py,adapter,bundled local module
+phase10/scripts/export_targets.py,export_teacher_targets,bundled local module
+phase10/scripts/gates.py,csv,stdlib
+phase10/scripts/gates.py,json,stdlib
+phase10/scripts/gates.py,sys,stdlib
+phase10/scripts/gates.py,pathlib,stdlib
+phase10/scripts/gates.py,common,bundled local module
+phase10/scripts/infer.py,os,stdlib
+phase10/scripts/infer.py,argparse,stdlib
+phase10/scripts/infer.py,csv,stdlib
+phase10/scripts/infer.py,json,stdlib
+phase10/scripts/infer.py,sys,stdlib
+phase10/scripts/infer.py,time,stdlib
+phase10/scripts/infer.py,pathlib,stdlib
+phase10/scripts/infer.py,common,bundled local module
+phase10/scripts/infer.py,dataset,bundled local module
+phase10/scripts/infer.py,backend,bundled local module
+phase10/scripts/infer.py,run_settings,bundled local module
+phase10/scripts/infer.py,cv2,opencv-python
+phase10/scripts/infer.py,torch,torch
+phase10/scripts/infer.py,imatch.geometry,UNBUNDLED authorized team dependency
+phase10/scripts/preflight.py,json,stdlib
+phase10/scripts/preflight.py,subprocess,stdlib
+phase10/scripts/preflight.py,sys,stdlib
+phase10/scripts/preflight.py,pathlib,stdlib
+phase10/scripts/preflight.py,common,bundled local module
+phase10/scripts/preflight.py,benchmark,bundled local module
+phase10/scripts/preflight.py,torch,torch
+phase10/scripts/prepare_unique100.py,argparse,stdlib
+phase10/scripts/prepare_unique100.py,csv,stdlib
+phase10/scripts/prepare_unique100.py,hashlib,stdlib
+phase10/scripts/prepare_unique100.py,json,stdlib
+phase10/scripts/prepare_unique100.py,sys,stdlib
+phase10/scripts/prepare_unique100.py,collections,stdlib
+phase10/scripts/prepare_unique100.py,pathlib,stdlib
+phase10/scripts/prepare_unique100.py,common,bundled local module
+phase10/scripts/report.py,csv,stdlib
+phase10/scripts/report.py,json,stdlib
+phase10/scripts/report.py,statistics,stdlib
+phase10/scripts/report.py,pathlib,stdlib
+phase10/scripts/train_pilot.py,os,stdlib
+phase10/scripts/train_pilot.py,csv,stdlib
+phase10/scripts/train_pilot.py,json,stdlib
+phase10/scripts/train_pilot.py,random,stdlib
+phase10/scripts/train_pilot.py,sys,stdlib
+phase10/scripts/train_pilot.py,time,stdlib
+phase10/scripts/train_pilot.py,pathlib,stdlib
+phase10/scripts/train_pilot.py,types,stdlib
+phase10/scripts/train_pilot.py,common,bundled local module
+phase10/scripts/train_pilot.py,benchmark,bundled local module
+phase10/scripts/train_pilot.py,torch,torch
+phase10/scripts/train_pilot.py,numpy,numpy
+phase10/scripts/train_pilot.py,cv2,opencv-python
+phase10/scripts/train_pilot.py,adapter,bundled local module
+phase10/scripts/train_pilot.py,losses,bundled local module
+phase10/scripts/verify.py,os,stdlib
+phase10/scripts/verify.py,csv,stdlib
+phase10/scripts/verify.py,json,stdlib
+phase10/scripts/verify.py,sys,stdlib
+phase10/scripts/verify.py,pathlib,stdlib
+phase10/scripts/verify.py,common,bundled local module
+phase10/scripts/verify.py,torch,torch
+phase11/scripts/analyze.py,csv,stdlib
+phase11/scripts/analyze.py,json,stdlib
+phase11/scripts/analyze.py,sys,stdlib
+phase11/scripts/analyze.py,collections,stdlib
+phase11/scripts/analyze.py,pathlib,stdlib
+phase11/scripts/analyze.py,numpy,numpy
+phase11/scripts/analyze.py,scipy.stats,scipy
+phase11/scripts/analyze.py,common,bundled local module
+phase11/scripts/analyze.py,analyze_settings,bundled local module
+phase11/scripts/analyze.py,argparse,stdlib
+phase11/scripts/audit_targets.py,os,stdlib
+phase11/scripts/audit_targets.py,csv,stdlib
+phase11/scripts/audit_targets.py,json,stdlib
+phase11/scripts/audit_targets.py,sys,stdlib
+phase11/scripts/audit_targets.py,pathlib,stdlib
+phase11/scripts/audit_targets.py,numpy,numpy
+phase11/scripts/audit_targets.py,common,bundled local module
+phase11/scripts/audit_targets.py,dataset,bundled local module
+phase11/scripts/audit_targets.py,diagnostics,bundled local module
+phase11/scripts/audit_targets.py,torch,torch
+phase11/scripts/audit_targets.py,cv2,opencv-python
+phase11/scripts/continuous_contrasts.py,json,stdlib
+phase11/scripts/continuous_contrasts.py,sys,stdlib
+phase11/scripts/continuous_contrasts.py,pathlib,stdlib
+phase11/scripts/continuous_contrasts.py,numpy,numpy
+phase11/scripts/continuous_contrasts.py,scipy.stats,scipy
+phase11/scripts/continuous_contrasts.py,common,bundled local module
+phase11/scripts/continuous_contrasts.py,analyze_settings,bundled local module
+phase11/scripts/continuous_contrasts.py,analyze,bundled local module
+phase11/scripts/finalize_report.py,csv,stdlib
+phase11/scripts/finalize_report.py,json,stdlib
+phase11/scripts/finalize_report.py,sys,stdlib
+phase11/scripts/finalize_report.py,collections,stdlib
+phase11/scripts/finalize_report.py,pathlib,stdlib
+phase11/scripts/finalize_report.py,numpy,numpy
+phase11/scripts/finalize_report.py,common,bundled local module
+phase11/scripts/measure.py,os,stdlib
+phase11/scripts/measure.py,argparse,stdlib
+phase11/scripts/measure.py,csv,stdlib
+phase11/scripts/measure.py,json,stdlib
+phase11/scripts/measure.py,sys,stdlib
+phase11/scripts/measure.py,time,stdlib
+phase11/scripts/measure.py,pathlib,stdlib
+phase11/scripts/measure.py,common,bundled local module
+phase11/scripts/measure.py,dataset,bundled local module
+phase11/scripts/measure.py,backend,bundled local module
+phase11/scripts/measure.py,run_settings,bundled local module
+phase11/scripts/measure.py,cv2,opencv-python
+phase11/scripts/measure.py,torch,torch
+phase11/scripts/measure.py,imatch.geometry,UNBUNDLED authorized team dependency
+phase11/scripts/preflight.py,json,stdlib
+phase11/scripts/preflight.py,sys,stdlib
+phase11/scripts/preflight.py,pathlib,stdlib
+phase11/scripts/preflight.py,common,bundled local module
+phase11/scripts/preflight.py,csv,stdlib
+phase11/scripts/prepare_review.py,csv,stdlib
+phase11/scripts/prepare_review.py,json,stdlib
+phase11/scripts/prepare_review.py,sys,stdlib
+phase11/scripts/prepare_review.py,collections,stdlib
+phase11/scripts/prepare_review.py,pathlib,stdlib
+phase11/scripts/prepare_review.py,numpy,numpy
+phase11/scripts/prepare_review.py,common,bundled local module
+phase11/scripts/prepare_review.py,cv2,opencv-python
+phase11/scripts/target_student_eval.py,os,stdlib
+phase11/scripts/target_student_eval.py,json,stdlib
+phase11/scripts/target_student_eval.py,sys,stdlib
+phase11/scripts/target_student_eval.py,pathlib,stdlib
+phase11/scripts/target_student_eval.py,types,stdlib
+phase11/scripts/target_student_eval.py,common,bundled local module
+phase11/scripts/target_student_eval.py,benchmark,bundled local module
+phase11/scripts/target_student_eval.py,torch,torch
+phase11/scripts/target_student_eval.py,numpy,numpy
+phase11/scripts/target_student_eval.py,adapter,bundled local module
+phase11/scripts/target_student_eval.py,losses,bundled local module
+phase11/scripts/verify.py,ast,stdlib
+phase11/scripts/verify.py,json,stdlib
+phase11/scripts/verify.py,sys,stdlib
+phase11/scripts/verify.py,pathlib,stdlib
+phase11/scripts/verify.py,collections,stdlib
+phase11/scripts/verify.py,PIL,Pillow
+phase11/scripts/verify.py,common,bundled local module
+phase11/scripts/verify.py,analyze,bundled local module
+phase11/scripts/verify.py,analyze_settings,bundled local module
+phase12/scripts/analyze_reviews.py,argparse,stdlib
+phase12/scripts/analyze_reviews.py,collections,stdlib
+phase12/scripts/analyze_reviews.py,datetime,stdlib
+phase12/scripts/analyze_reviews.py,pathlib,stdlib
+phase12/scripts/analyze_reviews.py,json,stdlib
+phase12/scripts/analyze_reviews.py,math,stdlib
+phase12/scripts/analyze_reviews.py,numpy,numpy
+phase12/scripts/analyze_reviews.py,common,bundled local module
+phase12/scripts/common.py,csv,stdlib
+phase12/scripts/common.py,hashlib,stdlib
+phase12/scripts/common.py,json,stdlib
+phase12/scripts/common.py,pathlib,stdlib
+phase12/scripts/design.py,collections,stdlib
+phase12/scripts/design.py,json,stdlib
+phase12/scripts/design.py,common,bundled local module
+phase12/scripts/losses.py,math,stdlib
+phase12/scripts/losses.py,torch,torch
+phase12/scripts/prepare.py,os,stdlib
+phase12/scripts/prepare.py,json,stdlib
+phase12/scripts/prepare.py,collections,stdlib
+phase12/scripts/prepare.py,numpy,numpy
+phase12/scripts/prepare.py,common,bundled local module
+phase12/scripts/prepare.py,torch,torch
+phase12/scripts/prepare.py,cv2,opencv-python
+phase12/scripts/verify.py,ast,stdlib
+phase12/scripts/verify.py,json,stdlib
+phase12/scripts/verify.py,collections,stdlib
+phase12/scripts/verify.py,common,bundled local module
+phase12/tests/test_phase12.py,sys,stdlib
+phase12/tests/test_phase12.py,unittest,stdlib
+phase12/tests/test_phase12.py,pathlib,stdlib
+phase12/tests/test_phase12.py,math,stdlib
+phase12/tests/test_phase12.py,torch,torch
+phase12/tests/test_phase12.py,analyze_reviews,bundled local module
+phase12/tests/test_phase12.py,losses,bundled local module
+phase7/scripts/after_final.py,json,stdlib
+phase7/scripts/after_final.py,subprocess,stdlib
+phase7/scripts/after_final.py,sys,stdlib
+phase7/scripts/after_final.py,time,stdlib
+phase7/scripts/after_final.py,traceback,stdlib
+phase7/scripts/after_final.py,datetime,stdlib
+phase7/scripts/after_final.py,pathlib,stdlib
+phase7/scripts/analyze_cache.py,argparse,stdlib
+phase7/scripts/analyze_cache.py,json,stdlib
+phase7/scripts/analyze_cache.py,sys,stdlib
+phase7/scripts/analyze_cache.py,pathlib,stdlib
+phase7/scripts/analyze_cache.py,numpy,numpy
+phase7/scripts/analyze_cache.py,pandas,pandas
+phase7/scripts/analyze_cache.py,benchmark,bundled local module
+phase7/scripts/analyze_cache.py,map_reuse,bundled local module
+phase7/scripts/analyze_final.py,argparse,stdlib
+phase7/scripts/analyze_final.py,json,stdlib
+phase7/scripts/analyze_final.py,sys,stdlib
+phase7/scripts/analyze_final.py,pathlib,stdlib
+phase7/scripts/analyze_final.py,numpy,numpy
+phase7/scripts/analyze_final.py,pandas,pandas
+phase7/scripts/analyze_final.py,benchmark,bundled local module
+phase7/scripts/analyze_final.py,analyze_phase6,bundled local module
+phase7/scripts/cache_backend.py,hashlib,stdlib
+phase7/scripts/cache_backend.py,json,stdlib
+phase7/scripts/cache_backend.py,sys,stdlib
+phase7/scripts/cache_backend.py,time,stdlib
+phase7/scripts/cache_backend.py,pathlib,stdlib
+phase7/scripts/cache_backend.py,benchmark,bundled local module
+phase7/scripts/cache_backend.py,feature_lru,bundled local module
+phase7/scripts/cache_benchmark.py,os,stdlib
+phase7/scripts/cache_benchmark.py,argparse,stdlib
+phase7/scripts/cache_benchmark.py,csv,stdlib
+phase7/scripts/cache_benchmark.py,hashlib,stdlib
+phase7/scripts/cache_benchmark.py,json,stdlib
+phase7/scripts/cache_benchmark.py,random,stdlib
+phase7/scripts/cache_benchmark.py,sys,stdlib
+phase7/scripts/cache_benchmark.py,time,stdlib
+phase7/scripts/cache_benchmark.py,traceback,stdlib
+phase7/scripts/cache_benchmark.py,pathlib,stdlib
+phase7/scripts/cache_benchmark.py,benchmark,bundled local module
+phase7/scripts/cache_benchmark.py,cache_backend,bundled local module
+phase7/scripts/cache_benchmark.py,numpy,numpy
+phase7/scripts/cache_benchmark.py,cv2,opencv-python
+phase7/scripts/cache_benchmark.py,torch,torch
+phase7/scripts/cache_benchmark.py,imatch,UNBUNDLED authorized team dependency
+phase7/scripts/cache_benchmark.py,imatch.metrics,UNBUNDLED authorized team dependency
+phase7/scripts/cache_matrix.py,argparse,stdlib
+phase7/scripts/cache_matrix.py,json,stdlib
+phase7/scripts/cache_matrix.py,subprocess,stdlib
+phase7/scripts/cache_matrix.py,sys,stdlib
+phase7/scripts/cache_matrix.py,pathlib,stdlib
+phase7/scripts/cache_matrix.py,benchmark,bundled local module
+phase7/scripts/cache_progress.py,json,stdlib
+phase7/scripts/cache_progress.py,re,stdlib
+phase7/scripts/cache_progress.py,pathlib,stdlib
+phase7/scripts/feature_lru.py,collections,stdlib
+phase7/scripts/feature_lru.py,hashlib,stdlib
+phase7/scripts/map_reuse.py,csv,stdlib
+phase7/scripts/map_reuse.py,hashlib,stdlib
+phase7/scripts/map_reuse.py,json,stdlib
+phase7/scripts/map_reuse.py,sys,stdlib
+phase7/scripts/map_reuse.py,collections,stdlib
+phase7/scripts/map_reuse.py,pathlib,stdlib
+phase7/scripts/map_reuse.py,benchmark,bundled local module
+phase7/scripts/map_reuse.py,cv2,opencv-python
+phase7/scripts/progress.py,json,stdlib
+phase7/scripts/progress.py,re,stdlib
+phase7/scripts/progress.py,pathlib,stdlib
+phase7/scripts/test_cache.py,inspect,stdlib
+phase7/scripts/test_cache.py,json,stdlib
+phase7/scripts/test_cache.py,sys,stdlib
+phase7/scripts/test_cache.py,unittest,stdlib
+phase7/scripts/test_cache.py,pathlib,stdlib
+phase7/scripts/test_cache.py,unittest.mock,stdlib
+phase7/scripts/test_cache.py,feature_lru,bundled local module
+phase7/scripts/test_cache.py,map_reuse,bundled local module
+phase7/scripts/test_cache.py,csv,stdlib
+phase7/scripts/test_cache.py,cache_benchmark,bundled local module
+phase7/scripts/test_cache.py,benchmark,bundled local module
+phase7/scripts/test_cache_analysis.py,json,stdlib
+phase7/scripts/test_cache_analysis.py,tempfile,stdlib
+phase7/scripts/test_cache_analysis.py,unittest,stdlib
+phase7/scripts/test_cache_analysis.py,pathlib,stdlib
+phase7/scripts/test_cache_analysis.py,pandas,pandas
+phase7/scripts/test_cache_analysis.py,analyze_cache,bundled local module
+phase7/scripts/verify_phase7.py,os,stdlib
+phase7/scripts/verify_phase7.py,json,stdlib
+phase7/scripts/verify_phase7.py,sys,stdlib
+phase7/scripts/verify_phase7.py,pathlib,stdlib
+phase7/scripts/verify_phase7.py,benchmark,bundled local module
+phase7/scripts/verify_phase7.py,torch,torch
+phase7/scripts/write_report.py,json,stdlib
+phase7/scripts/write_report.py,pathlib,stdlib
+phase7/scripts/write_report.py,pandas,pandas
+phase8/scripts/analyze_existing.py,argparse,stdlib
+phase8/scripts/analyze_existing.py,csv,stdlib
+phase8/scripts/analyze_existing.py,hashlib,stdlib
+phase8/scripts/analyze_existing.py,json,stdlib
+phase8/scripts/analyze_existing.py,math,stdlib
+phase8/scripts/analyze_existing.py,statistics,stdlib
+phase8/scripts/analyze_existing.py,collections,stdlib
+phase8/scripts/analyze_existing.py,pathlib,stdlib
+phase8/scripts/audit_checkpoint.py,os,stdlib
+phase8/scripts/audit_checkpoint.py,argparse,stdlib
+phase8/scripts/audit_checkpoint.py,hashlib,stdlib
+phase8/scripts/audit_checkpoint.py,json,stdlib
+phase8/scripts/audit_checkpoint.py,collections,stdlib
+phase8/scripts/audit_checkpoint.py,pathlib,stdlib
+phase8/scripts/audit_checkpoint.py,torch,torch
+phase8/scripts/audit_data.py,argparse,stdlib
+phase8/scripts/audit_data.py,csv,stdlib
+phase8/scripts/audit_data.py,hashlib,stdlib
+phase8/scripts/audit_data.py,io,stdlib
+phase8/scripts/audit_data.py,json,stdlib
+phase8/scripts/audit_data.py,re,stdlib
+phase8/scripts/audit_data.py,zipfile,stdlib
+phase8/scripts/audit_data.py,collections,stdlib
+phase8/scripts/audit_data.py,pathlib,stdlib
+phase8/scripts/audit_data.py,analyze_existing,bundled local module
+phase8/scripts/test_analysis.py,unittest,stdlib
+phase8/scripts/test_analysis.py,analyze_existing,bundled local module
+phase8/scripts/test_analysis.py,audit_data,bundled local module
+phase8/scripts/verify_preservation.py,argparse,stdlib
+phase8/scripts/verify_preservation.py,hashlib,stdlib
+phase8/scripts/verify_preservation.py,json,stdlib
+phase8/scripts/verify_preservation.py,pathlib,stdlib
+phase8/scripts/write_report.py,csv,stdlib
+phase8/scripts/write_report.py,json,stdlib
+phase8/scripts/write_report.py,pathlib,stdlib
+phase9/adapter.py,dataclasses,stdlib
+phase9/adapter.py,hashlib,stdlib
+phase9/adapter.py,torch,torch
+phase9/adapter.py,torch,torch
+phase9/analyze_settings.py,argparse,stdlib
+phase9/analyze_settings.py,csv,stdlib
+phase9/analyze_settings.py,json,stdlib
+phase9/analyze_settings.py,collections,stdlib
+phase9/analyze_settings.py,pathlib,stdlib
+phase9/analyze_settings.py,numpy,numpy
+phase9/analyze_settings.py,scipy.stats,scipy
+phase9/analyze_settings.py,common,bundled local module
+phase9/backend.py,sys,stdlib
+phase9/backend.py,dataclasses,stdlib
+phase9/backend.py,numpy,numpy
+phase9/backend.py,common,bundled local module
+phase9/backend.py,benchmark,bundled local module
+phase9/backend.py,cv2,opencv-python
+phase9/backend.py,imatch.geometry,UNBUNDLED authorized team dependency
+phase9/check_cpu_gradient.py,os,stdlib
+phase9/check_cpu_gradient.py,argparse,stdlib
+phase9/check_cpu_gradient.py,dataclasses,stdlib
+phase9/check_cpu_gradient.py,pathlib,stdlib
+phase9/check_cpu_gradient.py,sys,stdlib
+phase9/check_cpu_gradient.py,urllib.parse,stdlib
+phase9/check_cpu_gradient.py,common,bundled local module
+phase9/check_cpu_gradient.py,torch,torch
+phase9/check_cpu_gradient.py,adapter,bundled local module
+phase9/check_cpu_gradient.py,losses,bundled local module
+phase9/check_cpu_gradient.py,benchmark,bundled local module
+phase9/check_cpu_gradient.py,json,stdlib
+phase9/check_cpu_gradient.py,vismatch.im_models.loma,external official VisMatch
+phase9/check_cpu_gradient.py,vismatch.import_sandbox,external official VisMatch
+phase9/check_cpu_gradient.py,vismatch.utils,external official VisMatch
+phase9/common.py,csv,stdlib
+phase9/common.py,hashlib,stdlib
+phase9/common.py,json,stdlib
+phase9/common.py,pathlib,stdlib
+phase9/dataset.py,csv,stdlib
+phase9/dataset.py,hashlib,stdlib
+phase9/dataset.py,io,stdlib
+phase9/dataset.py,json,stdlib
+phase9/dataset.py,zipfile,stdlib
+phase9/dataset.py,pathlib,stdlib
+phase9/dataset.py,common,bundled local module
+phase9/dataset.py,cv2,opencv-python
+phase9/dataset.py,numpy,numpy
+phase9/diagnostics.py,numpy,numpy
+phase9/diagnostics.py,cv2,opencv-python
+phase9/export_teacher_targets.py,os,stdlib
+phase9/export_teacher_targets.py,argparse,stdlib
+phase9/export_teacher_targets.py,json,stdlib
+phase9/export_teacher_targets.py,pathlib,stdlib
+phase9/export_teacher_targets.py,types,stdlib
+phase9/export_teacher_targets.py,sys,stdlib
+phase9/export_teacher_targets.py,time,stdlib
+phase9/export_teacher_targets.py,common,bundled local module
+phase9/export_teacher_targets.py,dataset,bundled local module
+phase9/export_teacher_targets.py,benchmark,bundled local module
+phase9/export_teacher_targets.py,torch,torch
+phase9/export_teacher_targets.py,numpy,numpy
+phase9/export_teacher_targets.py,cv2,opencv-python
+phase9/export_teacher_targets.py,adapter,bundled local module
+phase9/export_teacher_targets.py,targets,bundled local module
+phase9/export_teacher_targets.py,math,stdlib
+phase9/losses.py,math,stdlib
+phase9/losses.py,torch,torch
+phase9/losses.py,torch.nn.functional,torch
+phase9/prepare_data.py,argparse,stdlib
+phase9/prepare_data.py,csv,stdlib
+phase9/prepare_data.py,hashlib,stdlib
+phase9/prepare_data.py,io,stdlib
+phase9/prepare_data.py,json,stdlib
+phase9/prepare_data.py,re,stdlib
+phase9/prepare_data.py,zipfile,stdlib
+phase9/prepare_data.py,collections,stdlib
+phase9/prepare_data.py,pathlib,stdlib
+phase9/prepare_data.py,common,bundled local module
+phase9/run_settings.py,os,stdlib
+phase9/run_settings.py,argparse,stdlib
+phase9/run_settings.py,csv,stdlib
+phase9/run_settings.py,hashlib,stdlib
+phase9/run_settings.py,json,stdlib
+phase9/run_settings.py,random,stdlib
+phase9/run_settings.py,sys,stdlib
+phase9/run_settings.py,time,stdlib
+phase9/run_settings.py,traceback,stdlib
+phase9/run_settings.py,pathlib,stdlib
+phase9/run_settings.py,common,bundled local module
+phase9/run_settings.py,dataset,bundled local module
+phase9/run_settings.py,math,stdlib
+phase9/run_settings.py,benchmark,bundled local module
+phase9/run_settings.py,cv2,opencv-python
+phase9/run_settings.py,numpy,numpy
+phase9/run_settings.py,torch,torch
+phase9/run_settings.py,imatch.geometry,UNBUNDLED authorized team dependency
+phase9/run_settings.py,imatch.metrics,UNBUNDLED authorized team dependency
+phase9/run_settings.py,backend,bundled local module
+phase9/run_settings.py,diagnostics,bundled local module
+phase9/targets.py,dataclasses,stdlib
+phase9/targets.py,numpy,numpy
+phase9/targets.py,torch,torch
+phase9/targets.py,diagnostics,bundled local module
+phase9/targets.py,cv2,opencv-python
+phase9/test_phase9.py,os,stdlib
+phase9/test_phase9.py,inspect,stdlib
+phase9/test_phase9.py,contextlib,stdlib
+phase9/test_phase9.py,csv,stdlib
+phase9/test_phase9.py,io,stdlib
+phase9/test_phase9.py,json,stdlib
+phase9/test_phase9.py,tempfile,stdlib
+phase9/test_phase9.py,pathlib,stdlib
+phase9/test_phase9.py,unittest,stdlib
+phase9/test_phase9.py,types,stdlib
+phase9/test_phase9.py,numpy,numpy
+phase9/test_phase9.py,torch,torch
+phase9/test_phase9.py,adapter,bundled local module
+phase9/test_phase9.py,losses,bundled local module
+phase9/test_phase9.py,targets,bundled local module
+phase9/test_phase9.py,run_settings,bundled local module
+phase9/test_phase9.py,dataset,bundled local module
+phase9/test_phase9.py,common,bundled local module
+phase9/test_phase9.py,backend,bundled local module
+phase9/test_phase9.py,analyze_settings,bundled local module
+phase9/test_phase9.py,analyze_settings,bundled local module
+phase9/test_phase9.py,analyze_settings,bundled local module
+phase9/validate_data_cpu.py,os,stdlib
+phase9/validate_data_cpu.py,argparse,stdlib
+phase9/validate_data_cpu.py,json,stdlib
+phase9/validate_data_cpu.py,pathlib,stdlib
+phase9/validate_data_cpu.py,common,bundled local module
+phase9/validate_data_cpu.py,dataset,bundled local module
+phase9/verify_preservation.py,argparse,stdlib
+phase9/verify_preservation.py,json,stdlib
+phase9/verify_preservation.py,pathlib,stdlib
+phase9/verify_preservation.py,common,bundled local module
+scripts/analyze_phase6.py,argparse,stdlib
+scripts/analyze_phase6.py,json,stdlib
+scripts/analyze_phase6.py,sys,stdlib
+scripts/analyze_phase6.py,pathlib,stdlib
+scripts/analyze_phase6.py,numpy,numpy
+scripts/analyze_phase6.py,pandas,pandas
+scripts/analyze_phase6.py,scipy.stats,scipy
+scripts/analyze_phase6.py,benchmark,bundled local module
+scripts/analyze_phase6.py,source_compatibility,bundled local module
+scripts/audit_reuse.py,hashlib,stdlib
+scripts/audit_reuse.py,json,stdlib
+scripts/audit_reuse.py,pathlib,stdlib
+scripts/benchmark.py,os,stdlib
+scripts/benchmark.py,argparse,stdlib
+scripts/benchmark.py,csv,stdlib
+scripts/benchmark.py,hashlib,stdlib
+scripts/benchmark.py,json,stdlib
+scripts/benchmark.py,random,stdlib
+scripts/benchmark.py,subprocess,stdlib
+scripts/benchmark.py,sys,stdlib
+scripts/benchmark.py,time,stdlib
+scripts/benchmark.py,traceback,stdlib
+scripts/benchmark.py,collections,stdlib
+scripts/benchmark.py,contextlib,stdlib
+scripts/benchmark.py,dataclasses,stdlib
+scripts/benchmark.py,pathlib,stdlib
+scripts/benchmark.py,urllib.parse,stdlib
+scripts/benchmark.py,cv2,opencv-python
+scripts/benchmark.py,numpy,numpy
+scripts/benchmark.py,torch,torch
+scripts/benchmark.py,imatch,UNBUNDLED authorized team dependency
+scripts/benchmark.py,imatch.metrics,UNBUNDLED authorized team dependency
+scripts/benchmark.py,imatch.geometry,UNBUNDLED authorized team dependency
+scripts/benchmark.py,cv2,opencv-python
+scripts/benchmark.py,vismatch.base_matcher,external official VisMatch
+scripts/benchmark.py,vismatch.im_models,external official VisMatch
+scripts/benchmark.py,vismatch.import_sandbox,external official VisMatch
+scripts/benchmark.py,vismatch.utils,external official VisMatch
+scripts/check_optimization.py,argparse,stdlib
+scripts/check_optimization.py,numpy,numpy
+scripts/check_optimization.py,analyze_phase6,bundled local module
+scripts/check_optimization.py,benchmark,bundled local module
+scripts/check_optimization.py,pathlib,stdlib
+scripts/cpu_model_inventory.py,os,stdlib
+scripts/cpu_model_inventory.py,gc,stdlib
+scripts/cpu_model_inventory.py,hashlib,stdlib
+scripts/cpu_model_inventory.py,json,stdlib
+scripts/cpu_model_inventory.py,sys,stdlib
+scripts/cpu_model_inventory.py,collections,stdlib
+scripts/cpu_model_inventory.py,dataclasses,stdlib
+scripts/cpu_model_inventory.py,pathlib,stdlib
+scripts/cpu_model_inventory.py,urllib.parse,stdlib
+scripts/cpu_model_inventory.py,torch,torch
+scripts/cpu_model_inventory.py,vismatch.im_models.loma,external official VisMatch
+scripts/cpu_model_inventory.py,vismatch.im_models.loma,external official VisMatch
+scripts/freeze_phase6.py,argparse,stdlib
+scripts/freeze_phase6.py,json,stdlib
+scripts/freeze_phase6.py,datetime,stdlib
+scripts/freeze_phase6.py,pathlib,stdlib
+scripts/freeze_phase6.py,pandas,pandas
+scripts/freeze_phase6.py,analyze_phase6,bundled local module
+scripts/freeze_phase6.py,benchmark,bundled local module
+scripts/freeze_phase6.py,source_compatibility,bundled local module
+scripts/prepare_b128.py,hashlib,stdlib
+scripts/prepare_b128.py,json,stdlib
+scripts/prepare_b128.py,urllib.request,stdlib
+scripts/prepare_b128.py,pathlib,stdlib
+scripts/run_fastpath_study.py,argparse,stdlib
+scripts/run_fastpath_study.py,json,stdlib
+scripts/run_fastpath_study.py,subprocess,stdlib
+scripts/run_fastpath_study.py,sys,stdlib
+scripts/run_fastpath_study.py,pathlib,stdlib
+scripts/run_fastpath_study.py,analyze_phase6,bundled local module
+scripts/run_fastpath_study.py,benchmark,bundled local module
+scripts/run_matrix.py,argparse,stdlib
+scripts/run_matrix.py,json,stdlib
+scripts/run_matrix.py,subprocess,stdlib
+scripts/run_matrix.py,sys,stdlib
+scripts/run_matrix.py,pathlib,stdlib
+scripts/run_matrix.py,benchmark,bundled local module
+scripts/show_plan.py,json,stdlib
+scripts/show_plan.py,pathlib,stdlib
+scripts/source_compatibility.py,ast,stdlib
+scripts/source_compatibility.py,hashlib,stdlib
+scripts/source_compatibility.py,json,stdlib
+scripts/source_compatibility.py,benchmark,bundled local module
+scripts/test_phase6.py,json,stdlib
+scripts/test_phase6.py,tempfile,stdlib
+scripts/test_phase6.py,unittest,stdlib
+scripts/test_phase6.py,pathlib,stdlib
+scripts/test_phase6.py,numpy,numpy
+scripts/test_phase6.py,pandas,pandas
+scripts/test_phase6.py,analyze_phase6,bundled local module
+scripts/test_phase6.py,source_compatibility,bundled local module
+scripts/test_phase6.py,benchmark,bundled local module
+scripts/verify_phase6.py,argparse,stdlib
+scripts/verify_phase6.py,ast,stdlib
+scripts/verify_phase6.py,hashlib,stdlib
+scripts/verify_phase6.py,json,stdlib
+scripts/verify_phase6.py,pathlib,stdlib
+scripts/verify_phase6.py,analyze_phase6,bundled local module
+scripts/verify_phase6.py,benchmark,bundled local module
+scripts/verify_phase6.py,source_compatibility,bundled local module
+scripts/write_phase6_report.py,argparse,stdlib
+scripts/write_phase6_report.py,json,stdlib
+scripts/write_phase6_report.py,pathlib,stdlib
+scripts/write_phase6_report.py,pandas,pandas
+scripts/write_phase6_report.py,benchmark,bundled local module
+tools/add_metadata.py,argparse,stdlib
+tools/add_metadata.py,csv,stdlib
+tools/add_metadata.py,hashlib,stdlib
+tools/add_metadata.py,json,stdlib
+tools/add_metadata.py,pathlib,stdlib
+tools/add_metadata.py,re,stdlib
+tools/add_metadata.py,export_archive,bundled local module
+tools/archive_identity.py,hashlib,stdlib
+tools/archive_identity.py,pathlib,stdlib
+tools/check_weights.py,argparse,stdlib
+tools/check_weights.py,hashlib,stdlib
+tools/check_weights.py,json,stdlib
+tools/check_weights.py,pathlib,stdlib
+tools/export_archive.py,argparse,stdlib
+tools/export_archive.py,csv,stdlib
+tools/export_archive.py,hashlib,stdlib
+tools/export_archive.py,json,stdlib
+tools/export_archive.py,pathlib,stdlib
+tools/export_archive.py,re,stdlib
+tools/export_archive.py,sys,stdlib
+tools/export_archive.py,io,stdlib
+tools/prepare_workspace.py,argparse,stdlib
+tools/prepare_workspace.py,csv,stdlib
+tools/prepare_workspace.py,hashlib,stdlib
+tools/prepare_workspace.py,importlib.util,stdlib
+tools/prepare_workspace.py,json,stdlib
+tools/prepare_workspace.py,pathlib,stdlib
+tools/prepare_workspace.py,shutil,stdlib
+tools/prepare_workspace.py,sys,stdlib
+tools/prepare_workspace.py,benchmark,bundled local module
+tools/reanalyze_results.py,argparse,stdlib
+tools/reanalyze_results.py,json,stdlib
+tools/reanalyze_results.py,pathlib,stdlib
+tools/reanalyze_results.py,subprocess,stdlib
+tools/reanalyze_results.py,sys,stdlib
+tools/reanalyze_results.py,pandas,pandas
+tools/restore_review_images.py,argparse,stdlib
+tools/restore_review_images.py,csv,stdlib
+tools/restore_review_images.py,hashlib,stdlib
+tools/restore_review_images.py,io,stdlib
+tools/restore_review_images.py,json,stdlib
+tools/restore_review_images.py,pathlib,stdlib
+tools/restore_review_images.py,zipfile,stdlib
+tools/restore_review_images.py,cv2,opencv-python
+tools/restore_review_images.py,numpy,numpy
+tools/restore_singapore.py,argparse,stdlib
+tools/restore_singapore.py,csv,stdlib
+tools/restore_singapore.py,hashlib,stdlib
+tools/restore_singapore.py,io,stdlib
+tools/restore_singapore.py,json,stdlib
+tools/restore_singapore.py,pathlib,stdlib
+tools/restore_singapore.py,shutil,stdlib
+tools/restore_singapore.py,zipfile,stdlib
+tools/restore_singapore.py,cv2,opencv-python
+tools/restore_singapore.py,numpy,numpy
+tools/run_cpu_checks.py,argparse,stdlib
+tools/run_cpu_checks.py,json,stdlib
+tools/run_cpu_checks.py,os,stdlib
+tools/run_cpu_checks.py,pathlib,stdlib
+tools/run_cpu_checks.py,subprocess,stdlib
+tools/run_cpu_checks.py,sys,stdlib
+tools/run_cpu_checks.py,re,stdlib
+tools/run_original_guards.py,argparse,stdlib
+tools/run_original_guards.py,json,stdlib
+tools/run_original_guards.py,os,stdlib
+tools/run_original_guards.py,pathlib,stdlib
+tools/run_original_guards.py,subprocess,stdlib
+tools/run_original_guards.py,sys,stdlib
+tools/verify_export.py,argparse,stdlib
+tools/verify_export.py,ast,stdlib
+tools/verify_export.py,csv,stdlib
+tools/verify_export.py,hashlib,stdlib
+tools/verify_export.py,json,stdlib
+tools/verify_export.py,pathlib,stdlib
+tools/verify_export.py,re,stdlib
+tools/verify_export.py,sys,stdlib
+tools/verify_export.py,export_archive,bundled local module
+tools/verify_export.py,os,stdlib

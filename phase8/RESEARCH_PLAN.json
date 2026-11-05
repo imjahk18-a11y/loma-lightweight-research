@@ -1,0 +1,74 @@
+{
+  "status": "research_design_only_NOT_EXECUTED_NOT_FROZEN",
+  "GPU_inference_this_phase": false,
+  "training_this_phase": false,
+  "Git_allowed": false,
+  "legacy_k100_999": "exploratory_read_only_exclude_from_all_training_tuning_teacher_targets",
+  "legacy_k0_99": "historical_development_not_scene_independent_of_legacy_final",
+  "data_gate": [
+    "cross_city_source_family_grouping",
+    "geographic_buffer_and_route_review",
+    "near_duplicate_audit",
+    "independent_Singapore_region_needed_for_Singapore_generalization"
+  ],
+  "priority_1": {
+    "method": "B128_no_training_calibration",
+    "controls": [
+      "same_images",
+      "single_heading_0",
+      "scale_1",
+      "MAGSAC_3_original_map_pixels",
+      "batch_1"
+    ],
+    "illustrative_one_variable_grids": {
+      "threshold_with_N2048": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "N_with_threshold0_1": [
+        1024,
+        2048,
+        3072
+      ]
+    },
+    "selected_setting": null
+  },
+  "priority_2": {
+    "method": "offline_full_fp32_teacher_matching_only_score_KD",
+    "student": "B128",
+    "frozen_modules": [
+      "DaD",
+      "DeDoDe-B"
+    ],
+    "train_modules": [
+      "input_proj",
+      "posenc",
+      "transformers",
+      "final_assignment.final_proj"
+    ],
+    "teacher_at_inference": false,
+    "student_parameters": 31784303,
+    "shared_keypoints_and_order_required": true,
+    "targets": "bidirectional_temperature_softmax_similarity_not_unnormalized_dual_softmax_product",
+    "dense_GT_available": false,
+    "pseudo_labels_are_not_exact_GT": true,
+    "teacher_target_generation_executed": false
+  },
+  "resource_planning_not_measured": {
+    "student_batch1_pilot_reservation_GiB": 16,
+    "offline_teacher_separate_reservation_GiB": 8,
+    "concurrent_optional_reservation_GiB": 24,
+    "required_peak_or_upper_bound": false
+  },
+  "validation_rules": [
+    "no_GT_inputs_to_infer",
+    "no_test_based_retuning",
+    "unique_sample_and_scene_cluster_statistics",
+    "same_precision_baselines_remeasured",
+    "latency_and_VRAM_measured_after_warmup"
+  ],
+  "accuracy_recovery_measured": null,
+  "training_peak_VRAM_measured": null,
+  "training_step_latency_measured": null
+}

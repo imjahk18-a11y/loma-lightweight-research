@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "source_freeze_matches_new_runtime": true,
+  "historical_freeze_preserved": true,
+  "sealed_manifest_checks": [
+    {
+      "role": "train",
+      "sample_id": "bearing90k:v3d:row:0",
+      "sealed_manifest_hash_valid": true,
+      "UAV_shape": [
+        256,
+        256,
+        3
+      ],
+      "map_shape": [
+        512,
+        512,
+        3
+      ]
+    },
+    {
+      "role": "development",
+      "sample_id": "bearing90k:v3d:row:15000",
+      "sealed_manifest_hash_valid": true,
+      "UAV_shape": [
+        256,
+        256,
+        3
+      ],
+      "map_shape": [
+        512,
+        512,
+        3
+      ]
+    }
+  ],
+  "CSV_line_endings_preserved": true,
+  "external_resources_copied": false,
+  "GPU_inference_or_training": false
+}

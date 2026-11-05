@@ -1,0 +1,11 @@
+START F_fastpath repeat 0
+END F_fastpath repeat 0 returncode 1
+Traceback (most recent call last):
+  File "@RESEARCH_ROOT@/scripts/run_fastpath_study.py", line 28, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "@RESEARCH_ROOT@/scripts/run_fastpath_study.py", line 23, in main
+    subprocess.run(command,cwd=ROOT,check=True)
+  File "@PYTHON_BASE@/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['@PYTHON@', '-B', '@RESEARCH_ROOT@/scripts/run_matrix.py', '--phase', 'smoke', '--out', '@RESEARCH_ROOT@/runs/phase6_fastpath_v1_smoke', '--gpu', '0', '--opt-model', 'full', '--opt-dtype', 'fp32']' returned non-zero exit status 1.

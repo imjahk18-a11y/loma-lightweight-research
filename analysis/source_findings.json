@@ -1,0 +1,763 @@
+[
+  {
+    "path": "@REFERENCE_PROJECT@/imatch/pipeline.py",
+    "sha256": "fa1734093acb23febc1a5c5665c51853bb71c0bca536751259a4f361deb22365",
+    "symbols": [
+      {
+        "name": "localize",
+        "line": 17
+      }
+    ]
+  },
+  {
+    "path": "@REFERENCE_PROJECT@/imatch/matchers.py",
+    "sha256": "f57cb3501e4e600335e9ebedadbd38e47b03285db82a3a882d85ef77bcec8b88",
+    "symbols": [
+      {
+        "name": "VisMatch",
+        "line": 15
+      },
+      {
+        "name": "CvSift",
+        "line": 46
+      },
+      {
+        "name": "VggMNN",
+        "line": 64
+      },
+      {
+        "name": "get_matcher",
+        "line": 107
+      },
+      {
+        "name": "__init__",
+        "line": 21
+      },
+      {
+        "name": "__call__",
+        "line": 38
+      },
+      {
+        "name": "__init__",
+        "line": 50
+      },
+      {
+        "name": "__call__",
+        "line": 53
+      },
+      {
+        "name": "__init__",
+        "line": 76
+      },
+      {
+        "name": "_feat",
+        "line": 85
+      },
+      {
+        "name": "__call__",
+        "line": 93
+      }
+    ]
+  },
+  {
+    "path": "@REFERENCE_PROJECT@/imatch/geometry.py",
+    "sha256": "d47adabb6aeb3970fde119258b5467ca7e2a5e5a15df6414f93730e82b8edceb",
+    "symbols": [
+      {
+        "name": "set_ransac_px",
+        "line": 16
+      },
+      {
+        "name": "rot",
+        "line": 21
+      },
+      {
+        "name": "turn",
+        "line": 26
+      },
+      {
+        "name": "wrap",
+        "line": 34
+      },
+      {
+        "name": "magsac",
+        "line": 39
+      },
+      {
+        "name": "pose_from_homography",
+        "line": 48
+      }
+    ]
+  },
+  {
+    "path": "@REFERENCE_PROJECT@/imatch/metrics.py",
+    "sha256": "1145eb05de81994c941e04c5732ff787c08f91cde1bb4525cb194c5181377a51",
+    "symbols": [
+      {
+        "name": "errors",
+        "line": 15
+      },
+      {
+        "name": "mcnemar",
+        "line": 25
+      }
+    ]
+  },
+  {
+    "path": "@REFERENCE_PROJECT@/scripts/run.py",
+    "sha256": "148e76a6ab02c4e83271e17841ecaf7859a749289497db9319e59bd6070a444d",
+    "symbols": [
+      {
+        "name": "main",
+        "line": 23
+      }
+    ]
+  },
+  {
+    "path": "@REFERENCE_EXPERIMENT@/run_experiments.py",
+    "sha256": "88db61005f69e77cb722b744a41f544f41d8f4fe17d51987ece8f1644ff6dc39",
+    "symbols": [
+      {
+        "name": "parse_args",
+        "line": 21
+      },
+      {
+        "name": "seed_all",
+        "line": 36
+      },
+      {
+        "name": "BasePixelLoMa",
+        "line": 44
+      },
+      {
+        "name": "monitor_gpu",
+        "line": 71
+      },
+      {
+        "name": "assert_free_gpu",
+        "line": 89
+      },
+      {
+        "name": "main",
+        "line": 107
+      },
+      {
+        "name": "run",
+        "line": 152
+      },
+      {
+        "name": "__init__",
+        "line": 50
+      },
+      {
+        "name": "__call__",
+        "line": 53
+      },
+      {
+        "name": "cached_only",
+        "line": 185
+      },
+      {
+        "name": "read",
+        "line": 227
+      },
+      {
+        "name": "Tee",
+        "line": 134
+      },
+      {
+        "name": "__init__",
+        "line": 135
+      },
+      {
+        "name": "write",
+        "line": 136
+      },
+      {
+        "name": "flush",
+        "line": 137
+      }
+    ]
+  },
+  {
+    "path": "@VISMATCH_ROOT@/im_models/loma.py",
+    "sha256": "e611c52df5bbc78fd8cbd95b4ddd424dd739bceb038b275f23955f7d5d06b2be",
+    "symbols": [
+      {
+        "name": "LoMaMatcher",
+        "line": 22
+      },
+      {
+        "name": "__init__",
+        "line": 25
+      },
+      {
+        "name": "preprocess",
+        "line": 61
+      },
+      {
+        "name": "_forward",
+        "line": 68
+      }
+    ]
+  },
+  {
+    "path": "@VISMATCH_ROOT@/base_matcher.py",
+    "sha256": "220913be8e21d956ade889ef8fbb5e183fa29bec7f9a90d9348f92d7d3bb2155",
+    "symbols": [
+      {
+        "name": "BaseMatcher",
+        "line": 11
+      },
+      {
+        "name": "EnsembleMatcher",
+        "line": 268
+      },
+      {
+        "name": "__init_subclass__",
+        "line": 19
+      },
+      {
+        "name": "__init__",
+        "line": 32
+      },
+      {
+        "name": "name",
+        "line": 44
+      },
+      {
+        "name": "load_image",
+        "line": 48
+      },
+      {
+        "name": "rescale_coords",
+        "line": 61
+      },
+      {
+        "name": "compute_ransac",
+        "line": 83
+      },
+      {
+        "name": "forward",
+        "line": 115
+      },
+      {
+        "name": "extract",
+        "line": 201
+      },
+      {
+        "name": "get_empty_array_if_none",
+        "line": 217
+      },
+      {
+        "name": "check_types",
+        "line": 223
+      },
+      {
+        "name": "check_shapes",
+        "line": 238
+      },
+      {
+        "name": "__init__",
+        "line": 269
+      },
+      {
+        "name": "_forward",
+        "line": 275
+      },
+      {
+        "name": "is_array_or_tensor_or_none",
+        "line": 226
+      },
+      {
+        "name": "check_kpts_shape",
+        "line": 241
+      }
+    ]
+  },
+  {
+    "path": "@VISMATCH_ROOT@/utils.py",
+    "sha256": "1bcd82a6b8cea66d7c5e673aa97fc413d62b83c4d74c42b0133bafe8e944eebc",
+    "symbols": [
+      {
+        "name": "set_device_globals",
+        "line": 16
+      },
+      {
+        "name": "patch_sample_keypoints_device",
+        "line": 31
+      },
+      {
+        "name": "prime_cublas_before_tensorflow",
+        "line": 51
+      },
+      {
+        "name": "hide_gpu_from_tensorflow",
+        "line": 63
+      },
+      {
+        "name": "disable_xformers",
+        "line": 71
+      },
+      {
+        "name": "route_linalg_inv_through_cpu",
+        "line": 82
+      },
+      {
+        "name": "force_float32",
+        "line": 97
+      },
+      {
+        "name": "get_image_pairs_paths",
+        "line": 111
+      },
+      {
+        "name": "to_numpy",
+        "line": 164
+      },
+      {
+        "name": "to_tensor",
+        "line": 187
+      },
+      {
+        "name": "to_device",
+        "line": 210
+      },
+      {
+        "name": "to_normalized_coords",
+        "line": 222
+      },
+      {
+        "name": "to_px_coords",
+        "line": 244
+      },
+      {
+        "name": "pad_images_to_same_shape",
+        "line": 264
+      },
+      {
+        "name": "resize_to_divisible",
+        "line": 277
+      },
+      {
+        "name": "lower_config",
+        "line": 296
+      },
+      {
+        "name": "load_module",
+        "line": 303
+      },
+      {
+        "name": "add_to_path",
+        "line": 320
+      },
+      {
+        "name": "get_default_device",
+        "line": 339
+      },
+      {
+        "name": "flow_to_matches",
+        "line": 359
+      },
+      {
+        "name": "_load_image",
+        "line": 459
+      },
+      {
+        "name": "to_tensor_image",
+        "line": 479
+      },
+      {
+        "name": "mps_safe_inv",
+        "line": 90
+      },
+      {
+        "name": "wrapper",
+        "line": 43
+      }
+    ]
+  },
+  {
+    "path": "@VISMATCH_ROOT@/third_party/LoMa/src/loma/loma.py",
+    "sha256": "36213e1f3901318700bf9d454027bc9a8b048b440a8009a8226d9c16a5eb7ca1",
+    "symbols": [
+      {
+        "name": "rotate_half",
+        "line": 19
+      },
+      {
+        "name": "apply_cached_rotary_emb",
+        "line": 25
+      },
+      {
+        "name": "to_pixel_coords",
+        "line": 29
+      },
+      {
+        "name": "LearnableFourierPositionalEncoding",
+        "line": 40
+      },
+      {
+        "name": "FixedPosEnc",
+        "line": 62
+      },
+      {
+        "name": "SelfBlock",
+        "line": 87
+      },
+      {
+        "name": "CrossBlock",
+        "line": 117
+      },
+      {
+        "name": "TransformerLayer",
+        "line": 157
+      },
+      {
+        "name": "log_double_softmax",
+        "line": 169
+      },
+      {
+        "name": "MatchAssignment",
+        "line": 182
+      },
+      {
+        "name": "filter_matches",
+        "line": 205
+      },
+      {
+        "name": "LoMa",
+        "line": 221
+      },
+      {
+        "name": "LoMaB128",
+        "line": 442
+      },
+      {
+        "name": "LoMaB",
+        "line": 454
+      },
+      {
+        "name": "LoMaL",
+        "line": 466
+      },
+      {
+        "name": "LoMaG",
+        "line": 478
+      },
+      {
+        "name": "LoMaR",
+        "line": 489
+      },
+      {
+        "name": "__init__",
+        "line": 41
+      },
+      {
+        "name": "forward",
+        "line": 55
+      },
+      {
+        "name": "__init__",
+        "line": 63
+      },
+      {
+        "name": "forward",
+        "line": 80
+      },
+      {
+        "name": "__init__",
+        "line": 88
+      },
+      {
+        "name": "forward",
+        "line": 105
+      },
+      {
+        "name": "__init__",
+        "line": 118
+      },
+      {
+        "name": "map_",
+        "line": 136
+      },
+      {
+        "name": "forward",
+        "line": 139
+      },
+      {
+        "name": "__init__",
+        "line": 158
+      },
+      {
+        "name": "forward",
+        "line": 163
+      },
+      {
+        "name": "__init__",
+        "line": 183
+      },
+      {
+        "name": "forward",
+        "line": 189
+      },
+      {
+        "name": "Cfg",
+        "line": 223
+      },
+      {
+        "name": "__init__",
+        "line": 240
+      },
+      {
+        "name": "_is_unexpected_extra_layer_key",
+        "line": 326
+      },
+      {
+        "name": "detect",
+        "line": 334
+      },
+      {
+        "name": "describe",
+        "line": 341
+      },
+      {
+        "name": "forward",
+        "line": 346
+      },
+      {
+        "name": "detect_and_describe",
+        "line": 377
+      },
+      {
+        "name": "match",
+        "line": 404
+      }
+    ]
+  },
+  {
+    "path": "@VISMATCH_ROOT@/third_party/LoMa/src/loma/device.py",
+    "sha256": "cbceeb4cba9b6e539d8737fcece3ef2c60495de14302c3a837deb4f8a79476c3",
+    "symbols": []
+  },
+  {
+    "path": "@VISMATCH_ROOT@/third_party/LoMa/src/loma/descriptor/dedode.py",
+    "sha256": "94d11e6ce9a8514015de816c79519cd96464a437852d02620461ae7ac4ca3414",
+    "symbols": [
+      {
+        "name": "DeDoDeDescriptor",
+        "line": 18
+      },
+      {
+        "name": "Decoder",
+        "line": 126
+      },
+      {
+        "name": "ConvRefiner",
+        "line": 147
+      },
+      {
+        "name": "VGG",
+        "line": 227
+      },
+      {
+        "name": "FrozenDINOv2",
+        "line": 254
+      },
+      {
+        "name": "VGG_DINOv2",
+        "line": 298
+      },
+      {
+        "name": "dedode_descriptor_B",
+        "line": 311
+      },
+      {
+        "name": "dedode_descriptor_G",
+        "line": 354
+      },
+      {
+        "name": "Cfg",
+        "line": 20
+      },
+      {
+        "name": "__init__",
+        "line": 26
+      },
+      {
+        "name": "load_pretrained",
+        "line": 50
+      },
+      {
+        "name": "forward",
+        "line": 69
+      },
+      {
+        "name": "describe_keypoints",
+        "line": 93
+      },
+      {
+        "name": "read_image",
+        "line": 111
+      },
+      {
+        "name": "describe_keypoints_from_path",
+        "line": 121
+      },
+      {
+        "name": "__init__",
+        "line": 127
+      },
+      {
+        "name": "forward",
+        "line": 136
+      },
+      {
+        "name": "__init__",
+        "line": 148
+      },
+      {
+        "name": "create_block",
+        "line": 183
+      },
+      {
+        "name": "forward",
+        "line": 215
+      },
+      {
+        "name": "__init__",
+        "line": 228
+      },
+      {
+        "name": "forward",
+        "line": 240
+      },
+      {
+        "name": "__init__",
+        "line": 255
+      },
+      {
+        "name": "forward",
+        "line": 282
+      },
+      {
+        "name": "__init__",
+        "line": 299
+      },
+      {
+        "name": "forward",
+        "line": 305
+      }
+    ]
+  },
+  {
+    "path": "@VISMATCH_ROOT@/third_party/LoMa/src/loma/detector/dad.py",
+    "sha256": "50d106529edc672125335263a6face9c47c201d072115d1b629171b29112a7c1",
+    "symbols": [
+      {
+        "name": "_images_from_detector_input",
+        "line": 21
+      },
+      {
+        "name": "DaD",
+        "line": 31
+      },
+      {
+        "name": "Decoder",
+        "line": 227
+      },
+      {
+        "name": "ConvRefiner",
+        "line": 247
+      },
+      {
+        "name": "VGG19",
+        "line": 328
+      },
+      {
+        "name": "VGG",
+        "line": 350
+      },
+      {
+        "name": "dedode_detector_S",
+        "line": 378
+      },
+      {
+        "name": "Cfg",
+        "line": 33
+      },
+      {
+        "name": "__init__",
+        "line": 48
+      },
+      {
+        "name": "topleft",
+        "line": 87
+      },
+      {
+        "name": "forward_impl",
+        "line": 90
+      },
+      {
+        "name": "forward",
+        "line": 116
+      },
+      {
+        "name": "detect",
+        "line": 156
+      },
+      {
+        "name": "load_image",
+        "line": 167
+      },
+      {
+        "name": "detect_from_path",
+        "line": 183
+      },
+      {
+        "name": "to_pixel_coords",
+        "line": 196
+      },
+      {
+        "name": "to_normalized_coords",
+        "line": 212
+      },
+      {
+        "name": "__init__",
+        "line": 228
+      },
+      {
+        "name": "forward",
+        "line": 236
+      },
+      {
+        "name": "__init__",
+        "line": 248
+      },
+      {
+        "name": "create_block",
+        "line": 283
+      },
+      {
+        "name": "forward",
+        "line": 315
+      },
+      {
+        "name": "__init__",
+        "line": 329
+      },
+      {
+        "name": "forward",
+        "line": 336
+      },
+      {
+        "name": "__init__",
+        "line": 351
+      },
+      {
+        "name": "forward",
+        "line": 363
+      }
+    ]
+  }
+]

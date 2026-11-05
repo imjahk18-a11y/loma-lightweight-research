@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "@RESEARCH_ROOT@/phase10/scripts/analyze.py", line 149, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "@RESEARCH_ROOT@/phase10/scripts/analyze.py", line 73, in main
+    ready=[name for name in settings if cohort(name)]
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "@RESEARCH_ROOT@/phase10/scripts/analyze.py", line 73, in <listcomp>
+    ready=[name for name in settings if cohort(name)]
+                                        ^^^^^^^^^^^^
+  File "@RESEARCH_ROOT@/phase10/scripts/analyze.py", line 20, in cohort
+    assert len(allrows)==5*len(unique) and len(ids)==len(unique)
+                                           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError

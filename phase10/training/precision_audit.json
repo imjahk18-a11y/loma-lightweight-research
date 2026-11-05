@@ -1,0 +1,11 @@
+{
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "Linear_output_dtype_observations": {
+    "torch.float32": 3400
+  },
+  "AMP_used": false,
+  "TF32_used": false,
+  "only_Transformer_gradients": true
+}

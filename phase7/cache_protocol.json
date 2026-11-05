@@ -1,0 +1,19 @@
+{
+  "scope":"separate development experiment after frozen final evaluation",
+  "models":[{"model":"full","dtype":"bf16"},{"model":"full","dtype":"fp16"}],
+  "kmin":0,"kmax_exclusive":100,"repetitions":5,"warmup":10,
+  "workloads":["uncached","cold","online"],
+  "capacity_entries":64,"capacity_payload_bytes":268435456,
+  "policy":"GPU-resident exact-image LRU; start empty each repetition; original k order; never prefetch future requested maps",
+  "key":"decoded RGB shape+pixels, model/checkpoint/code fingerprint, precision, preprocessing and keypoint settings; not k, GT pose or GT heading",
+  "cached_values":"normalized map keypoints and pre-matching DeDoDe descriptors only; pair-dependent transformer outputs never cached",
+  "preprocessing":"same reference wrapper; image H2D and resize still occur even on feature hits",
+  "cold":"clear entries before every request; all map features computed online; records miss/build overhead",
+  "online":"one causal pass from empty LRU; warm-hit latency only on actual past-map hits; no forced 100% warm scenario",
+  "navigation_limit":"T1 supplies correct map block; random k sequence has no flight timestamps/trajectory; observed hit rate and speed are NOT real navigation performance",
+  "accuracy":"all matched-point hashes, inliers, pose and success must equal same-precision uncached reference on every development k and repeat",
+  "storage":"resident GPU payload measured; one actual entry serialized after timing for disk-size evidence; no persistent disk lookup backend claimed",
+  "cost":"build cost occurs on misses and is included in end-to-end; never subtract build twice; clone/hash overhead reported separately",
+  "timing":"synchronized compute and disk E2E; CUDA events for UAV/map detector/descriptor and matching; scoring/output outside timed region; event/finite guards included in all modes",
+  "phase6_runtime_files_modified":false,"final_inference_tuned_after_results":false
+}

@@ -1,0 +1,7 @@
+{
+  "gpu": "0, NVIDIA RTX A6000, 49140, 15, 0",
+  "remaining_compute_processes": "",
+  "all_experiment_GPU_processes_finished": true,
+  "final_and_cache_experiments_completed": true,
+  "no_Git_operations": true
+}

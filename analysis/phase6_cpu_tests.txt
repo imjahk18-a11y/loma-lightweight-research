@@ -1,0 +1,15 @@
+test_documented_revision_preserves_reference_ast (__main__.SourceIsolationTests.test_documented_revision_preserves_reference_ast) ... ok
+test_only_documented_runtime_hash_difference_is_allowed (__main__.SourceIsolationTests.test_only_documented_runtime_hash_difference_is_allowed) ... ok
+test_reference_seed_change_is_not_hidden (__main__.SourceIsolationTests.test_reference_seed_change_is_not_hidden) ... ok
+test_duplicate_k_is_rejected (__main__.StatisticsTests.test_duplicate_k_is_rejected) ... ok
+test_nonfinite_latency_is_rejected (__main__.StatisticsTests.test_nonfinite_latency_is_rejected) ... ok
+test_prediction_change_across_repeats_is_rejected (__main__.StatisticsTests.test_prediction_change_across_repeats_is_rejected) ... ok
+test_random_initialization_cannot_be_reported (__main__.StatisticsTests.test_random_initialization_cannot_be_reported) ... ok
+test_timing_repeats_do_not_inflate_accuracy_n (__main__.StatisticsTests.test_timing_repeats_do_not_inflate_accuracy_n) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.191s
+
+OK
+  condition model precision  params  checkpoint_bytes  weight_MB  n_unique_samples  timing_measurements  repetitions  success_count  success_10m_pct  mean_error_m  median_error_m  inlier_mean  inlier_median  compute_mean_ms  compute_median_ms  compute_p95_ms  fps_compute  disk_mean_ms  disk_median_ms  disk_p95_ms  fps_disk  io_mean_ms  outer_geometry_mean_ms  peak_allocated_mib  peak_reserved_mib  model_init_sec  model_init_median_sec  repeat_predictions_identical  recovered  regressed  accuracy_delta_pp  accuracy_delta_ci95_low_pp  accuracy_delta_ci95_high_pp  mcnemar_p  compute_speedup  speedup_ci95_low  speedup_ci95_high  mean_error_delta_m  mcnemar_p_holm
+A_full_fp32  full      fp32      10                40    0.00004                 5                   10            2              3             60.0           5.2             2.0         20.0           20.0             10.5               10.5            11.0    95.238095          11.5            11.5         12.0 86.956522         1.0                     1.0               100.0              120.0             1.0                    1.0                          True          0          0                0.0                         0.0                          0.0        1.0              1.0               1.0                1.0                 0.0             NaN

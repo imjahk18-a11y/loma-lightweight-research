@@ -1,0 +1,387 @@
+source_relative_path,bytes,reason
+README.md,13631,outside Phase6-12/common-code scope
+assets/weights/loma_B128.pth,127498077,outside Phase6-12/common-code scope
+phase10/targets/review_contact_sheet.png,4901242,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase10/targets/review_row0.png,996129,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase10/targets/review_row11400.png,917953,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase10/targets/review_row2400.png,1035549,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase10/targets/review_row5400.png,957416,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase10/targets/review_row8400.png,990106,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase10/targets/row_0.pt,18948805,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase10/targets/row_11400.pt,18946181,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase10/targets/row_2400.pt,18948101,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase10/targets/row_5400.pt,18947077,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase10/training/pilot_B128.pth,127484217,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/images/row0_map.png,611019,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/images/row0_uav.png,151690,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/images/row11400_map.png,583171,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/images/row11400_uav.png,130329,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/images/row2400_map.png,638943,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/images/row2400_uav.png,155523,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/images/row5400_map.png,623213,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/images/row5400_uav.png,136523,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/overviews/row0_overview.png,1039937,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/overviews/row11400_overview.png,953342,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/overviews/row2400_overview.png,1078410,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/overviews/row5400_overview.png,999255,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp103_813.png,46901,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp1134_593.png,57688,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp132_426.png,49658,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp1661_1657.png,59193,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp1794_657.png,55897,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp209_1525.png,58752,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp21_11.png,58702,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp237_708.png,57502,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp257_542.png,53672,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp285_365.png,58200,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp311_771.png,54534,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp358_1261.png,56220,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp507_1683.png,52588,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp58_349.png,58598,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp612_790.png,57161,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp630_1693.png,57384,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp656_1663.png,49868,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp766_686.png,56687,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp78_571.png,58952,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row0_kp980_68.png,59332,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp126_1921.png,51270,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp1546_1257.png,51878,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp156_868.png,52345,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp1854_1424.png,53839,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp1924_1482.png,54794,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp197_1678.png,46560,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp203_480.png,47304,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp260_1867.png,53537,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp279_655.png,53058,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp41_1726.png,52384,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp424_1299.png,50135,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp436_1372.png,55369,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp460_1222.png,53828,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp507_29.png,54225,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp534_801.png,55255,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp767_1171.png,55431,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp811_181.png,52912,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp8_130.png,53527,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp91_738.png,53998,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row11400_kp9_357.png,54179,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp106_1673.png,60960,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp1189_1879.png,61883,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp1197_1385.png,49131,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp1219_1926.png,57792,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp1320_1658.png,47243,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp1356_308.png,56935,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp13_320.png,60724,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp1663_1242.png,58413,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp1700_1268.png,59387,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp172_998.png,60298,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp1822_958.png,59797,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp1914_1870.png,56028,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp266_1456.png,54816,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp304_649.png,57269,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp322_1322.png,59744,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp42_177.png,61255,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp603_167.png,59790,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp714_1839.png,55791,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp91_423.png,61436,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row2400_kp92_1975.png,56677,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp1032_1278.png,60179,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp1128_764.png,31277,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp1352_1947.png,57553,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp1431_1853.png,56299,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp1437_1022.png,54429,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp1453_1986.png,57302,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp1516_1673.png,52430,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp161_1830.png,57839,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp174_496.png,59122,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp201_288.png,53729,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp307_869.png,59043,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp313_1619.png,61996,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp31_735.png,58958,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp46_1378.png,48456,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp552_1723.png,45147,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp599_939.png,54899,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp730_671.png,57059,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp750_386.png,57823,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp754_1913.png,57657,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase11/annotations/patches/row5400_kp966_477.png,44642,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase13/analysis/archive_annotation_inventory.json,2446,outside Phase6-12/common-code scope
+phase13/analysis/gt_audit.log,209,outside Phase6-12/common-code scope
+phase13/analysis/local_annotation_candidates.json,12288,outside Phase6-12/common-code scope
+phase13/analysis/local_csv_headers.json,394791,outside Phase6-12/common-code scope
+phase13/analysis/metadata_read_provenance.json,332,outside Phase6-12/common-code scope
+phase13/analysis/protected_before.json,1829,outside Phase6-12/common-code scope
+phase13/analysis/search_scope.json,779,outside Phase6-12/common-code scope
+phase13/gt_annotation_audit.json,1632,outside Phase6-12/common-code scope
+phase13/scripts/audit_gt.py,11032,outside Phase6-12/common-code scope
+phase14_generalization/README.md,12260,outside Phase6-12/common-code scope
+phase14_generalization/analysis/conditional_random_split.json,744,outside Phase6-12/common-code scope
+phase14_generalization/analysis/historical_heading_pairs.csv,360005,outside Phase6-12/common-code scope
+phase14_generalization/analysis/preservation_check.json,591,outside Phase6-12/common-code scope
+phase14_generalization/analysis/research_direction.md,3077,outside Phase6-12/common-code scope
+phase14_generalization/analysis/stage1_summary.json,970,outside Phase6-12/common-code scope
+phase14_generalization/analysis/training_progress_epoch1.json,1177,outside Phase6-12/common-code scope
+phase14_generalization/checkpoint_exposure_audit.csv,1127,outside Phase6-12/common-code scope
+phase14_generalization/dataset_overlap_audit.csv,1641,outside Phase6-12/common-code scope
+phase14_generalization/generalization_comparison.csv,1038,outside Phase6-12/common-code scope
+phase14_generalization/heading_ablation.csv,3088,outside Phase6-12/common-code scope
+phase14_generalization/historical_result_audit.csv,1956,outside Phase6-12/common-code scope
+phase14_generalization/logs/all_cpu_tests.log,1047,outside Phase6-12/common-code scope
+phase14_generalization/logs/citya_input_seal.log,160,outside Phase6-12/common-code scope
+phase14_generalization/logs/preservation_check.log,209,outside Phase6-12/common-code scope
+phase14_generalization/logs/retraining_citya_R1_v1.log,15447,outside Phase6-12/common-code scope
+phase14_generalization/logs/retraining_citya_R1_v1_summary.log,2127,outside Phase6-12/common-code scope
+phase14_generalization/logs/retraining_cpu_tests.log,2017,outside Phase6-12/common-code scope
+phase14_generalization/logs/retraining_cpu_tests_v2.log,3228,outside Phase6-12/common-code scope
+phase14_generalization/logs/retraining_cpu_tests_v3.log,717,outside Phase6-12/common-code scope
+phase14_generalization/logs/retraining_prepare.log,480,outside Phase6-12/common-code scope
+phase14_generalization/logs/retraining_smoke_v1.log,1135,outside Phase6-12/common-code scope
+phase14_generalization/logs/stage1_audit.log,96,outside Phase6-12/common-code scope
+phase14_generalization/protocol_comparison.json,647,outside Phase6-12/common-code scope
+phase14_generalization/retraining/assets/vgg16-397923af.pth,553433881,outside Phase6-12/common-code scope
+phase14_generalization/retraining/freeze.json,4871,outside Phase6-12/common-code scope
+phase14_generalization/retraining/input_image_sha256.csv,2994190,outside Phase6-12/common-code scope
+phase14_generalization/retraining/input_seal.json,712,outside Phase6-12/common-code scope
+phase14_generalization/retraining/manifests/development.csv,2166248,outside Phase6-12/common-code scope
+phase14_generalization/retraining/manifests/train.csv,3323847,outside Phase6-12/common-code scope
+phase14_generalization/retraining/protected_benchmark_before.json,18885,outside Phase6-12/common-code scope
+phase14_generalization/retraining/protected_phases_before.json,3105,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/best_at_epoch_001.json,235,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/best_at_epoch_002.json,234,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/best_model.pth,68570485,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/completed.json,578,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/environment.json,446,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/epoch_001.pth,180424011,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/epoch_002.pth,180424011,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/epoch_003.pth,180424011,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/epoch_004.pth,180424011,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/epoch_005.pth,180424011,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/epoch_006.pth,180424011,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/epoch_007.pth,180424011,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/epoch_008.pth,180424011,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/epoch_009.pth,180424011,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/epoch_010.pth,180424011,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/epoch_011.pth,180424011,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/epoch_012.pth,180424011,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/epochs.csv,3096,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/final_summary.json,2127,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/frozen_run.json,5274,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/gradient_audit.json,2327,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/inference_export.json,308,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/model.json,529,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/process_exit.json,26,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/citya_R1_v1/started.json,136,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/smoke_v1/best_at_epoch_001.json,232,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/smoke_v1/completed.json,559,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/smoke_v1/environment.json,446,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/smoke_v1/epoch_001.pth,180423947,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/smoke_v1/epochs.csv,453,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/smoke_v1/frozen_run.json,5273,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/smoke_v1/gradient_audit.json,2335,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/smoke_v1/model.json,527,outside Phase6-12/common-code scope
+phase14_generalization/retraining/runs/smoke_v1/started.json,129,outside Phase6-12/common-code scope
+phase14_generalization/retraining/smoke_checkpoint_verification.json,309,outside Phase6-12/common-code scope
+phase14_generalization/retraining/split_audit.json,1994,outside Phase6-12/common-code scope
+phase14_generalization/scripts/audit.py,14364,outside Phase6-12/common-code scope
+phase14_generalization/scripts/bearing_fresh_model.py,2805,outside Phase6-12/common-code scope
+phase14_generalization/scripts/bearing_train_data.py,4468,outside Phase6-12/common-code scope
+phase14_generalization/scripts/check_preservation.py,2352,outside Phase6-12/common-code scope
+phase14_generalization/scripts/prepare_retraining.py,6866,outside Phase6-12/common-code scope
+phase14_generalization/scripts/retrain_common.py,2237,outside Phase6-12/common-code scope
+phase14_generalization/scripts/seal_citya_images.py,2767,outside Phase6-12/common-code scope
+phase14_generalization/scripts/start_bearing_training.sh,791,outside Phase6-12/common-code scope
+phase14_generalization/scripts/summarize_run.py,3840,outside Phase6-12/common-code scope
+phase14_generalization/scripts/train_bearing.py,14120,outside Phase6-12/common-code scope
+phase14_generalization/tests/test_audit.py,1038,outside Phase6-12/common-code scope
+phase14_generalization/tests/test_retraining.py,3639,outside Phase6-12/common-code scope
+phase7/runs/cache_development_v1/bf16_cold/r0/representative_map_feature.pt,2124605,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase7/runs/cache_development_v1/bf16_online/r0/representative_map_feature.pt,2124605,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase7/runs/cache_development_v1/fp16_cold/r0/representative_map_feature.pt,2124605,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase7/runs/cache_development_v1/fp16_online/r0/representative_map_feature.pt,2124605,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase7/runs/cache_smoke_v1/bf16_cold/r0/representative_map_feature.pt,2124605,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase7/runs/cache_smoke_v1/bf16_online/r0/representative_map_feature.pt,2124605,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase7/runs/cache_smoke_v1/fp16_cold/r0/representative_map_feature.pt,2124605,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+phase7/runs/cache_smoke_v1/fp16_online/r0/representative_map_feature.pt,2124605,"image, checkpoint, tensor cache or unsupported binary; regenerate locally"
+three_model_benchmark/ARTIFACT_SHA256.json,19344,outside Phase6-12/common-code scope
+three_model_benchmark/README.md,19720,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/bearing_cpu_strict_load.json,1822,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/development_matrix_status.json,2302,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/failure_strata.csv,3997,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/gpu_after.json,289,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/legacy_reconciliation.csv,183,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/legacy_success_decomposition.csv,132,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/native_Bearing_comparison.csv,1963,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/native_Bearing_pairs.csv,8588,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/native_input_sensitivity.json,462,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/official_download.json,4909,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/overlap.csv,9311,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/paired_comparisons.csv,2636,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/protected_before.json,2795,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/protocol_A_not_executed.csv,219,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/report_validation.json,856,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/smoke_matrix_status.json,2206,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/success_transitions.csv,23688,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/summary.json,14532,outside Phase6-12/common-code scope
+three_model_benchmark/analysis/verification.json,955,outside Phase6-12/common-code scope
+three_model_benchmark/assets/Bearing_UAV.zip,131126692,outside Phase6-12/common-code scope
+three_model_benchmark/assets/bearinguav_source.tar.gz,4056459,outside Phase6-12/common-code scope
+three_model_benchmark/assets/cross_view/best_model.pth,68570786,outside Phase6-12/common-code scope
+three_model_benchmark/assets/cross_view/training_configure.json,9696,outside Phase6-12/common-code scope
+three_model_benchmark/comparison.csv,2578,outside Phase6-12/common-code scope
+three_model_benchmark/configs/freeze.json,2256,outside Phase6-12/common-code scope
+three_model_benchmark/failure_analysis.csv,60464,outside Phase6-12/common-code scope
+three_model_benchmark/input_manifest.csv,29026,outside Phase6-12/common-code scope
+three_model_benchmark/latency_breakdown.csv,9180,outside Phase6-12/common-code scope
+three_model_benchmark/logs/analysis.log,7673,outside Phase6-12/common-code scope
+three_model_benchmark/logs/cli_analysis_help.txt,240,outside Phase6-12/common-code scope
+three_model_benchmark/logs/cli_matrix_help.txt,501,outside Phase6-12/common-code scope
+three_model_benchmark/logs/cpu_tests.log,868,outside Phase6-12/common-code scope
+three_model_benchmark/logs/development_b128.log,87194,outside Phase6-12/common-code scope
+three_model_benchmark/logs/development_bearing.log,88409,outside Phase6-12/common-code scope
+three_model_benchmark/logs/development_bearing_native.log,88396,outside Phase6-12/common-code scope
+three_model_benchmark/logs/development_full.log,87133,outside Phase6-12/common-code scope
+three_model_benchmark/logs/development_matrix.log,242,outside Phase6-12/common-code scope
+three_model_benchmark/logs/official_download.log,544,outside Phase6-12/common-code scope
+three_model_benchmark/logs/reanalysis.log,7673,outside Phase6-12/common-code scope
+three_model_benchmark/logs/smoke_b128.log,4203,outside Phase6-12/common-code scope
+three_model_benchmark/logs/smoke_bearing.log,4274,outside Phase6-12/common-code scope
+three_model_benchmark/logs/smoke_bearing_native.log,4282,outside Phase6-12/common-code scope
+three_model_benchmark/logs/smoke_full.log,4197,outside Phase6-12/common-code scope
+three_model_benchmark/logs/smoke_matrix.log,218,outside Phase6-12/common-code scope
+three_model_benchmark/logs/verification.log,96,outside Phase6-12/common-code scope
+three_model_benchmark/model_inventory.csv,850,outside Phase6-12/common-code scope
+three_model_benchmark/per_sample_results.csv,200966,outside Phase6-12/common-code scope
+three_model_benchmark/protocol_audit.json,1474,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/analysis/legacy_reconciliation.csv,183,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/analysis/native_Bearing_comparison.csv,1963,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/analysis/native_Bearing_pairs.csv,8588,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/analysis/overlap.csv,9311,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/analysis/paired_comparisons.csv,2636,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/analysis/protocol_A_not_executed.csv,219,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/analysis/success_transitions.csv,23688,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/analysis/summary.json,10871,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/comparison.csv,2578,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/failure_analysis.csv,60464,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/latency_breakdown.csv,9180,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/model_inventory.csv,850,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/per_sample_results.csv,200966,outside Phase6-12/common-code scope
+three_model_benchmark/reanalysis_verified/smoke_results.csv,2489,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_b128/completed.json,238,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_b128/diagnostics.jsonl,189574,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_b128/environment.json,430,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_b128/model.json,1990,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_b128/precision_audit.json,387,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_b128/profile.csv,144115,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_b128/protocol.json,3880,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_b128/samples.csv,347948,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing/completed.json,241,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing/diagnostics.jsonl,117626,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing/environment.json,430,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing/model.json,1915,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing/precision_audit.json,147,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing/profile.csv,70920,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing/protocol.json,3883,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing/samples.csv,305110,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing_native/completed.json,241,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing_native/diagnostics.jsonl,117621,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing_native/environment.json,430,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing_native/model.json,1915,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing_native/precision_audit.json,147,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing_native/profile.csv,70874,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing_native/protocol.json,3882,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_bearing_native/samples.csv,303088,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_full/completed.json,238,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_full/diagnostics.jsonl,192260,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_full/environment.json,430,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_full/model.json,2435,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_full/precision_audit.json,387,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_full/profile.csv,159606,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_full/protocol.json,3880,outside Phase6-12/common-code scope
+three_model_benchmark/runs/development_full/samples.csv,350726,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_b128/completed.json,229,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_b128/diagnostics.jsonl,9614,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_b128/environment.json,430,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_b128/model.json,1989,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_b128/precision_audit.json,387,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_b128/profile.csv,7245,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_b128/protocol.json,833,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_b128/samples.csv,17888,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing/completed.json,232,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing/diagnostics.jsonl,5886,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing/environment.json,430,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing/model.json,1914,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing/precision_audit.json,147,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing/profile.csv,3558,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing/protocol.json,836,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing/samples.csv,15603,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing_native/completed.json,232,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing_native/diagnostics.jsonl,5886,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing_native/environment.json,430,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing_native/model.json,1916,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing_native/precision_audit.json,147,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing_native/profile.csv,3555,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing_native/protocol.json,836,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_bearing_native/samples.csv,15524,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_full/completed.json,229,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_full/diagnostics.jsonl,9616,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_full/environment.json,430,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_full/model.json,2434,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_full/precision_audit.json,387,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_full/profile.csv,8014,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_full/protocol.json,834,outside Phase6-12/common-code scope
+three_model_benchmark/runs/smoke_full/samples.csv,17869,outside Phase6-12/common-code scope
+three_model_benchmark/scripts/analyze.py,17052,outside Phase6-12/common-code scope
+three_model_benchmark/scripts/bearing_adapter.py,6383,outside Phase6-12/common-code scope
+three_model_benchmark/scripts/bench_common.py,863,outside Phase6-12/common-code scope
+three_model_benchmark/scripts/data_adapter.py,1796,outside Phase6-12/common-code scope
+three_model_benchmark/scripts/fetch_official.py,3733,outside Phase6-12/common-code scope
+three_model_benchmark/scripts/metrics.py,981,outside Phase6-12/common-code scope
+three_model_benchmark/scripts/post_analysis.py,3460,outside Phase6-12/common-code scope
+three_model_benchmark/scripts/prepare.py,4776,outside Phase6-12/common-code scope
+three_model_benchmark/scripts/report.py,24433,outside Phase6-12/common-code scope
+three_model_benchmark/scripts/run_matrix.py,2284,outside Phase6-12/common-code scope
+three_model_benchmark/scripts/run_model.py,14798,outside Phase6-12/common-code scope
+three_model_benchmark/scripts/verify.py,5810,outside Phase6-12/common-code scope
+three_model_benchmark/smoke_results.csv,2489,outside Phase6-12/common-code scope
+three_model_benchmark/tests/test_benchmark.py,2245,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/LICENSE,10769,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/README.md,9613,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/__init__.py,0,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/config/__init__.py,0,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/config/base_info.py,13075,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/config/paths.py,4481,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/__init__.py,0,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/models/__init__.py,1151,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/models/core/__init__.py,0,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/models/core/registry.py,846,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/models/posaglreg/__init__.py,0,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/models/posaglreg/models.py,30661,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/sceneGraphEncodingNet/nets.py,6310,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/sceneGraphEncodingNet/non_local_dot_product.py,5984,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/test/__init__.py,0,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/test/cvphr_test.py,29752,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/train/__init__.py,0,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/train/cvphr_train.py,33405,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/utils/__init__.py,0,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/utils/utils.py,84506,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/cvphr/utils/utils_transform.py,5838,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/envset.md,971,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/naver/__init__.py,0,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/naver/__main__.py,0,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/naver/runners/__init__.py,0,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/naver/runners/nav.py,57511,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/naver/runners/visnav.py,11922,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/requirements.txt,624,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/scripts/cvphr_test.sh,1438,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/scripts/cvphr_train.sh,1344,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/scripts/run_nav.sh,519,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/source/__init__.py,0,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/source/city8_25pp_4096bc_rsi_id/city8_25pp_4096bc_rsi_id.txt,687,outside Phase6-12/common-code scope
+three_model_benchmark/vendor/bearinguav/source/uav_logo.py,10146,outside Phase6-12/common-code scope
+phase12/annotations/images/row2400_uav.png,155523,symlink/imagery deliberately not copied
+phase12/annotations/images/row2400_map.png,638943,symlink/imagery deliberately not copied
+phase12/annotations/images/row0_map.png,611019,symlink/imagery deliberately not copied
+phase12/annotations/images/row5400_uav.png,136523,symlink/imagery deliberately not copied
+phase12/annotations/images/row11400_uav.png,130329,symlink/imagery deliberately not copied
+phase12/annotations/images/row5400_map.png,623213,symlink/imagery deliberately not copied
+phase12/annotations/images/row0_uav.png,151690,symlink/imagery deliberately not copied
+phase12/annotations/images/row11400_map.png,583171,symlink/imagery deliberately not copied

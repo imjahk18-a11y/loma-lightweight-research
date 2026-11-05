@@ -1,0 +1,5 @@
+dtype,mode,subset,unique_queries,timing_rows,mean_compute_ms,median_compute_ms,p95_compute_ms,reference_same_query_mean_ms,speedup_same_query_subset,peak_allocated_mib,interpretation
+bf16,cold,cold_miss,5,5,214.3479746300727,188.3375010220334,296.1852764710784,215.90383439324796,1.0072585699298553,3381.2978515625,conditional on past supplied-map query; not 100% hit navigation throughput
+bf16,online,cold_miss,5,5,214.48906615842134,186.3023939076811,299.52697672415525,215.90383439324796,1.006595992328027,3389.3603515625,conditional on past supplied-map query; not 100% hit navigation throughput
+fp16,cold,cold_miss,5,5,207.52562559209764,179.66633301693946,291.8577596312389,206.9022127892822,0.9969959719382281,3381.2978515625,conditional on past supplied-map query; not 100% hit navigation throughput
+fp16,online,cold_miss,5,5,206.55890479683876,179.72179292701185,288.0890866043046,206.9022127892822,1.0016620343372806,3389.3603515625,conditional on past supplied-map query; not 100% hit navigation throughput

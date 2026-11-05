@@ -1,0 +1,20 @@
+{
+  "tokens": [
+    "@DATASET_ZIP@",
+    "@NEW_WEIGHTS_CACHE@",
+    "@ORIGINAL_E3E4_PROJECT@",
+    "@PYTHON@",
+    "@PYTHON_BASE@",
+    "@REFERENCE_EXPERIMENT@",
+    "@REFERENCE_PROJECT@",
+    "@RESEARCH_ROOT@",
+    "@SINGAPORE_DATA@",
+    "@SYSTEM_PYTHON@",
+    "@USER_HOME@",
+    "@VISMATCH_ROOT@",
+    "@WEIGHTS_CACHE@"
+  ],
+  "meaning": "Historical text path placeholders. tools/prepare_workspace.py resolves them in an ignored local workspace.",
+  "GPU_UUID_and_server_hostname": "intentionally redacted, not needed for reproducing algorithms",
+  "hashes": "source hashes record original bytes; export hashes attest redacted archive bytes. Never present a redacted file as byte-identical."
+}

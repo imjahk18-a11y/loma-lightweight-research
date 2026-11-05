@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "scope": "Private Phase6-12 archive only",
+  "source_files_copied": 1544,
+  "original_byte_identical_files": 1082,
+  "redacted_source_files": 462,
+  "source_and_export_hashes_recorded": true,
+  "numeric_research_results_checked": true,
+  "python_files_syntax_checked": 88,
+  "unresolved_local_imports": [],
+  "unbundled_external_team_dependency": "imatch: explicitly excluded, required for full GPU replay",
+  "files_ge_50MB": [],
+  "binary_data_or_weights_in_payload": [],
+  "credential_patterns_found": [],
+  "personal_server_paths_or_GPU_UUID_found": [],
+  "preservation": {
+    "checked": true,
+    "research_files": 1919,
+    "team_files_including_git_metadata": 483,
+    "external_metadata_files": 3,
+    "changed_or_missing_files": 0,
+    "originals_written": false,
+    "team_HEAD_index_refs_objects_verified_by_hash": true
+  },
+  "licenses": "LoMa MIT and VisMatch BSD notices included; no blanket license granted to dataset/weights/team code",
+  "metadata_private_archival_permission": "explicitly confirmed by user2026-11-05",
+  "remote_configured_by_exporter": false,
+  "push_or_PR": false,
+  "GPU_run_during_export": false
+}

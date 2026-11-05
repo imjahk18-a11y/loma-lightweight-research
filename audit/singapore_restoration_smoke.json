@@ -1,0 +1,13 @@
+{
+  "restored_pairs": 5,
+  "k_range": [
+    0,
+    4
+  ],
+  "source_images_and_output_JPEG_SHA256_verified": true,
+  "all_manifest_rows_retained": 1000,
+  "image_subset_only": true,
+  "original_harness_pixel_identity_verified": false,
+  "new_GT_or_indices_generated": false,
+  "opencv": "4.12.0"
+}

@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "group": "phase6_statistics",
+      "returncode": 0,
+      "tests_run": 5,
+      "log": "phase6_statistics.log"
+    },
+    {
+      "group": "phase7_lru",
+      "returncode": 0,
+      "tests_run": 5,
+      "log": "phase7_lru.log"
+    },
+    {
+      "group": "phase7_analysis",
+      "returncode": 0,
+      "tests_run": 4,
+      "log": "phase7_analysis.log"
+    },
+    {
+      "group": "phase8_failure_analysis",
+      "returncode": 0,
+      "tests_run": 6,
+      "log": "phase8_failure_analysis.log"
+    },
+    {
+      "group": "phase9_adapter_and_stats",
+      "returncode": 0,
+      "tests_run": 20,
+      "log": "phase9_adapter_and_stats.log"
+    },
+    {
+      "group": "phase12_review_and_losses",
+      "returncode": 0,
+      "tests_run": 20,
+      "log": "phase12_review_and_losses.log"
+    }
+  ],
+  "tests_run": 60,
+  "not_run": [
+    {
+      "tests": "Phase6 SourceIsolationTests (3), Phase7 original_frozen_files_are_unchanged (1)",
+      "reason": "Depend on original private runtime paths/hash identity. They are retained; source preservation is separately checked by export manifest and original snapshot."
+    }
+  ],
+  "actual_GPU_inference": false,
+  "training": false,
+  "human_labels_created": false,
+  "phase6_CPU_metadata_callback": "Archive code hashes only; original model-runtime equality not certified, statistics unchanged."
+}

@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "preserved_phase_artifacts": {
+    "phase6": 492,
+    "phase7": 623,
+    "phase8": 25,
+    "phase9": 56,
+    "phase10": 256
+  },
+  "original_weights_verified": 4,
+  "pilot_readonly_sha256": "3d88e37c10bc289c2b2bcd4dfe82296a434035ce7d1209adf504908871e1e8d6",
+  "source_files": 43,
+  "reuse_contexts": {
+    "dev_b128": {
+      "manifest_sha256": "2b7add26041d87a872c86bfa680f50233b80bdfe8b9dce10f8e712338400a7ed",
+      "threshold": 0.1,
+      "active_checkpoint": "b509cb295b543e6eae37dea76185e805c4e87ff7e35e0a84cad301be1b5984fc"
+    },
+    "dev_t015": {
+      "manifest_sha256": "2b7add26041d87a872c86bfa680f50233b80bdfe8b9dce10f8e712338400a7ed",
+      "threshold": 0.15,
+      "active_checkpoint": "b509cb295b543e6eae37dea76185e805c4e87ff7e35e0a84cad301be1b5984fc"
+    },
+    "dev_pilot_student": {
+      "manifest_sha256": "2b7add26041d87a872c86bfa680f50233b80bdfe8b9dce10f8e712338400a7ed",
+      "threshold": 0.1,
+      "active_checkpoint": "3d88e37c10bc289c2b2bcd4dfe82296a434035ce7d1209adf504908871e1e8d6"
+    }
+  },
+  "unique_images": 100,
+  "unique_scenes": 75,
+  "human_labels_available": false,
+  "new_training_optimizer_steps": 0,
+  "Git_operations": false
+}

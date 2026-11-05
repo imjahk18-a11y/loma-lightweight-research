@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "unique_n": 100,
+  "profiling_separate_from_latency": false,
+  "checkpoint": "phase10/training/pilot_B128.pth",
+  "GT_heading_input": false,
+  "source_sha256": "01ce7788758bbd1b634cf8284b59f44dade1a030fc84efa86f2c0bd6fc7cf937"
+}

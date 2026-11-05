@@ -1,0 +1,38 @@
+{
+  "phase": "smoke",
+  "outcomes": [
+    {
+      "condition": "A_full_fp32",
+      "repeat": 0,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_smoke_v1/A_full_fp32/r0"
+    },
+    {
+      "condition": "B_full_bf16",
+      "repeat": 0,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_smoke_v1/B_full_bf16/r0"
+    },
+    {
+      "condition": "C_full_fp16",
+      "repeat": 0,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_smoke_v1/C_full_fp16/r0"
+    },
+    {
+      "condition": "D_b128_fp32",
+      "repeat": 0,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_smoke_v1/D_b128_fp32/r0"
+    },
+    {
+      "condition": "E_b128_fp16",
+      "repeat": 0,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_smoke_v1/E_b128_fp16/r0"
+    }
+  ],
+  "failed_conditions": [],
+  "complete": true,
+  "note": "Failed precision conditions are excluded, never reclassified as ordinary matching failures"
+}

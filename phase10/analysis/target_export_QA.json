@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "actual_pairs": 5,
+  "shared_order_checked": true,
+  "teacher_and_student_score_shape": [
+    1,
+    2048,
+    2048
+  ],
+  "QA_student_matcher_extra_compute_in_generation_time": true,
+  "true_correspondence_precision_GT_available": false
+}

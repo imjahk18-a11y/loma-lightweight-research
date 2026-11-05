@@ -1,0 +1,77 @@
+{
+  "name": "nll_kl",
+  "status": "DESIGN_ONLY_EXECUTION_DISABLED",
+  "execution_permitted": false,
+  "initial_checkpoint": {
+    "path": "@NEW_WEIGHTS_CACHE@/loma_B128.pth",
+    "sha256": "b509cb295b543e6eae37dea76185e805c4e87ff7e35e0a84cad301be1b5984fc",
+    "bytes": 127498077,
+    "tensor_numel_by_dtype": {
+      "torch.int64": 58,
+      "torch.float32": 31811951
+    }
+  },
+  "total_parameters": 31784303,
+  "trainable_parameters": 11255040,
+  "adapter": "unchanged phase9/adapter.py MatcherAdapter; transformers.* only",
+  "frozen": "Detector/DeDoDe-B/input_proj/posenc/log_assignment/non-Transformer buffers",
+  "loss_module": "phase12/scripts/losses.py",
+  "nll_weight": 0.1,
+  "kl_weight": 1.0,
+  "temperature": 1.0,
+  "unknowns": "masked from hard NLL; soft KL requires explicitly quality-approved support, no hard unmatched labels",
+  "optimizer": "AdamW",
+  "learning_rate": 1e-05,
+  "weight_decay": 0.01,
+  "gradient_clip": 1.0,
+  "random_seed": 20261112,
+  "precision": "FP32 no AMP/TF32",
+  "batch_size": 1,
+  "common_fixed_steps": 100,
+  "max_training_pairs": 24,
+  "same_pair_order_and_budget_across_losses": true,
+  "validate_every_steps": 20,
+  "early_stop_patience": 3,
+  "comparison": "common fixed-step checkpoint primary; early-stopped checkpoints secondary at same validation schedule",
+  "validation_checkpoint_tiebreak": "inner-val success<10m, then lower mean position error, then earlier step",
+  "evaluation": {
+    "angles": [
+      0
+    ],
+    "GT_heading_input": false,
+    "scale": 1.0,
+    "MAGSAC_px": 3.0,
+    "filter_threshold": 0.1,
+    "keypoints": 2048,
+    "latency_repeats": 5
+  },
+  "training_data": "same up-to24 new scene-separated fit pairs, independently QC-approved; none prepared yet",
+  "validation_data": "configs/dev_inner_validation.csv; fixed smaller subset required before pilot to limit cost",
+  "spatial_split_sha256": {
+    "fit_candidates": "15c7e57705fea88812e49c0b923b7c8cf613bb38502e6b4d3502d7047af0af92",
+    "dev_calibration": "2606ef112ff7254351d070980c1bd04728500675ea2a23c901507996f8f8cafd",
+    "dev_buffer": "8193bbe757c1a5232a85fc443401681c4b62bcafc90935d293675bac36738998",
+    "dev_inner_validation": "cb725f92d17ecef7a1a9820e96d948c6706ef16162b9bc1acbb58bf1f703e7b0"
+  },
+  "training_logging": [
+    "optimizer steps",
+    "nonfinite gradients",
+    "target/mask counts",
+    "frozen-state hashes",
+    "GPU peak allocated/reserved",
+    "step/target build/total time"
+  ],
+  "gates": [
+    "real two-person/adjudicated labels and sufficient reviewed negatives/soft support",
+    "new fit-pair target QC and frozen rule provenance",
+    "pixel/route leak audit",
+    "fixed validation subset and shared frozen data order",
+    "new user authorization for GPU learning"
+  ],
+  "student_inference_Teacher": false,
+  "inference_modules_added": 0,
+  "size_and_speed_remeasurement_required": true,
+  "target_mask_manifest_sha256": null,
+  "fixed_data_order_sha256": null,
+  "validation_subset_sha256": null
+}

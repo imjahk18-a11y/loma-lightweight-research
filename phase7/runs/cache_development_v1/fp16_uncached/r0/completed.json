@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "dtype": "fp16",
+  "mode": "uncached",
+  "repetition": 0,
+  "n": 100,
+  "hits": 0,
+  "misses": 0,
+  "peak_cache_entries": 0,
+  "peak_cache_payload_bytes": 0,
+  "cache_evictions": 0,
+  "cache_empty_after_warmup": true,
+  "map_key_uses_received_pixels_only": true,
+  "audit_history_unique_keys": 0,
+  "python_index_and_audit_shallow_bytes": 344,
+  "storage": {}
+}

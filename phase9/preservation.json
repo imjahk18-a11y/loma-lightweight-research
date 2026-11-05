@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "SHA256_verified_counts": {
+    "phase6": 492,
+    "phase7": 623,
+    "phase8": 25,
+    "frozen_runtime": 43,
+    "team_project": 264,
+    "original_reconstructed_images": 2000,
+    "official_weights": 4,
+    "new_data_manifests": 9
+  },
+  "only_new_phase9_outputs_written": true,
+  "GPU_inference_this_phase": false,
+  "real_image_model_inference_this_phase": false,
+  "CPU_synthetic_feature_backward_wiring_check": true,
+  "optimizer_steps": 0,
+  "training_experiment_executed": false,
+  "Git_commands_commits_pushes_PRs": false,
+  "near_duplicate_pixel_and_flight_route_independence_certified": false,
+  "Singapore_independent_new_test_available": false,
+  "new_source_group_test_candidate": "cityb; locked; no performance evaluation",
+  "ZIP_scope": "metadata hash/size validated; archive read-only, full ZIP SHA256 not recomputed"
+}

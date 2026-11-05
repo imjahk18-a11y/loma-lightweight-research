@@ -1,0 +1,5 @@
+{"condition": "E_b128_fp16", "rep": 3, "k": 19, "compute_ms": 113.205, "inliers": 9, "error_m": 50.31}
+{"condition": "E_b128_fp16", "rep": 3, "k": 39, "compute_ms": 113.96, "inliers": 8, "error_m": 12.646}
+{"condition": "E_b128_fp16", "rep": 3, "k": 59, "compute_ms": 113.586, "inliers": 96, "error_m": 4.729}
+{"condition": "E_b128_fp16", "rep": 3, "k": 79, "compute_ms": 113.813, "inliers": 38, "error_m": 1.709}
+{"condition": "E_b128_fp16", "rep": 3, "k": 99, "compute_ms": 112.264, "inliers": 4, "error_m": 66.479}

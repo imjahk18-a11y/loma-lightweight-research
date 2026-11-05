@@ -1,0 +1,6 @@
+# Observed major GPU packages, not a claim that this alone rebuilds every sandbox dependency.
+-r requirements-core.txt
+torch==2.8.0
+torchvision==0.23.0
+vismatch==1.4.0
+einops==0.8.1

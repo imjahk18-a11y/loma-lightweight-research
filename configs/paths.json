@@ -1,0 +1,12 @@
+{
+  "reference_project": "@REFERENCE_PROJECT@",
+  "reference_experiment": "@REFERENCE_EXPERIMENT@",
+  "python": "@PYTHON@",
+  "vismatch_root": "@VISMATCH_ROOT@",
+  "dataset": "@SINGAPORE_DATA@",
+  "weights_cache": "@WEIGHTS_CACHE@",
+  "new_weights_cache": "@NEW_WEIGHTS_CACHE@",
+  "gpu": 0,
+  "phase": "analysis_only_no_gpu_inference",
+  "git_operations_permitted": false
+}

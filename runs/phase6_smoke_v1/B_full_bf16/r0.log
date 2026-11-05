@@ -1,0 +1,5 @@
+{"condition": "B_full_bf16", "rep": 0, "k": 0, "compute_ms": 186.96, "inliers": 24, "error_m": 2.084}
+{"condition": "B_full_bf16", "rep": 0, "k": 1, "compute_ms": 183.303, "inliers": 33, "error_m": 4.011}
+{"condition": "B_full_bf16", "rep": 0, "k": 2, "compute_ms": 184.284, "inliers": 20, "error_m": 4.27}
+{"condition": "B_full_bf16", "rep": 0, "k": 3, "compute_ms": 186.14, "inliers": 130, "error_m": 6.856}
+{"condition": "B_full_bf16", "rep": 0, "k": 4, "compute_ms": 183.665, "inliers": 10, "error_m": 8.796}

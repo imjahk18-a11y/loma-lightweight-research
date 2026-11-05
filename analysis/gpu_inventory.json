@@ -1,0 +1,6 @@
+{
+  "gpu_inventory": "0, NVIDIA RTX A6000, 49140, 15, 48525, 0",
+  "compute_processes": "",
+  "gpu_inference_performed": false,
+  "new_precision_memory_peak_measured": false
+}

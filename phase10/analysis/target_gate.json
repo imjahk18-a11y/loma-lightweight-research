@@ -1,0 +1,15 @@
+{
+  "quantitative_pass": true,
+  "pilot_allowed": false,
+  "attempted": 5,
+  "policy_accepted": 4,
+  "pilot_eligible": 4,
+  "eligible_files": [
+    "row_0.pt",
+    "row_2400.pt",
+    "row_5400.pt",
+    "row_11400.pt"
+  ],
+  "rule_pre_execution": "at least3 distinct scenes with>=20 policy-approved pseudo positives; then visual review",
+  "reason": "await_visual_review"
+}

@@ -1,0 +1,149 @@
+{
+  "condition": "B_full_bf16",
+  "model": "full",
+  "dtype": "bf16",
+  "fastpath": false,
+  "kmin": 0,
+  "kmax_exclusive": 100,
+  "repetition": 4,
+  "protocol": {
+    "schema": 1,
+    "seed": 20261102,
+    "angles": [
+      0
+    ],
+    "scale": 1.0,
+    "ransac_px": 3.0,
+    "keypoints": 2048,
+    "warmup": 10,
+    "development_repetitions": 5,
+    "conditions": [
+      {
+        "name": "A_full_fp32",
+        "model": "full",
+        "dtype": "fp32",
+        "fastpath": false
+      },
+      {
+        "name": "B_full_bf16",
+        "model": "full",
+        "dtype": "bf16",
+        "fastpath": false
+      },
+      {
+        "name": "C_full_fp16",
+        "model": "full",
+        "dtype": "fp16",
+        "fastpath": false
+      },
+      {
+        "name": "D_b128_fp32",
+        "model": "b128",
+        "dtype": "fp32",
+        "fastpath": false
+      },
+      {
+        "name": "E_b128_fp16",
+        "model": "b128",
+        "dtype": "fp16",
+        "fastpath": false
+      }
+    ],
+    "precision_labels": {
+      "fp32": "strict FP32, TF32 disabled",
+      "bf16": "BF16 AMP with FP32 master parameters and explicit FP32 stability operations",
+      "fp16": "FP16 AMP with FP32 master parameters and explicit FP32 stability operations"
+    },
+    "timing": "synchronized paired inference; decoded RGB-to-pose compute_e2e and file-read-to-pose disk_e2e; exclude seed/scoring/checkpoint load/warmup/output; finite-guard CUDA kernels included equally in every condition",
+    "profile": "separate pass on k0..99 for repetition0 only; synchronized wall and CUDA-event stage durations; no profiler hooks during headline timing",
+    "io": "OS warm-cache workload; never drop global filesystem caches",
+    "stochasticity": "seed per k; OpenCV seed reset immediately before outer MAGSAC; repeated predictions must agree",
+    "adoption_targets_pre_final": {
+      "accuracy_margin_pp": 1.0,
+      "accuracy_rule": "paired success difference CI95 lower bound must be >= -1.0 percentage point; report point estimates and McNemar separately; lack of significance is not equivalence",
+      "minimum_compute_e2e_speedup": 1.5,
+      "minimum_parameter_and_checkpoint_reduction_pct_for_lightweight_claim": 80,
+      "baseline": "A_full_fp32 measured in this study",
+      "single_primary_candidate": "Among successful development conditions meeting point accuracy-loss <=1pp, select fastest mean compute_e2e; if none, keep Full baseline and report Pareto tradeoffs; freeze before final",
+      "evaluation_caveat": "k100..999 is a fixed reused benchmark seen in prior E3/E4, not a newly unseen holdout"
+    },
+    "final_execution_requires_explicit_new_user_authorization": true
+  },
+  "source_hashes": {
+    "@RESEARCH_ROOT@/scripts/benchmark.py": "d11ddde48638c716f05c42c977a9ef5240a6c5bc34188ace4c8d6a1c302e1e24",
+    "@RESEARCH_ROOT@/scripts/run_matrix.py": "66e811556ce5fd7d53d8ad71768eb8d6446537f39cd83ae165946b7bf09e18b4",
+    "@RESEARCH_ROOT@/configs/phase6.json": "d6fa1d69ca758bef056c378dab636cf8617db40fb0fd6ed4a296cbf8c1dc894b",
+    "@RESEARCH_ROOT@/configs/paths.json": "c1c9ddd02c2f7fd0d35be6b420649d72691e4344cef597e74c2e76bcc56bf587",
+    "@REFERENCE_PROJECT@/imatch/__init__.py": "281b3a0b055b7c7ee9094878bbb6e13674d421834bb6b3984c5555dae87768ad",
+    "@REFERENCE_PROJECT@/imatch/geometry.py": "d47adabb6aeb3970fde119258b5467ca7e2a5e5a15df6414f93730e82b8edceb",
+    "@REFERENCE_PROJECT@/imatch/matchers.py": "f57cb3501e4e600335e9ebedadbd38e47b03285db82a3a882d85ef77bcec8b88",
+    "@REFERENCE_PROJECT@/imatch/metrics.py": "1145eb05de81994c941e04c5732ff787c08f91cde1bb4525cb194c5181377a51",
+    "@REFERENCE_PROJECT@/imatch/pipeline.py": "fa1734093acb23febc1a5c5665c51853bb71c0bca536751259a4f361deb22365",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/__init__.py": "0b787c394555226b0462153bdac7cf9f470c19a0af5438de60ca404cb677f5c7",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/benchmarks/__init__.py": "0a5ac5b20fa15b55281f3a86a79a31c45afd3ba317164185d6403c9bacf17c37",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/benchmarks/mega.py": "2c601569b22aad9a0b1439ece97f5852874d26c1376f48a56b8d02af737bd813",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/benchmarks/rubik.py": "384555a93d25dadcf7d68d01701df72d8124d41ff800adfe7563153b14778ffa",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/benchmarks/scannet.py": "a93e3b90c013ff56736aded733b1b048337b374c5c290bd9984960989643d58b",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/benchmarks/wxbs.py": "88934de122624f625ccaa9642467ddf79f83931cc1af3efcc61ab49c5e5607c7",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/cfg.py": "4834bb518a213e20dc817acbc39e908020d264e9a10c3d2fb8b593130a53370e",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/descriptor/__init__.py": "fd2786069f2f92e66853628e16debd7b944db5dd5ee8d7c452523fb05a955aa3",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/descriptor/dedode.py": "94d11e6ce9a8514015de816c79519cd96464a437852d02620461ae7ac4ca3414",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/descriptor/transformer/__init__.py": "5fca1383b4132b55c95ca589f1e109b94b3a81083af249f62454218e6e1ca966",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/descriptor/transformer/dinov2.py": "33140fbc4e0992dae8a5a2d7ba3c47c6c4b2ad0e464d3033f4a794af630fbc84",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/descriptor/transformer/layers/__init__.py": "2ae1b7002955e5239d82f889c9545be3343738d72fc61c6be20abc8e393a99fe",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/descriptor/transformer/layers/attention.py": "a799c2ce0eae33b1fabbbbb15c1fdddb88c750de48c5fb394fa565d9d4ce889c",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/descriptor/transformer/layers/block.py": "e14e616a30ff3155c50cf06bc910a7b49f04bf02ac5b4856184086f6b3dbde78",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/descriptor/transformer/layers/drop_path.py": "dfaf6302e302c503607f1284ea3db3b1f0fbd5abf1d85e8b19c9eeb4505b3277",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/descriptor/transformer/layers/layer_scale.py": "356817b5d1390737128cbcc03a5333fd3060b73beae478772282ccb851d0ef85",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/descriptor/transformer/layers/mlp.py": "c18c5b3f021408597a473bb710070ec3fb3b39f5a2e42e88ae83ced425a608b5",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/descriptor/transformer/layers/patch_embed.py": "8862697d5a936637262822af0afd53c85339932b1722cb0445769c6b913a1497",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/detector/__init__.py": "e2669f335097d35932b2180b0d2fcecadc46f4aa58cad94e0ae9978f0f0f4d4e",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/detector/dad.py": "50d106529edc672125335263a6face9c47c201d072115d1b629171b29112a7c1",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/detector/utils.py": "acdfb9caeb691040630f51ea916ebad3cd763b0f3ecb1215d89af42ee7eb3e19",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/device.py": "cbceeb4cba9b6e539d8737fcece3ef2c60495de14302c3a837deb4f8a79476c3",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/features.py": "24e029297a94ed80918ea958b8b2f3176949c48c3c0338228b1ef47d8c4291ba",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/geometry.py": "0197f7641b60c52b1e64cd28f22451e330a1acadd8aee1b91b8edc4182990143",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/io.py": "488eb7e8b1d7a9d8dff1c71dd9510e938b7e4f6eb4c81b51d23e336bad1b091f",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/loma.py": "36213e1f3901318700bf9d454027bc9a8b048b440a8009a8226d9c16a5eb7ca1",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/loss.py": "aa679ee303901e1a0fca25654e1c2693c0a02cb5d1add6aeecdbcecf91c75dcd",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/normalizers.py": "c8e6fe3bc39571ff2231a18e9755fa3f906e0b35462bd78b10cc3b1b2cda7199",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/random.py": "024a01a828614b6598252da9840a80a246cfbff663f7a4fa47a57c3523b15d42",
+    "@VISMATCH_ROOT@/third_party/LoMa/src/loma/types.py": "daa8ef22762b2918545ffd03c6b31df8fc1eec0044b3784a277a800799db5c9d",
+    "@VISMATCH_ROOT@/im_models/loma.py": "e611c52df5bbc78fd8cbd95b4ddd424dd739bceb038b275f23955f7d5d06b2be",
+    "@VISMATCH_ROOT@/base_matcher.py": "220913be8e21d956ade889ef8fbb5e183fa29bec7f9a90d9348f92d7d3bb2155",
+    "@VISMATCH_ROOT@/utils.py": "1bcd82a6b8cea66d7c5e673aa97fc413d62b83c4d74c42b0133bafe8e944eebc",
+    "@VISMATCH_ROOT@/import_sandbox.py": "446745a7c56fab664281d134fedbb26d9a9239a992965fecc5357cd4bc44d91a"
+  },
+  "samples_sha256": "107e663238ec699a346b0362d777f4639e65e14a15e5c834d18d7acc9edb7bd5",
+  "weights": {
+    "dad.pth": {
+      "path": "@WEIGHTS_CACHE@/dad.pth",
+      "sha256": "7d827844649faf5213ba97e7adb43e16b936dd3d11ab2d0fc0d602c67fae781f",
+      "bytes": 26075286,
+      "tensor_numel_by_dtype": {
+        "torch.int64": 22,
+        "torch.float32": 6504389
+      }
+    },
+    "dinov2_vitl14_pretrain.pth": {
+      "path": "@WEIGHTS_CACHE@/dinov2_vitl14_pretrain.pth",
+      "sha256": "d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428",
+      "bytes": 1217586395,
+      "tensor_numel_by_dtype": {
+        "torch.float32": 304368640
+      }
+    },
+    "loma_B.pt": {
+      "path": "@WEIGHTS_CACHE@/loma_B.pt",
+      "sha256": "3a38824391e22b33bb3e10377c7736243fd8a2fbf1561446e7e133e497c35758",
+      "bytes": 757888113,
+      "tensor_numel_by_dtype": {
+        "torch.int64": 64,
+        "torch.bfloat16": 304368640,
+        "torch.float32": 37191791
+      }
+    }
+  },
+  "gt_heading_used_for_inference": false,
+  "timing_note": "synchronized paired inference; decoded RGB-to-pose compute_e2e and file-read-to-pose disk_e2e; exclude seed/scoring/checkpoint load/warmup/output; finite-guard CUDA kernels included equally in every condition"
+}

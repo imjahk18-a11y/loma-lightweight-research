@@ -1,0 +1,5 @@
+{"dtype": "fp16", "mode": "cold", "k": 19, "hit": false, "compute_ms": 178.035}
+{"dtype": "fp16", "mode": "cold", "k": 39, "hit": false, "compute_ms": 180.187}
+{"dtype": "fp16", "mode": "cold", "k": 59, "hit": false, "compute_ms": 178.643}
+{"dtype": "fp16", "mode": "cold", "k": 79, "hit": false, "compute_ms": 181.62}
+{"dtype": "fp16", "mode": "cold", "k": 99, "hit": false, "compute_ms": 178.596}

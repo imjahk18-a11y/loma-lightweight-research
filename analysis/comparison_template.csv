@@ -1,0 +1,6 @@
+condition,arch,precision,parameter_count,parameter_count_evidence,original_checkpoint_bytes,checkpoint_size_evidence,checkpoint_present_locally,gpu_peak_allocated_mib,gpu_peak_reserved_mib,mean_latency_ms,median_latency_ms,p95_latency_ms,fps,compute_e2e_ms,disk_e2e_ms,success_10m_pct,mean_position_error_m,status
+full_fp32,LoMa-B,strict_fp32,341523567,CPU cached official model loaded; no inference,757888113,local existing file plus verified hash,True,,,,,,,,,,,NOT_RUN
+full_fp16,LoMa-B,amp_fp16,341523567,CPU cached official model loaded; no inference,757888113,local existing file plus verified hash,True,,,,,,,,,,,NOT_RUN
+b128_fp32,LoMa-B128,strict_fp32,31784303,CPU architecture only; no B128 pretrained,127498077,official release metadata only,False,,,,,,,,,,,NOT_RUN
+b128_fp16,LoMa-B128,amp_fp16,31784303,CPU architecture only; no B128 pretrained,127498077,official release metadata only,False,,,,,,,,,,,NOT_RUN
+full_fp32_fastpath,LoMa-B,strict_fp32,341523567,CPU cached official model loaded; no inference,757888113,local existing file plus verified hash,True,,,,,,,,,,,NOT_RUN

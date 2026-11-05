@@ -1,0 +1,79 @@
+{
+  "model": "b128",
+  "dtype": "fp16",
+  "condition": "E_b128_fp16",
+  "out": "runs/unused_dryrun",
+  "kmin": 0,
+  "kmax": 5,
+  "gpu": "0",
+  "repetition": 0,
+  "warmup": 10,
+  "profile": false,
+  "fastpath": false,
+  "freeze": null,
+  "execute_final": false,
+  "dry_run": true,
+  "protocol": {
+    "schema": 1,
+    "seed": 20261102,
+    "angles": [
+      0
+    ],
+    "scale": 1.0,
+    "ransac_px": 3.0,
+    "keypoints": 2048,
+    "warmup": 10,
+    "development_repetitions": 5,
+    "conditions": [
+      {
+        "name": "A_full_fp32",
+        "model": "full",
+        "dtype": "fp32",
+        "fastpath": false
+      },
+      {
+        "name": "B_full_bf16",
+        "model": "full",
+        "dtype": "bf16",
+        "fastpath": false
+      },
+      {
+        "name": "C_full_fp16",
+        "model": "full",
+        "dtype": "fp16",
+        "fastpath": false
+      },
+      {
+        "name": "D_b128_fp32",
+        "model": "b128",
+        "dtype": "fp32",
+        "fastpath": false
+      },
+      {
+        "name": "E_b128_fp16",
+        "model": "b128",
+        "dtype": "fp16",
+        "fastpath": false
+      }
+    ],
+    "precision_labels": {
+      "fp32": "strict FP32, TF32 disabled",
+      "bf16": "BF16 AMP with FP32 master parameters and explicit FP32 stability operations",
+      "fp16": "FP16 AMP with FP32 master parameters and explicit FP32 stability operations"
+    },
+    "timing": "synchronized paired inference; decoded RGB-to-pose compute_e2e and file-read-to-pose disk_e2e; exclude seed/scoring/checkpoint load/warmup/output; finite-guard CUDA kernels included equally in every condition",
+    "profile": "separate pass on k0..99 for repetition0 only; synchronized wall and CUDA-event stage durations; no profiler hooks during headline timing",
+    "io": "OS warm-cache workload; never drop global filesystem caches",
+    "stochasticity": "seed per k; OpenCV seed reset immediately before outer MAGSAC; repeated predictions must agree",
+    "adoption_targets_pre_final": {
+      "accuracy_margin_pp": 1.0,
+      "accuracy_rule": "paired success difference CI95 lower bound must be >= -1.0 percentage point; report point estimates and McNemar separately; lack of significance is not equivalence",
+      "minimum_compute_e2e_speedup": 1.5,
+      "minimum_parameter_and_checkpoint_reduction_pct_for_lightweight_claim": 80,
+      "baseline": "A_full_fp32 measured in this study",
+      "single_primary_candidate": "Among successful development conditions meeting point accuracy-loss <=1pp, select fastest mean compute_e2e; if none, keep Full baseline and report Pareto tradeoffs; freeze before final",
+      "evaluation_caveat": "k100..999 is a fixed reused benchmark seen in prior E3/E4, not a newly unseen holdout"
+    },
+    "final_execution_requires_explicit_new_user_authorization": true
+  }
+}

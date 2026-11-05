@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "GPU": {
+    "index": "0",
+    "uuid": "GPU-REDACTED",
+    "name": "NVIDIA RTX A6000",
+    "total_mib": 49140.0,
+    "used_before_mib": 15.0,
+    "free_before_mib": 48525.0
+  },
+  "evaluated_real_cached_pairs": 4,
+  "models": [
+    "pretrained",
+    "read-only pilot"
+  ],
+  "new_optimizer_steps": 0,
+  "backward_calls": 0,
+  "per_point_measurement": "loss decomposition/score change proxy, not causal influence or GT precision",
+  "raw_descriptor_diagnostic": "cosine agreement to Teacher proposals; not deployed normalization or true matching quality"
+}

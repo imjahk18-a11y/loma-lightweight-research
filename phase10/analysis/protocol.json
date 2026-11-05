@@ -1,0 +1,37 @@
+{
+  "smoke_unique_n": 5,
+  "development_unique_n": 100,
+  "latency_repetitions": 5,
+  "thresholds": [
+    0.1,
+    0.05,
+    0.15,
+    0.2
+  ],
+  "keypoint_budgets": [
+    2048,
+    1536,
+    1024,
+    3072
+  ],
+  "one_variable_only": true,
+  "scale": 1,
+  "magsac_original_px": 3,
+  "angles": [
+    0
+  ],
+  "GT_heading_input": false,
+  "pilot_maximum_pairs": 5,
+  "pilot_maximum_optimizer_steps": 20,
+  "pilot_precision": "FP32",
+  "seed": 20261103,
+  "learning_rate": 1e-05,
+  "weight_decay": 0.01,
+  "gradient_clip_norm": 1.0,
+  "stop_raw_gradient_norm": 1000.0,
+  "pilot_eligibility": "minimum3 scenes each20 policy-approved pseudo-positives plus visual sanity review",
+  "test_cityb_inference_forbidden": true,
+  "legacy900_reevaluation_forbidden": true,
+  "no_Git": true,
+  "status": "pre_training_protocol; no final-test selection"
+}

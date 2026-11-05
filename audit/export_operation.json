@@ -1,0 +1,17 @@
+{
+  "source_files_copied": 1541,
+  "source_files_byte_identical": 1080,
+  "source_files_redacted": 461,
+  "payload_bytes_from_source": 150880685,
+  "excluded_files": 378,
+  "credential_findings_quarantined": [],
+  "numeric_CSV_cells_preserved": true,
+  "original_untouched_verification": "ignored .export-audit/source_before.json checked again at final verification",
+  "scope": "Phase6-12 and root shared code/results only; no Phase13+, no three-model benchmark",
+  "metadata_rights": "2026-11-05 user explicitly confirmed personal Private GitHub archival permission for manifests/GT/matching coordinates",
+  "raw_imagery_rights": "not assumed; all imagery and pixel derivatives excluded",
+  "team_code_rights": "not assumed; no team source copied",
+  "remote_or_public_release_authorized": false,
+  "excluded_symlinks_extra": 8,
+  "excluded_files_total": 386
+}

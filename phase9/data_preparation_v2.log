@@ -1,0 +1,228 @@
+{
+  "schema": 1,
+  "status": "source_disjoint_cross_city_candidate_manifests_test_locked",
+  "zip": "@DATASET_ZIP@",
+  "zip_bytes": 6344501973,
+  "metadata_member": "Bearing_UAV_90K/c4m_254k_96bc_b15_s100_v3d/metadata/metadata.csv",
+  "metadata_sha256": "f5e3f1ac3943793da33e7dffee4ff81b3eab05c1a32a5c057c3b79767052c3fa",
+  "split_policy": "citya x0..7 train, x8..9 buffer, x10..14 development; cityb test_locked; cityc/cityd historical quarantine",
+  "role_counts": {
+    "train": 12000,
+    "spatial_buffer": 3000,
+    "development": 7500,
+    "test_locked": 22500,
+    "historical_quarantine": 45000
+  },
+  "scene_counts": {
+    "citya": 225,
+    "cityb": 225,
+    "cityc": 225,
+    "cityd": 225
+  },
+  "grid_bounds": {
+    "citya": {
+      "x": [
+        0,
+        14
+      ],
+      "y": [
+        0,
+        14
+      ]
+    },
+    "cityb": {
+      "x": [
+        0,
+        14
+      ],
+      "y": [
+        0,
+        14
+      ]
+    },
+    "cityc": {
+      "x": [
+        0,
+        14
+      ],
+      "y": [
+        0,
+        14
+      ]
+    },
+    "cityd": {
+      "x": [
+        0,
+        14
+      ],
+      "y": [
+        0,
+        14
+      ]
+    }
+  },
+  "unique_target_paths_per_city": {
+    "citya": 22500,
+    "cityb": 22500,
+    "cityc": 22500,
+    "cityd": 22500
+  },
+  "sampled_geo_bounds_one_json_per_scene": {
+    "citya": {
+      "lat": [
+        35.666638216708336,
+        35.675183630583916
+      ],
+      "lng": [
+        139.68758246659704,
+        139.69819087337788
+      ]
+    },
+    "cityb": {
+      "lat": [
+        25.02674992059382,
+        25.03517567814169
+      ],
+      "lng": [
+        121.5099076597088,
+        121.51934201097805
+      ]
+    },
+    "cityc": {
+      "lat": [
+        1.2854820953316473,
+        1.294055826682222
+      ],
+      "lng": [
+        103.83765656097266,
+        103.84628885236593
+      ]
+    },
+    "cityd": {
+      "lat": [
+        37.75108490577642,
+        37.759698683506365
+      ],
+      "lng": [
+        -122.45876442545027,
+        -122.44787591363345
+      ]
+    }
+  },
+  "sampled_sidecar_date_counts": {
+    "20250805": 900
+  },
+  "CRC_size_candidates_cross_active_roles": 0,
+  "confirmed_byte_duplicate_groups_cross_active_roles": 0,
+  "source_image_members_screened": 93600,
+  "all_source_images_SHA256_computed": false,
+  "near_duplicate_pixel_and_flight_route_audit_completed": false,
+  "known_historical_manifest": "@ORIGINAL_E3E4_PROJECT@/results/raw_capstone1/out_imatch/samples_1000.csv",
+  "known_historical_manifest_sha256": "8ee903d89a32f5c63876457af3b3a0528b082ac8ccd4bd6a0b57bd19cab4a044",
+  "known_historical_city_rows": {
+    "cityd": 1000,
+    "cityc": 1000
+  },
+  "known_historical_city_scenes": {
+    "cityd": 223,
+    "cityc": 223
+  },
+  "known_historical_rows_in_train_dev_test": 0,
+  "T1_derived_role_footprint_bounds": {
+    "train": {
+      "lat": [
+        35.66630077477477,
+        35.675526000000005
+      ],
+      "lng": [
+        139.6872211653635,
+        139.69360887324953
+      ]
+    },
+    "development": {
+      "lat": [
+        35.66630077477477,
+        35.675526000000005
+      ],
+      "lng": [
+        139.69431853905203,
+        139.69857704673612
+      ]
+    },
+    "spatial_buffer": {
+      "lat": [
+        35.66630077477477,
+        35.675526000000005
+      ],
+      "lng": [
+        139.69289907262052,
+        139.69502835940088
+      ]
+    },
+    "test_locked": {
+      "lat": [
+        25.02633477477477,
+        25.03556
+      ],
+      "lng": [
+        121.50953792278602,
+        121.519719455115
+      ]
+    },
+    "historical_quarantine": {
+      "lat": [
+        1.285154774774775,
+        37.760000000000005
+      ],
+      "lng": [
+        -122.45916930842364,
+        103.8465899759131
+      ]
+    }
+  },
+  "T1_train_development_footprints_disjoint": true,
+  "T1_center_first_last_max_abs_difference_degrees": 3.685812544063083e-08,
+  "footprint_scope": "existing T1 scale convention plus first/last JSON per scene, not exact3D ground visibility/flight audit",
+  "historical1000_scenes": 223,
+  "historical_final900_scenes": 221,
+  "historical_dev100_scenes": 84,
+  "historical_dev_final_shared_scenes": 82,
+  "Singapore_new_independent_test_available": false,
+  "Singapore_policy": "entire cityc quarantined, including unselected rows and variants",
+  "cross_city_test_candidate_available": true,
+  "test_city_no_rows_in_inspected_historical_manifest": true,
+  "other_prior_use_and_pretraining_exposure_unknown": true,
+  "test_is_not_independent_flight_certificate": true,
+  "images_extracted_or_copied": 0,
+  "exact_pixel_correspondence_GT_available": false,
+  "source_family_policy": "all 2D/3D and s1/s100 variants of a city remain in that city role",
+  "preprocessing": {
+    "compose": "[[p1,p2],[p3,p4]]",
+    "source_rgb_sizes": [
+      256,
+      256
+    ],
+    "uav_size": [
+      256,
+      256
+    ],
+    "block_size": [
+      512,
+      512
+    ],
+    "JPEG_roundtrip_quality": 97,
+    "model_resize": "nearest multiple of14 using round:252/518, torchvision bilinear antialias",
+    "coords": "normalized[-1,1] to original256/512 pixels, minus0.5; center/unit256/128,32m/unit"
+  },
+  "manifest_hashes": {
+    "dev_pilot.csv": "a64907a492fe7b9d34dcd46b781fc9bfc175f2a22ba763904bf449e36b56fc22",
+    "dev_smoke.csv": "746e18bb74314050e9eaf53f1d959c97f73aa36bffe2015250ab3d0224789427",
+    "development.csv": "840673ccf491bde54aa04a33369d9edd12f10bd11f4065b1b9333790d3c6d514",
+    "historical_quarantine.csv": "87a1d67cd4faf6995832b239c998d9a36357dfca9a08ccbb37c62622a0bc0fb0",
+    "scene_inventory.csv": "17f1009939afd004388f64a204f8b93a890bd044c9755feab5ba841bfe67afd5",
+    "spatial_buffer.csv": "ebf7e9079155723d30441370ebb3bfe1ff7f70e2035b20d6c5e8eae709bbd72f",
+    "test_locked.csv": "b359ee2a51f54654b70a8e829ec8f336f092bb5e61bdbd918becce2beb917a4a",
+    "train.csv": "3d5159c917926a3510e0d6d52f295a2bbbd519b4902c47f25463505174167aee",
+    "train_smoke.csv": "aa8a915ca5293b4acafe5185a0cd534fecbf1d03dde97e01a0859d485439dc2e"
+  }
+}

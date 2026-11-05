@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "status": "source_disjoint_cross_city_candidate_manifests_test_locked",
+  "zip": "@DATASET_ZIP@",
+  "zip_bytes": 6344501973,
+  "metadata_member": "Bearing_UAV_90K/c4m_254k_96bc_b15_s100_v3d/metadata/metadata.csv",
+  "metadata_sha256": "f5e3f1ac3943793da33e7dffee4ff81b3eab05c1a32a5c057c3b79767052c3fa",
+  "role_city": {
+    "train": "citya",
+    "development": "cityb",
+    "historical_quarantine": "cityc",
+    "test_locked": "cityd"
+  },
+  "role_counts": {
+    "train": 22500,
+    "development": 22500,
+    "historical_quarantine": 22500,
+    "test_locked": 22500
+  },
+  "scene_counts": {
+    "citya": 225,
+    "cityb": 225,
+    "cityc": 225,
+    "cityd": 225
+  },
+  "grid_bounds": {
+    "citya": {
+      "x": [
+        0,
+        14
+      ],
+      "y": [
+        0,
+        14
+      ]
+    },
+    "cityb": {
+      "x": [
+        0,
+        14
+      ],
+      "y": [
+        0,
+        14
+      ]
+    },
+    "cityc": {
+      "x": [
+        0,
+        14
+      ],
+      "y": [
+        0,
+        14
+      ]
+    },
+    "cityd": {
+      "x": [
+        0,
+        14
+      ],
+      "y": [
+        0,
+        14
+      ]
+    }
+  },
+  "unique_target_paths_per_city": {
+    "citya": 22500,
+    "cityb": 22500,
+    "cityc": 22500,
+    "cityd": 22500
+  },
+  "sampled_geo_bounds_one_json_per_scene": {
+    "citya": {
+      "lat": [
+        35.666638216708336,
+        35.675183630583916
+      ],
+      "lng": [
+        139.68758246659704,
+        139.69819087337788
+      ]
+    },
+    "cityb": {
+      "lat": [
+        25.02674992059382,
+        25.03517567814169
+      ],
+      "lng": [
+        121.5099076597088,
+        121.51934201097805
+      ]
+    },
+    "cityc": {
+      "lat": [
+        1.2854820953316473,
+        1.294055826682222
+      ],
+      "lng": [
+        103.83765656097266,
+        103.84628885236593
+      ]
+    },
+    "cityd": {
+      "lat": [
+        37.75108490577642,
+        37.759698683506365
+      ],
+      "lng": [
+        -122.45876442545027,
+        -122.44787591363345
+      ]
+    }
+  },
+  "sampled_sidecar_date_counts": {
+    "20250805": 900
+  },
+  "CRC_size_candidates_cross_city": 0,
+  "confirmed_byte_duplicate_groups_cross_city": 0,
+  "source_image_members_screened": 93600,
+  "all_source_images_SHA256_computed": false,
+  "near_duplicate_pixel_and_flight_route_audit_completed": false,
+  "historical1000_scenes": 223,
+  "historical_final900_scenes": 221,
+  "historical_dev100_scenes": 84,
+  "historical_dev_final_shared_scenes": 82,
+  "Singapore_new_independent_test_available": false,
+  "Singapore_policy": "entire cityc quarantined, including unselected rows and variants",
+  "cross_city_test_candidate_available": true,
+  "test_city_prior_use_and_pretraining_exposure_unknown": true,
+  "test_is_not_independent_flight_certificate": true,
+  "images_extracted_or_copied": 0,
+  "exact_pixel_correspondence_GT_available": false,
+  "source_family_policy": "all 2D/3D and s1/s100 variants of a city remain in that city role",
+  "preprocessing": {
+    "compose": "[[p1,p2],[p3,p4]]",
+    "source_rgb_sizes": [
+      256,
+      256
+    ],
+    "uav_size": [
+      256,
+      256
+    ],
+    "block_size": [
+      512,
+      512
+    ],
+    "JPEG_roundtrip_quality": 97,
+    "model_resize": "nearest multiple of14 using round:252/518, torchvision bilinear antialias",
+    "coords": "normalized[-1,1] to original256/512 pixels, minus0.5; center/unit256/128,32m/unit"
+  },
+  "manifest_hashes": {
+    "dev_pilot.csv": "c957403a82a6e52bd4c5708aa797ef7a0f3df38deafbfa4edafdf86ce639398f",
+    "dev_smoke.csv": "231f0824fb36a5ab655a6fd8d6d3dccd802cda6c86e5a4fb9b4446d1f87ac9bb",
+    "development.csv": "1b05b8a1b2999a99b126ece11783f12423862da53a56acaefb63ce787a147c49",
+    "historical_quarantine.csv": "ec57d06caa6728cd0a9e2ba3644573872991a2320bbe54c8f388ce968e3d6c3c",
+    "scene_inventory.csv": "a35939abc8a293869d0421e8c38974fc159f8964ba7892e69aa33b3fd3ec3ff9",
+    "test_locked.csv": "6a45135b83f6b2cef7b942bed4bfcdc40bba0b819092f2204911a8c46cee97be",
+    "train.csv": "e4d6ca1659332b30430e62395b89da6f099a937bd5aeb159433147b4427ecb94",
+    "train_smoke.csv": "0e563b773d888f481e10e09aeb458de9a5677f5230f2d0bfb6d9f3108b84420f"
+  }
+}

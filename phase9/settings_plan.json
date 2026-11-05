@@ -1,0 +1,16 @@
+{
+  "plan_only": true,
+  "CUDA_accessed": false,
+  "n": 5,
+  "condition": "baseline",
+  "keypoints": 2048,
+  "threshold": 0.1,
+  "samples": [
+    "bearing90k:v3d:row:22500",
+    "bearing90k:v3d:row:41100",
+    "bearing90k:v3d:row:25700",
+    "bearing90k:v3d:row:32600",
+    "bearing90k:v3d:row:36900"
+  ],
+  "GPU_run_performed": false
+}

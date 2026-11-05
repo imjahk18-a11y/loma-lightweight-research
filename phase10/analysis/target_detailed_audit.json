@@ -1,0 +1,740 @@
+[
+  {
+    "sample_id": "bearing90k:v3d:row:0",
+    "original_row": "0",
+    "city": "citya",
+    "scene_id": "citya:grid:0:0",
+    "keypoint_order_sha256": "08a1283224040af61044098d6177f628aad5de9112afc710eafc75c72664afdd",
+    "image_identity": {
+      "source_jpeg_sha256": {
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_0_0_base_00.jpg": "813b2a510d14662b8b8feb54fbb3a74f06023fabb6f44e0a573a80d2e0ab37f2",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_0_0_base_10.jpg": "f2957590e9658481d4fecd2320ead8b92a4032cf9687df696d67dfbe79e94544",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_0_0_base_01.jpg": "df0cbd405d5c34f1576643f49b58d1e7a151f0b3fc923f2750af9bf3ea6a5681",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_0_0_base_11.jpg": "1f21a93f750a60c3d0c2d223a7a04474e98edfa2ee9cf59ac100b334665415a6",
+        "Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_0_0_s_083_v3d.jpg": "a752a0391d7cfd77f9d0c5962926cec6ed23f3cf00ffeb1e26ca31a2167fa138"
+      },
+      "uav_rgb_sha256": "a861bf87c4409fd19314fa57c184df68a48c916b6f08aa6e0c563264c46bbc99",
+      "block_rgb_sha256": "e7972a5688971e4acbfc140e65177e89bc0d57ed273bab73f294c4bc215ebb52",
+      "preprocessing": {
+        "compose": "[[p1,p2],[p3,p4]]",
+        "source_rgb_sizes": [
+          256,
+          256
+        ],
+        "uav_size": [
+          256,
+          256
+        ],
+        "block_size": [
+          512,
+          512
+        ],
+        "JPEG_roundtrip_quality": 97,
+        "model_resize": "nearest multiple of14 using round:252/518, torchvision bilinear antialias",
+        "coords": "normalized[-1,1] to original256/512 pixels, minus0.5; center/unit256/128,32m/unit"
+      }
+    },
+    "target": {
+      "policy": {
+        "confidence": 0.1,
+        "ransac_px": 3.0,
+        "minimum_inliers": 8,
+        "minimum_inlier_ratio": 0.2,
+        "minimum_hull_fraction": 0.02,
+        "reverse_residual_px": 3.0,
+        "seed": 20261103
+      },
+      "accepted_pair": true,
+      "mutual_confident_count": 420,
+      "symmetric_inlier_count": 195,
+      "trusted_pseudo_positive_count": 195,
+      "unmatched_meaning": "-1 unknown/ignored; no exact unmatched GT",
+      "H": [
+        [
+          0.8966595404439177,
+          0.36926455775301925,
+          3.001727066451822
+        ],
+        [
+          -0.38059779275107264,
+          0.8821983237650617,
+          325.62366957135566
+        ],
+        [
+          1.7457856264477516e-06,
+          -8.370773617461225e-05,
+          1.0
+        ]
+      ],
+      "geometry_is_self_consistency_not_GT": true,
+      "H_diagnostic": {
+        "H_exists": true,
+        "H_finite": true,
+        "H_full_rank": true,
+        "H_condition_number": 107544.34871194752,
+        "center_denominator": 0.9895088703298349,
+        "forward_inlier_rmse_px": 1.6803358524089498,
+        "reverse_inlier_rmse_px": 1.6913565930725358
+      },
+      "inlier_distribution0": {
+        "n": 195,
+        "occupied_4x4": 15,
+        "hull_area_fraction": 0.7639744134467943,
+        "duplicate_fraction": 0.0
+      },
+      "inlier_distribution1": {
+        "n": 195,
+        "occupied_4x4": 7,
+        "hull_area_fraction": 0.1884006857558953,
+        "duplicate_fraction": 0.0
+      },
+      "offline_train_center_label_gate": {
+        "raw_error_m": 4.42472494370214,
+        "maximum_error_m": 10.0,
+        "passed": true,
+        "labels_used_after_inference_only": true,
+        "not_exact_pixel_GT": true
+      }
+    },
+    "generation_sec_excluding_init_decode_and_save": 0.8040942440275103,
+    "peak_allocated_mib": 3565.7236328125,
+    "file": "row_0.pt",
+    "file_bytes": 18948805,
+    "shared_keypoint_hash": "08a1283224040af61044098d6177f628aad5de9112afc710eafc75c72664afdd",
+    "keypoints0_shape": [
+      1,
+      2048,
+      2
+    ],
+    "keypoints1_shape": [
+      1,
+      2048,
+      2
+    ],
+    "teacher_descriptor_shape": [
+      1,
+      2048,
+      256
+    ],
+    "student_descriptor_shape": [
+      1,
+      2048,
+      128
+    ],
+    "student_score_shape": [
+      1,
+      2048,
+      2048
+    ],
+    "student_score_dtype": "torch.float32",
+    "Student_finite": true,
+    "same_order_by_construction": true,
+    "teacher_score_shape": [
+      1,
+      2048,
+      2048
+    ],
+    "teacher_score_dtype": "torch.float32",
+    "Teacher_finite": true,
+    "mutual_count": 511,
+    "Teacher_torch_inference_mode": true,
+    "mutual_confidence_quantiles": [
+      4.384695057524368e-05,
+      0.20652224123477936,
+      0.4598125219345093,
+      0.8419533371925354,
+      0.9993704557418823
+    ],
+    "mutual_confident_gt01": 420
+  },
+  {
+    "sample_id": "bearing90k:v3d:row:2400",
+    "original_row": "2400",
+    "city": "citya",
+    "scene_id": "citya:grid:1:9",
+    "keypoint_order_sha256": "48c0ca9c6b268c29540819db69326f0801a244ba213b79dc92110963b42efe81",
+    "image_identity": {
+      "source_jpeg_sha256": {
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_1_9_base_00.jpg": "001819d8e05b59976d6ef175d096471c4d472eb175f5d6587384b50e23629ffa",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_1_9_base_10.jpg": "0b7cee23096fe6b6d97f5b2624e64d67db86acc9c3cf3ba0b8b42c5ce813b757",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_1_9_base_01.jpg": "d78f3412634bb29b165d0795098c91727f1b133232503651e91fcdf2a742db84",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_1_9_base_11.jpg": "96482242655006bd7fe9aceaaf2dd5ed8237045a766d9b572f64b83394cb3b43",
+        "Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_1_9_s_083_v3d.jpg": "94556b7fc48c439bd7ac475c2f585ccde19ea44007272d5bbe8636e50e68520e"
+      },
+      "uav_rgb_sha256": "28d58ac33cd35119ae16e3c6530e623e6295551b47bd37f2ca7df76fe72d7c36",
+      "block_rgb_sha256": "b687a7eadd9eb113301bf079bf276be3c57c67b366717222512f18a6aebd634b",
+      "preprocessing": {
+        "compose": "[[p1,p2],[p3,p4]]",
+        "source_rgb_sizes": [
+          256,
+          256
+        ],
+        "uav_size": [
+          256,
+          256
+        ],
+        "block_size": [
+          512,
+          512
+        ],
+        "JPEG_roundtrip_quality": 97,
+        "model_resize": "nearest multiple of14 using round:252/518, torchvision bilinear antialias",
+        "coords": "normalized[-1,1] to original256/512 pixels, minus0.5; center/unit256/128,32m/unit"
+      }
+    },
+    "target": {
+      "policy": {
+        "confidence": 0.1,
+        "ransac_px": 3.0,
+        "minimum_inliers": 8,
+        "minimum_inlier_ratio": 0.2,
+        "minimum_hull_fraction": 0.02,
+        "reverse_residual_px": 3.0,
+        "seed": 20261103
+      },
+      "accepted_pair": true,
+      "mutual_confident_count": 493,
+      "symmetric_inlier_count": 151,
+      "trusted_pseudo_positive_count": 151,
+      "unmatched_meaning": "-1 unknown/ignored; no exact unmatched GT",
+      "H": [
+        [
+          0.7260818045949992,
+          -0.16463930285937994,
+          93.66295975388559
+        ],
+        [
+          0.13231179635747262,
+          0.811743813802061,
+          52.31841410503689
+        ],
+        [
+          -0.0005857559833288157,
+          2.8379042832333523e-05,
+          1.0
+        ]
+      ],
+      "geometry_is_self_consistency_not_GT": true,
+      "H_diagnostic": {
+        "H_exists": true,
+        "H_finite": true,
+        "H_full_rank": true,
+        "H_condition_number": 14375.616361920003,
+        "center_denominator": 0.9286557516164503,
+        "forward_inlier_rmse_px": 1.9330699302451517,
+        "reverse_inlier_rmse_px": 2.163080638670127
+      },
+      "inlier_distribution0": {
+        "n": 151,
+        "occupied_4x4": 16,
+        "hull_area_fraction": 0.8639546250196264,
+        "duplicate_fraction": 0.0
+      },
+      "inlier_distribution1": {
+        "n": 151,
+        "occupied_4x4": 8,
+        "hull_area_fraction": 0.1837142232065636,
+        "duplicate_fraction": 0.0
+      },
+      "offline_train_center_label_gate": {
+        "raw_error_m": 5.173161194747552,
+        "maximum_error_m": 10.0,
+        "passed": true,
+        "labels_used_after_inference_only": true,
+        "not_exact_pixel_GT": true
+      }
+    },
+    "generation_sec_excluding_init_decode_and_save": 0.35386957903392613,
+    "peak_allocated_mib": 3605.65478515625,
+    "file": "row_2400.pt",
+    "file_bytes": 18948101,
+    "shared_keypoint_hash": "48c0ca9c6b268c29540819db69326f0801a244ba213b79dc92110963b42efe81",
+    "keypoints0_shape": [
+      1,
+      2048,
+      2
+    ],
+    "keypoints1_shape": [
+      1,
+      2048,
+      2
+    ],
+    "teacher_descriptor_shape": [
+      1,
+      2048,
+      256
+    ],
+    "student_descriptor_shape": [
+      1,
+      2048,
+      128
+    ],
+    "student_score_shape": [
+      1,
+      2048,
+      2048
+    ],
+    "student_score_dtype": "torch.float32",
+    "Student_finite": true,
+    "same_order_by_construction": true,
+    "teacher_score_shape": [
+      1,
+      2048,
+      2048
+    ],
+    "teacher_score_dtype": "torch.float32",
+    "Teacher_finite": true,
+    "mutual_count": 573,
+    "Teacher_torch_inference_mode": true,
+    "mutual_confidence_quantiles": [
+      0.000152133172377944,
+      0.22531135380268097,
+      0.47480881214141846,
+      0.7945894598960876,
+      0.9999245405197144
+    ],
+    "mutual_confident_gt01": 493
+  },
+  {
+    "sample_id": "bearing90k:v3d:row:5400",
+    "original_row": "5400",
+    "city": "citya",
+    "scene_id": "citya:grid:3:9",
+    "keypoint_order_sha256": "66c584ab719317a5b9bd401bdaff9c2dd9c970c2147a7b2bfb9f310ce319283c",
+    "image_identity": {
+      "source_jpeg_sha256": {
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_3_9_base_00.jpg": "b568b2e09eaf2d0c73d3e9e3524d61e1e085155064c1a3b26926e2809fd587f8",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_3_9_base_10.jpg": "920852ae0633f134ea379658a913c859f09e85df0c34b8af4d17b99e468396f7",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_3_9_base_01.jpg": "5d7d678641ab015695efdbcf5b2ee6d401f24a96563b85a9286fa57090be8058",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_3_9_base_11.jpg": "a723bc7d1832b7e2d3460d6cec4cda4c7c9414d6520ccc35e17dff71f08db56d",
+        "Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_3_9_s_083_v3d.jpg": "d50d4cfbb929e1f4638919dd5c26f84ce947df69f8426ce98a29467078436a43"
+      },
+      "uav_rgb_sha256": "79958f52a32e6d32974b47f2d711d05a769fb8cc64d7fc460828b942e144df4c",
+      "block_rgb_sha256": "37305c187284a560b0aaeb7dd3b1065b2bc05b2ad1f8930e9686647b2e021b16",
+      "preprocessing": {
+        "compose": "[[p1,p2],[p3,p4]]",
+        "source_rgb_sizes": [
+          256,
+          256
+        ],
+        "uav_size": [
+          256,
+          256
+        ],
+        "block_size": [
+          512,
+          512
+        ],
+        "JPEG_roundtrip_quality": 97,
+        "model_resize": "nearest multiple of14 using round:252/518, torchvision bilinear antialias",
+        "coords": "normalized[-1,1] to original256/512 pixels, minus0.5; center/unit256/128,32m/unit"
+      }
+    },
+    "target": {
+      "policy": {
+        "confidence": 0.1,
+        "ransac_px": 3.0,
+        "minimum_inliers": 8,
+        "minimum_inlier_ratio": 0.2,
+        "minimum_hull_fraction": 0.02,
+        "reverse_residual_px": 3.0,
+        "seed": 20261103
+      },
+      "accepted_pair": true,
+      "mutual_confident_count": 356,
+      "symmetric_inlier_count": 88,
+      "trusted_pseudo_positive_count": 88,
+      "unmatched_meaning": "-1 unknown/ignored; no exact unmatched GT",
+      "H": [
+        [
+          0.8820276418431677,
+          -0.44738541034116036,
+          309.613773691815
+        ],
+        [
+          0.5850073588239072,
+          0.8783967278566432,
+          -45.82883779385442
+        ],
+        [
+          8.731796681472063e-05,
+          0.0003471444093458665,
+          1.0
+        ]
+      ],
+      "geometry_is_self_consistency_not_GT": true,
+      "H_diagnostic": {
+        "H_exists": true,
+        "H_finite": true,
+        "H_full_rank": true,
+        "H_condition_number": 96106.77666037489,
+        "center_denominator": 1.0556111841485551,
+        "forward_inlier_rmse_px": 1.8610546043742437,
+        "reverse_inlier_rmse_px": 1.918310182693776
+      },
+      "inlier_distribution0": {
+        "n": 88,
+        "occupied_4x4": 13,
+        "hull_area_fraction": 0.6429983667413355,
+        "duplicate_fraction": 0.0
+      },
+      "inlier_distribution1": {
+        "n": 88,
+        "occupied_4x4": 6,
+        "hull_area_fraction": 0.1502177526512316,
+        "duplicate_fraction": 0.0
+      },
+      "offline_train_center_label_gate": {
+        "raw_error_m": 2.40148354357454,
+        "maximum_error_m": 10.0,
+        "passed": true,
+        "labels_used_after_inference_only": true,
+        "not_exact_pixel_GT": true
+      }
+    },
+    "generation_sec_excluding_init_decode_and_save": 0.3552741169696674,
+    "peak_allocated_mib": 3603.79833984375,
+    "file": "row_5400.pt",
+    "file_bytes": 18947077,
+    "shared_keypoint_hash": "66c584ab719317a5b9bd401bdaff9c2dd9c970c2147a7b2bfb9f310ce319283c",
+    "keypoints0_shape": [
+      1,
+      2048,
+      2
+    ],
+    "keypoints1_shape": [
+      1,
+      2048,
+      2
+    ],
+    "teacher_descriptor_shape": [
+      1,
+      2048,
+      256
+    ],
+    "student_descriptor_shape": [
+      1,
+      2048,
+      128
+    ],
+    "student_score_shape": [
+      1,
+      2048,
+      2048
+    ],
+    "student_score_dtype": "torch.float32",
+    "Student_finite": true,
+    "same_order_by_construction": true,
+    "teacher_score_shape": [
+      1,
+      2048,
+      2048
+    ],
+    "teacher_score_dtype": "torch.float32",
+    "Teacher_finite": true,
+    "mutual_count": 451,
+    "Teacher_torch_inference_mode": true,
+    "mutual_confidence_quantiles": [
+      9.274516924051568e-05,
+      0.12692111730575562,
+      0.2738456130027771,
+      0.5322218537330627,
+      0.989306628704071
+    ],
+    "mutual_confident_gt01": 356
+  },
+  {
+    "sample_id": "bearing90k:v3d:row:8400",
+    "original_row": "8400",
+    "city": "citya",
+    "scene_id": "citya:grid:5:9",
+    "keypoint_order_sha256": "89125b030ccf64794d0b5875458f7b65e3fc0c9eb8d7f0a3f49e2d1957918a4f",
+    "image_identity": {
+      "source_jpeg_sha256": {
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_5_9_base_00.jpg": "05e039acf9e7134c34da1408e00c102b32e5224afffb7f8af0a3487ccbe4067b",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_5_9_base_10.jpg": "d095e3eeb547a794b1a33351033e1ae4ede08d8a42475aee74dfe08eab5ff5c4",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_5_9_base_01.jpg": "73cd2fc9500f4e8fe08f19182d4c6f77a8a1316a5e5e486a84759e2e68815ab4",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_5_9_base_11.jpg": "538fd051e3f505431526d625d1dd066afa84f30be86e83a3fbf137cba75b5319",
+        "Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_5_9_s_083_v3d.jpg": "350b7962ed82682986eb6e29d03fce7a91858c2515cd500d51df2df2063db8f7"
+      },
+      "uav_rgb_sha256": "babc3cac2eefa516429e7c17363eebca20bd0561833e1e3ab72639b70b188781",
+      "block_rgb_sha256": "4f66a0ab06f7c32aa6037c6456967e0ee68e40caaceff4a4c561c1cf304dbf47",
+      "preprocessing": {
+        "compose": "[[p1,p2],[p3,p4]]",
+        "source_rgb_sizes": [
+          256,
+          256
+        ],
+        "uav_size": [
+          256,
+          256
+        ],
+        "block_size": [
+          512,
+          512
+        ],
+        "JPEG_roundtrip_quality": 97,
+        "model_resize": "nearest multiple of14 using round:252/518, torchvision bilinear antialias",
+        "coords": "normalized[-1,1] to original256/512 pixels, minus0.5; center/unit256/128,32m/unit"
+      }
+    },
+    "target": {
+      "policy": {
+        "confidence": 0.1,
+        "ransac_px": 3.0,
+        "minimum_inliers": 8,
+        "minimum_inlier_ratio": 0.2,
+        "minimum_hull_fraction": 0.02,
+        "reverse_residual_px": 3.0,
+        "seed": 20261103
+      },
+      "accepted_pair": false,
+      "mutual_confident_count": 53,
+      "symmetric_inlier_count": 4,
+      "trusted_pseudo_positive_count": 0,
+      "unmatched_meaning": "-1 unknown/ignored; no exact unmatched GT",
+      "H": [
+        [
+          -2.899651486562787,
+          0.28967393049317663,
+          131.4647435532716
+        ],
+        [
+          -1.90277090352189,
+          0.4552695277758393,
+          55.22403984056813
+        ],
+        [
+          -0.01372148398708561,
+          -0.00013279438314833182,
+          1.0
+        ]
+      ],
+      "geometry_is_self_consistency_not_GT": true,
+      "H_diagnostic": {
+        "H_exists": true,
+        "H_finite": true,
+        "H_full_rank": true,
+        "H_condition_number": 92023.1955644749,
+        "center_denominator": -0.7733476313899446,
+        "forward_inlier_rmse_px": 0.8802060851919954,
+        "reverse_inlier_rmse_px": 5.155631565917991
+      },
+      "inlier_distribution0": {
+        "n": 4,
+        "occupied_4x4": 4,
+        "hull_area_fraction": 0.1708517664395628,
+        "duplicate_fraction": 0.0
+      },
+      "inlier_distribution1": {
+        "n": 4,
+        "occupied_4x4": 4,
+        "hull_area_fraction": 0.046684667671526014,
+        "duplicate_fraction": 0.0
+      },
+      "offline_train_center_label_gate": {
+        "raw_error_m": 13.089060981625023,
+        "maximum_error_m": 10.0,
+        "passed": false,
+        "labels_used_after_inference_only": true,
+        "not_exact_pixel_GT": true
+      }
+    },
+    "generation_sec_excluding_init_decode_and_save": 0.35153764206916094,
+    "peak_allocated_mib": 3604.7294921875,
+    "shared_keypoint_hash": "89125b030ccf64794d0b5875458f7b65e3fc0c9eb8d7f0a3f49e2d1957918a4f",
+    "keypoints0_shape": [
+      1,
+      2048,
+      2
+    ],
+    "keypoints1_shape": [
+      1,
+      2048,
+      2
+    ],
+    "teacher_descriptor_shape": [
+      1,
+      2048,
+      256
+    ],
+    "student_descriptor_shape": [
+      1,
+      2048,
+      128
+    ],
+    "student_score_shape": [
+      1,
+      2048,
+      2048
+    ],
+    "student_score_dtype": "torch.float32",
+    "Student_finite": true,
+    "same_order_by_construction": true,
+    "teacher_score_shape": [
+      1,
+      2048,
+      2048
+    ],
+    "teacher_score_dtype": "torch.float32",
+    "Teacher_finite": true,
+    "mutual_count": 417,
+    "Teacher_torch_inference_mode": true,
+    "mutual_confidence_quantiles": [
+      0.00010382245818618685,
+      0.005509915761649609,
+      0.016272548586130142,
+      0.04797662794589996,
+      0.5419895052909851
+    ],
+    "mutual_confident_gt01": 53
+  },
+  {
+    "sample_id": "bearing90k:v3d:row:11400",
+    "original_row": "11400",
+    "city": "citya",
+    "scene_id": "citya:grid:7:9",
+    "keypoint_order_sha256": "8e9a9dfc4b59dff26394bc616864e6bb53ca1752deb1afabdc1cfb9fe7a575a4",
+    "image_identity": {
+      "source_jpeg_sha256": {
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_7_9_base_00.jpg": "bd2a4bf5c198fb16c15e376b3699d4d6a4447262c79408c8735d0cde28a899d9",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_7_9_base_10.jpg": "078f6652f732524f45d1975b17131363b6ccdabb650b49b01e64e86c8dc3d3a5",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_7_9_base_01.jpg": "621dd490b9e8e84d4dd034d35ba2782464790da2a100d0b4a2e9bf83692b25b9",
+        "Bearing_UAV_90K/citya/sat_254k_34bc_b15_s100/block_7_9_base_11.jpg": "b19beb85c566518c2e7dd683994b8a383688c44899fe517d06d9ca6cbc1b5b39",
+        "Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_7_9_s_083_v3d.jpg": "c19a17c18080dcd058b7babf0464dd58cb8eacfb6a3512087474bec285999f8c"
+      },
+      "uav_rgb_sha256": "1e67efa7b0b89f7d59dcf819e9f2022dd82fd8e4289b71db15a4b1246533f973",
+      "block_rgb_sha256": "97a60d0f6d4ca24a8e2dfefe412a31424fa9d47a3702a663cfe6c4d3396c4ce7",
+      "preprocessing": {
+        "compose": "[[p1,p2],[p3,p4]]",
+        "source_rgb_sizes": [
+          256,
+          256
+        ],
+        "uav_size": [
+          256,
+          256
+        ],
+        "block_size": [
+          512,
+          512
+        ],
+        "JPEG_roundtrip_quality": 97,
+        "model_resize": "nearest multiple of14 using round:252/518, torchvision bilinear antialias",
+        "coords": "normalized[-1,1] to original256/512 pixels, minus0.5; center/unit256/128,32m/unit"
+      }
+    },
+    "target": {
+      "policy": {
+        "confidence": 0.1,
+        "ransac_px": 3.0,
+        "minimum_inliers": 8,
+        "minimum_inlier_ratio": 0.2,
+        "minimum_hull_fraction": 0.02,
+        "reverse_residual_px": 3.0,
+        "seed": 20261103
+      },
+      "accepted_pair": true,
+      "mutual_confident_count": 126,
+      "symmetric_inlier_count": 30,
+      "trusted_pseudo_positive_count": 30,
+      "unmatched_meaning": "-1 unknown/ignored; no exact unmatched GT",
+      "H": [
+        [
+          0.3950872060087289,
+          0.5200381580743374,
+          95.3084298027656
+        ],
+        [
+          -0.6827788766730273,
+          0.6410902219807841,
+          184.9731868423944
+        ],
+        [
+          -0.0009017936413429281,
+          0.00010742411778700425,
+          1.0
+        ]
+      ],
+      "geometry_is_self_consistency_not_GT": true,
+      "H_diagnostic": {
+        "H_exists": true,
+        "H_finite": true,
+        "H_full_rank": true,
+        "H_condition_number": 52791.36544422723,
+        "center_denominator": 0.8983207009848417,
+        "forward_inlier_rmse_px": 1.852642997076002,
+        "reverse_inlier_rmse_px": 1.9005303962028517
+      },
+      "inlier_distribution0": {
+        "n": 30,
+        "occupied_4x4": 10,
+        "hull_area_fraction": 0.4001785066927841,
+        "duplicate_fraction": 0.0
+      },
+      "inlier_distribution1": {
+        "n": 30,
+        "occupied_4x4": 6,
+        "hull_area_fraction": 0.08943972314231452,
+        "duplicate_fraction": 0.0
+      },
+      "offline_train_center_label_gate": {
+        "raw_error_m": 1.1601968677733892,
+        "maximum_error_m": 10.0,
+        "passed": true,
+        "labels_used_after_inference_only": true,
+        "not_exact_pixel_GT": true
+      }
+    },
+    "generation_sec_excluding_init_decode_and_save": 0.3526529009686783,
+    "peak_allocated_mib": 3604.73095703125,
+    "file": "row_11400.pt",
+    "file_bytes": 18946181,
+    "shared_keypoint_hash": "8e9a9dfc4b59dff26394bc616864e6bb53ca1752deb1afabdc1cfb9fe7a575a4",
+    "keypoints0_shape": [
+      1,
+      2048,
+      2
+    ],
+    "keypoints1_shape": [
+      1,
+      2048,
+      2
+    ],
+    "teacher_descriptor_shape": [
+      1,
+      2048,
+      256
+    ],
+    "student_descriptor_shape": [
+      1,
+      2048,
+      128
+    ],
+    "student_score_shape": [
+      1,
+      2048,
+      2048
+    ],
+    "student_score_dtype": "torch.float32",
+    "Student_finite": true,
+    "same_order_by_construction": true,
+    "teacher_score_shape": [
+      1,
+      2048,
+      2048
+    ],
+    "teacher_score_dtype": "torch.float32",
+    "Teacher_finite": true,
+    "mutual_count": 475,
+    "Teacher_torch_inference_mode": true,
+    "mutual_confidence_quantiles": [
+      0.0003020436561200768,
+      0.016619307920336723,
+      0.040352534502744675,
+      0.10792168974876404,
+      0.8536118865013123
+    ],
+    "mutual_confident_gt01": 126
+  }
+]

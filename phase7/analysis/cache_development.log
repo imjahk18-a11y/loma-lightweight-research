@@ -1,0 +1,60 @@
+START bf16_uncached repeat 0
+END bf16_uncached repeat 0 returncode 0
+START bf16_cold repeat 0
+END bf16_cold repeat 0 returncode 0
+START bf16_online repeat 0
+END bf16_online repeat 0 returncode 0
+START fp16_uncached repeat 0
+END fp16_uncached repeat 0 returncode 0
+START fp16_cold repeat 0
+END fp16_cold repeat 0 returncode 0
+START fp16_online repeat 0
+END fp16_online repeat 0 returncode 0
+START bf16_cold repeat 1
+END bf16_cold repeat 1 returncode 0
+START bf16_online repeat 1
+END bf16_online repeat 1 returncode 0
+START fp16_uncached repeat 1
+END fp16_uncached repeat 1 returncode 0
+START fp16_cold repeat 1
+END fp16_cold repeat 1 returncode 0
+START fp16_online repeat 1
+END fp16_online repeat 1 returncode 0
+START bf16_uncached repeat 1
+END bf16_uncached repeat 1 returncode 0
+START bf16_online repeat 2
+END bf16_online repeat 2 returncode 0
+START fp16_uncached repeat 2
+END fp16_uncached repeat 2 returncode 0
+START fp16_cold repeat 2
+END fp16_cold repeat 2 returncode 0
+START fp16_online repeat 2
+END fp16_online repeat 2 returncode 0
+START bf16_uncached repeat 2
+END bf16_uncached repeat 2 returncode 0
+START bf16_cold repeat 2
+END bf16_cold repeat 2 returncode 0
+START fp16_uncached repeat 3
+END fp16_uncached repeat 3 returncode 0
+START fp16_cold repeat 3
+END fp16_cold repeat 3 returncode 0
+START fp16_online repeat 3
+END fp16_online repeat 3 returncode 0
+START bf16_uncached repeat 3
+END bf16_uncached repeat 3 returncode 0
+START bf16_cold repeat 3
+END bf16_cold repeat 3 returncode 0
+START bf16_online repeat 3
+END bf16_online repeat 3 returncode 0
+START fp16_cold repeat 4
+END fp16_cold repeat 4 returncode 0
+START fp16_online repeat 4
+END fp16_online repeat 4 returncode 0
+START bf16_uncached repeat 4
+END bf16_uncached repeat 4 returncode 0
+START bf16_cold repeat 4
+END bf16_cold repeat 4 returncode 0
+START bf16_online repeat 4
+END bf16_online repeat 4 returncode 0
+START fp16_uncached repeat 4
+END fp16_uncached repeat 4 returncode 0

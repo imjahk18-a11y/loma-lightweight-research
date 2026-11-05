@@ -1,0 +1,53 @@
+{
+  "model": "b128",
+  "precision": "fp16",
+  "precision_label": "FP16 AMP with FP32 master parameters and explicit FP32 stability operations",
+  "parameters": 31784303,
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "descriptor_arch": "dedode_b",
+  "input_dim": 128,
+  "detector_type": "DaD",
+  "descriptor_type": "DeDoDeDescriptor",
+  "has_dinov2": false,
+  "checkpoint": {
+    "path": "@NEW_WEIGHTS_CACHE@/loma_B128.pth",
+    "sha256": "b509cb295b543e6eae37dea76185e805c4e87ff7e35e0a84cad301be1b5984fc",
+    "bytes": 127498077,
+    "tensor_numel_by_dtype": {
+      "torch.int64": 58,
+      "torch.float32": 31811951
+    }
+  },
+  "loaded_files": {
+    "dad.pth": {
+      "path": "@WEIGHTS_CACHE@/dad.pth",
+      "sha256": "7d827844649faf5213ba97e7adb43e16b936dd3d11ab2d0fc0d602c67fae781f",
+      "bytes": 26075286,
+      "tensor_numel_by_dtype": {
+        "torch.int64": 22,
+        "torch.float32": 6504389
+      }
+    },
+    "loma_B128.pth": {
+      "path": "@NEW_WEIGHTS_CACHE@/loma_B128.pth",
+      "sha256": "b509cb295b543e6eae37dea76185e805c4e87ff7e35e0a84cad301be1b5984fc",
+      "bytes": 127498077,
+      "tensor_numel_by_dtype": {
+        "torch.int64": 58,
+        "torch.float32": 31811951
+      }
+    }
+  },
+  "strict_keys": {
+    "missing_keys": [],
+    "unexpected_keys": []
+  },
+  "initialization_sec": 4.56433498300612,
+  "initialized_allocated_mib": 121.43505859375,
+  "initialized_reserved_mib": 146.0,
+  "cfg_mp": true,
+  "instance_amp_dtype": "torch.float16",
+  "pretrained_loaded": true
+}

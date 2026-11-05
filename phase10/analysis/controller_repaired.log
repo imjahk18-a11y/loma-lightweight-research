@@ -1,0 +1,10 @@
+{"stage": "dev_b128", "time_utc": "2026-11-03T13:41:36.738042+00:00", "cohort": "corrected100unique", "pilot_retrained": false}
+{"stage": "dev_t005", "time_utc": "2026-11-03T13:43:06.714614+00:00", "cohort": "corrected100unique", "pilot_retrained": false}
+{"stage": "dev_t015", "time_utc": "2026-11-03T13:44:37.240244+00:00", "cohort": "corrected100unique", "pilot_retrained": false}
+{"stage": "dev_t020", "time_utc": "2026-11-03T13:46:07.312211+00:00", "cohort": "corrected100unique", "pilot_retrained": false}
+{"stage": "dev_n1536", "time_utc": "2026-11-03T13:47:37.001156+00:00", "cohort": "corrected100unique", "pilot_retrained": false}
+{"stage": "dev_n1024", "time_utc": "2026-11-03T13:49:00.346045+00:00", "cohort": "corrected100unique", "pilot_retrained": false}
+{"stage": "dev_n3072", "time_utc": "2026-11-03T13:50:16.972269+00:00", "cohort": "corrected100unique", "pilot_retrained": false}
+{"stage": "dev_full", "time_utc": "2026-11-03T13:52:11.027395+00:00", "cohort": "corrected100unique", "pilot_retrained": false}
+{"stage": "dev_pilot_student", "time_utc": "2026-11-03T13:54:47.635022+00:00", "cohort": "corrected100unique", "pilot_retrained": false}
+{"stage": "complete", "time_utc": "2026-11-03T13:56:18.273698+00:00", "cohort": "corrected100unique", "additional_optimizer_steps": 0}

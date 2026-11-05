@@ -1,0 +1,93 @@
+{
+  "frozen_files_verified": 43,
+  "frozen_file_sha256_unchanged": true,
+  "old_phase6_artifacts_unchanged": 492,
+  "team_project_files_unchanged": 264,
+  "dataset_images_unchanged": 2000,
+  "official_weights_unchanged": 4,
+  "final_unique_samples_per_condition": 900,
+  "final_timing_rows_per_condition": 4500,
+  "final_model_conditions": 5,
+  "final_total_timing_rows": 22500,
+  "cache_accuracy_parity_on_development": true,
+  "cache_snapshots": [
+    {
+      "file": "phase7/runs/cache_smoke_v1/fp16_cold/r0/representative_map_feature.pt",
+      "file_bytes": 2124605,
+      "keypoint_dtype": "torch.float32",
+      "descriptor_dtype": "torch.float32",
+      "payload_bytes": 2113536,
+      "not_model_weights": true,
+      "disk_lookup_used": false
+    },
+    {
+      "file": "phase7/runs/cache_smoke_v1/bf16_online/r0/representative_map_feature.pt",
+      "file_bytes": 2124605,
+      "keypoint_dtype": "torch.float32",
+      "descriptor_dtype": "torch.float32",
+      "payload_bytes": 2113536,
+      "not_model_weights": true,
+      "disk_lookup_used": false
+    },
+    {
+      "file": "phase7/runs/cache_smoke_v1/fp16_online/r0/representative_map_feature.pt",
+      "file_bytes": 2124605,
+      "keypoint_dtype": "torch.float32",
+      "descriptor_dtype": "torch.float32",
+      "payload_bytes": 2113536,
+      "not_model_weights": true,
+      "disk_lookup_used": false
+    },
+    {
+      "file": "phase7/runs/cache_smoke_v1/bf16_cold/r0/representative_map_feature.pt",
+      "file_bytes": 2124605,
+      "keypoint_dtype": "torch.float32",
+      "descriptor_dtype": "torch.float32",
+      "payload_bytes": 2113536,
+      "not_model_weights": true,
+      "disk_lookup_used": false
+    },
+    {
+      "file": "phase7/runs/cache_development_v1/fp16_cold/r0/representative_map_feature.pt",
+      "file_bytes": 2124605,
+      "keypoint_dtype": "torch.float32",
+      "descriptor_dtype": "torch.float32",
+      "payload_bytes": 2113536,
+      "not_model_weights": true,
+      "disk_lookup_used": false
+    },
+    {
+      "file": "phase7/runs/cache_development_v1/bf16_online/r0/representative_map_feature.pt",
+      "file_bytes": 2124605,
+      "keypoint_dtype": "torch.float32",
+      "descriptor_dtype": "torch.float32",
+      "payload_bytes": 2113536,
+      "not_model_weights": true,
+      "disk_lookup_used": false
+    },
+    {
+      "file": "phase7/runs/cache_development_v1/fp16_online/r0/representative_map_feature.pt",
+      "file_bytes": 2124605,
+      "keypoint_dtype": "torch.float32",
+      "descriptor_dtype": "torch.float32",
+      "payload_bytes": 2113536,
+      "not_model_weights": true,
+      "disk_lookup_used": false
+    },
+    {
+      "file": "phase7/runs/cache_development_v1/bf16_cold/r0/representative_map_feature.pt",
+      "file_bytes": 2124605,
+      "keypoint_dtype": "torch.float32",
+      "descriptor_dtype": "torch.float32",
+      "payload_bytes": 2113536,
+      "not_model_weights": true,
+      "disk_lookup_used": false
+    }
+  ],
+  "GT_heading_used_by_inference": false,
+  "future_map_prefill_used_for_benchmark": false,
+  "actual_navigation_trace_evaluated": false,
+  "A6000_results_generalized_to_drone_hardware": false,
+  "training_or_finetuning": false,
+  "Git_commands_commits_pushes_PRs": false
+}

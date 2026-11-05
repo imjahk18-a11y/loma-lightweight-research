@@ -1,0 +1,9 @@
+{
+  "old_sha256": "d11ddde48638c716f05c42c977a9ef5240a6c5bc34188ace4c8d6a1c302e1e24",
+  "new_sha256": "2541ed5e36ed9f8017ac573ad6efe5deacc695fe638027618e7c42f5f769bab4",
+  "reference_ast_identical": true,
+  "reference_ast_sha256": "eb2f4798c09bea77a28945f3ca7aa240ab3e7dad7358c54eeceb06b61fa8dfba",
+  "only_changed_branch": "if self.a.fastpath",
+  "reason": "Official wrapper returns NumPy coordinates as well as tensors; fixed failed conversion; no reference-model path or precision/preprocessing/geometry changes",
+  "first_attempt": "runs/phase6_fastpath_v1_smoke failed before any timed sample"
+}

@@ -1,0 +1,8 @@
+{
+  "first_miss": true,
+  "second_hit": true,
+  "predictions_identical": true,
+  "same_received_query_repeated": true,
+  "used_for_latency_or_navigation_hit_rate": false,
+  "cache_will_be_emptied_before_measurement": true
+}

@@ -1,0 +1,9 @@
+{
+  "condition": "F_fastpath",
+  "kmin": 0,
+  "kmax_exclusive": 5,
+  "n": 5,
+  "valid_pose_count": 5,
+  "precision_probe_passed": true,
+  "complete": true
+}

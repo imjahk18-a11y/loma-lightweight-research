@@ -1,0 +1,42 @@
+{
+  "complete": true,
+  "failed_conditions": [],
+  "outcomes": [
+    {
+      "dtype": "bf16",
+      "mode": "uncached",
+      "repeat": 0,
+      "returncode": 0
+    },
+    {
+      "dtype": "bf16",
+      "mode": "cold",
+      "repeat": 0,
+      "returncode": 0
+    },
+    {
+      "dtype": "bf16",
+      "mode": "online",
+      "repeat": 0,
+      "returncode": 0
+    },
+    {
+      "dtype": "fp16",
+      "mode": "uncached",
+      "repeat": 0,
+      "returncode": 0
+    },
+    {
+      "dtype": "fp16",
+      "mode": "cold",
+      "repeat": 0,
+      "returncode": 0
+    },
+    {
+      "dtype": "fp16",
+      "mode": "online",
+      "repeat": 0,
+      "returncode": 0
+    }
+  ]
+}

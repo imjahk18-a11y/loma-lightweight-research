@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "SHA256_preserved_counts": {
+    "phase6": 492,
+    "phase7": 623,
+    "phase8": 25,
+    "phase9": 56,
+    "phase10": 256,
+    "frozen_sources": 43,
+    "team_project": 264,
+    "original_images_hash_only_no_inference": 2000,
+    "official_weights": 4,
+    "pilot_checkpoints": 1,
+    "target_caches": 4
+  },
+  "unique_accuracy_images": 100,
+  "unique_scenes": 75,
+  "timing_repetitions": 5,
+  "review_images_PNG_validated": 92,
+  "human_tasks_pending": 80,
+  "human_precision_calculated": false,
+  "new_training_steps": 0,
+  "cityb_image_model_access": 0,
+  "Singapore_model_access": 0,
+  "historical_images_access": "SHA256 preservation only; no decoding or model inference",
+  "new_outputs_only_under_phase11": true,
+  "Git_operations": false,
+  "browser_interactive_UI_test": "not run; static guards, embedded data and image integrity checked"
+}

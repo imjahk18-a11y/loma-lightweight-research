@@ -1,0 +1,152 @@
+{
+  "status": "planned_not_run",
+  "scope": "local_only_no_git",
+  "phase_completed": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "gpu_inference_authorized_in_this_phase": false,
+  "input": {
+    "city": "Singapore",
+    "set": "3d_ho37bc",
+    "uav_shape": [
+      256,
+      256,
+      3
+    ],
+    "ground_truth_map_block_shape": [
+      512,
+      512,
+      3
+    ],
+    "heading_candidates_deg": [
+      0
+    ],
+    "ground_truth_heading_as_input": false,
+    "infer_function_arguments": [
+      "uav_rgb",
+      "block_rgb"
+    ],
+    "gt_available_only_after_prediction": true,
+    "scale": 1,
+    "keypoints_per_image": 2048,
+    "wrapper_resize_divisor_for_all_architectures": 14,
+    "network_input_hw": [
+      [
+        252,
+        252
+      ],
+      [
+        504,
+        504
+      ]
+    ],
+    "resize_implementation": "torchvision tensor bilinear resize with antialias=True, existing vismatch preprocessing",
+    "shared_preprocessing_dtype": "float32 outside autocast for every candidate; assert identical normalized and resized inputs",
+    "coordinate_convention": "wrapper restores original 256/512 coordinates and subtracts 0.5 COLMAP offset",
+    "magsac_original_block_px": 3,
+    "magsac_max_iters": 2000,
+    "magsac_confidence": 0.995,
+    "success_rule": "team imatch.metrics.errors, error < 10 metres; clipped positions; missing pose at block center"
+  },
+  "candidates": [
+    {
+      "name": "full_fp32",
+      "arch": "LoMa-B",
+      "precision": "strict_fp32",
+      "wrapper": "reference",
+      "weights": "existing_official",
+      "runnable_before_gpu_smoke": false
+    },
+    {
+      "name": "full_fp16",
+      "arch": "LoMa-B",
+      "precision": "amp_fp16",
+      "wrapper": "reference",
+      "weights": "existing_official",
+      "runnable_before_gpu_smoke": false
+    },
+    {
+      "name": "b128_fp32",
+      "arch": "LoMa-B128",
+      "precision": "strict_fp32",
+      "wrapper": "reference",
+      "weights": "official_checkpoint_not_downloaded",
+      "runnable_before_gpu_smoke": false
+    },
+    {
+      "name": "b128_fp16",
+      "arch": "LoMa-B128",
+      "precision": "amp_fp16",
+      "wrapper": "reference",
+      "weights": "official_checkpoint_not_downloaded",
+      "runnable_before_gpu_smoke": false
+    },
+    {
+      "name": "full_fp32_fastpath",
+      "arch": "LoMa-B",
+      "precision": "strict_fp32",
+      "wrapper": "matched_points_only_and_one_magsac",
+      "weights": "existing_official",
+      "runnable_before_gpu_smoke": false
+    }
+  ],
+  "optional_control": {
+    "name": "full_native_mixed_control",
+    "purpose": "Reproduce existing internal BF16 behavior; never label historical E3/E4 results FP32",
+    "included_in_primary_five_candidates": false
+  },
+  "precision_policy": {
+    "strict_fp32": "All parameters and floating buffers float32; cfg.mp=False; all nested amp=False; amp_dtype attributes float32 including FrozenDINOv2; TF32 disabled; assert activation dtypes using untimed hooks",
+    "amp_fp16": "Start from FP32 parameters. Set process-local LoMa global amp_dtype and nested amp_dtype to float16; cfg.mp=True and nested amp=True where applicable; outer CUDA autocast float16; audit actual activation dtypes. Preserve explicit FP32 interpolation/grid_sample/geometry paths",
+    "artifact_storage": "AMP alone does not change parameter count or original checkpoint size. FP16 deployment export is a separate optional follow-up requiring actual serialization size and reload/parity validation",
+    "safe_cpu_geometry": "Matched points float32 NumPy; homography/pose follow existing precision; finite checks mandatory"
+  },
+  "measurement": {
+    "gpu_physical_index": 0,
+    "batch_size": 1,
+    "candidate_process_isolation": true,
+    "torch_threads": 4,
+    "opencv_threads": 1,
+    "warmup_count_per_candidate": 10,
+    "warmup_samples": "k=0..4, repeated twice, never use held-out samples for warmup",
+    "smoke_samples": "same k=0..4 for every candidate",
+    "development_samples": "same k=0..99 for every candidate",
+    "evaluation_samples": "same k=100..999, fixed benchmark comparison, no retuning",
+    "benchmark_caveat": "These samples have already been examined by E3/E4; do not describe them as a never-seen holdout for new adaptive optimization",
+    "seed": "20261102+k, fixed for all precision/architecture candidates",
+    "magsac_seed_policy": "Set identical OpenCV RNG seed immediately before the common outer estimator; verify skip-internal-RANSAC geometry parity",
+    "latency_repetitions": 5,
+    "candidate_order": "balanced/counterbalanced order across repetitions, one GPU process at a time",
+    "latency_metrics": [
+      "mean",
+      "median",
+      "p95",
+      "fps_reciprocal_mean_latency"
+    ],
+    "latency_intervals": {
+      "gpu_network_ms": "CUDA Events for H2D/preprocess, UAV detector/descriptor, map detector/descriptor, matching; a separate profiling pass records stage times",
+      "compute_e2e_ms": "perf_counter around CPU RGB arrays to returned pose, CUDA synchronize before and after; excludes image disk I/O, model load, warmup, metrics, serialization",
+      "disk_e2e_ms": "perf_counter from reading both image files through predicted pose and CUDA synchronize; includes decode, H2D, preprocessing, matching, geometry; excludes model startup and scoring"
+    },
+    "disk_cache_policy": "warm OS cache, reported explicitly; do not drop server-wide caches",
+    "profiler_overhead": "stage hooks/profiler only in separate untimed development pass, disabled for headline latency",
+    "gpu_peak": "reset_peak_memory_stats per sample after synchronization; allocated and reserved separately; compare process-isolated candidates",
+    "model_parameter_count": "sum unique registered model.parameters, include detector/descriptor/matcher; buffers separate; trainable-only count is insufficient",
+    "weight_file_bytes": "original architecture checkpoint bytes and required cache bundle bytes separately; no summing runtime modules as file sizes",
+    "cold_start": "model construction/load time separately, not counted as steady-state end-to-end",
+    "compile": false,
+    "map_feature_cache": false,
+    "error_policy": "NaN/Inf/runtime failure aborts condition with partial status; never score it as ordinary matching failure"
+  },
+  "fastpath_acceptance": "Reference parity on development samples: same preprocess, boundary mask, points/offsets, and outer MAGSAC/pose. No claim of equivalence before verification",
+  "adoption": {
+    "method": "report accuracy-size-latency Pareto frontier; do not pick a winner before measurement",
+    "accuracy_tolerance_pp": null,
+    "reason": "User has not specified an acceptable accuracy drop. Fix any deployment loss margin before final benchmarking. Nonsignificant McNemar is not proof of equivalence/noninferiority",
+    "paired_tests": "McNemar exact plus paired confidence intervals; errors and latency paired by sample; multiple candidate comparisons adjusted; repeated timings clustered by sample"
+  }
+}

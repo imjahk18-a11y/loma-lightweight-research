@@ -1,0 +1,23 @@
+{
+  "complete": true,
+  "dtype": "fp16",
+  "mode": "cold",
+  "repetition": 0,
+  "n": 5,
+  "hits": 0,
+  "misses": 5,
+  "peak_cache_entries": 1,
+  "peak_cache_payload_bytes": 2113536,
+  "cache_evictions": 0,
+  "cache_empty_after_warmup": true,
+  "map_key_uses_received_pixels_only": true,
+  "audit_history_unique_keys": 5,
+  "python_index_and_audit_shallow_bytes": 1806,
+  "storage": {
+    "representative_serialized_bytes": 2124605,
+    "serialization_sec": 0.005061723059043288,
+    "resident_entry_payload_bytes": 2113536,
+    "actual_disk_snapshot_bytes": 2124605,
+    "persistent_disk_lookup_used": false
+  }
+}

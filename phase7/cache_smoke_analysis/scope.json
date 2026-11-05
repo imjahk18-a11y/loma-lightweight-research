@@ -1,0 +1,10 @@
+{
+  "scope": "5-query correctness smoke only",
+  "guaranteed_warm_prefill_for_benchmark": false,
+  "future_GT_block_prefetch": false,
+  "original_k_order": true,
+  "navigation_trace_available": false,
+  "warm_hit_latency_not_overall_navigation_latency": true,
+  "gpu_cache_vs_disk_snapshot_distinguished": true,
+  "no_final_configuration_changed": true
+}

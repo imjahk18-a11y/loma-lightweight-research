@@ -1,0 +1,34 @@
+{
+  "all_pairs_identical": true,
+  "checks": [
+    {
+      "dtype": "bf16",
+      "mode": "cold",
+      "n_pairs": 5,
+      "unique_queries": 5,
+      "identical": true
+    },
+    {
+      "dtype": "bf16",
+      "mode": "online",
+      "n_pairs": 5,
+      "unique_queries": 5,
+      "identical": true
+    },
+    {
+      "dtype": "fp16",
+      "mode": "cold",
+      "n_pairs": 5,
+      "unique_queries": 5,
+      "identical": true
+    },
+    {
+      "dtype": "fp16",
+      "mode": "online",
+      "n_pairs": 5,
+      "unique_queries": 5,
+      "identical": true
+    }
+  ],
+  "navigation_claim": false
+}

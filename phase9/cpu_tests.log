@@ -1,0 +1,12 @@
+.usage: test_phase9.py [-h] --manifest MANIFEST
+                      [--condition {baseline,threshold_low,threshold_high,keypoints_low,keypoints_high}]
+                      [--model {b128,full}] [--dtype {fp32,bf16,fp16}]
+                      [--gpu GPU] [--out OUT] [--repetitions REPETITIONS]
+                      [--warmup WARMUP] [--execute-smoke]
+                      [--execute-development]
+test_phase9.py: error: Full is reference baseline only
+............
+----------------------------------------------------------------------
+Ran 13 tests in 0.057s
+
+OK

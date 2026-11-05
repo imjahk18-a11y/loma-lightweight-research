@@ -1,0 +1,63 @@
+{
+  "model": "b128",
+  "precision": "fp32",
+  "precision_label": "strict FP32, TF32 disabled",
+  "parameters": 31784303,
+  "parameter_dtypes": [
+    "torch.float32"
+  ],
+  "descriptor_arch": "dedode_b",
+  "input_dim": 128,
+  "detector_type": "DaD",
+  "descriptor_type": "DeDoDeDescriptor",
+  "has_dinov2": false,
+  "checkpoint": {
+    "path": "@NEW_WEIGHTS_CACHE@/loma_B128.pth",
+    "sha256": "b509cb295b543e6eae37dea76185e805c4e87ff7e35e0a84cad301be1b5984fc",
+    "bytes": 127498077,
+    "tensor_numel_by_dtype": {
+      "torch.float32": 31811951,
+      "torch.int64": 58
+    }
+  },
+  "loaded_files": {
+    "dad.pth": {
+      "path": "@WEIGHTS_CACHE@/dad.pth",
+      "sha256": "7d827844649faf5213ba97e7adb43e16b936dd3d11ab2d0fc0d602c67fae781f",
+      "bytes": 26075286,
+      "tensor_numel_by_dtype": {
+        "torch.float32": 6504389,
+        "torch.int64": 22
+      }
+    },
+    "loma_B128.pth": {
+      "path": "@NEW_WEIGHTS_CACHE@/loma_B128.pth",
+      "sha256": "b509cb295b543e6eae37dea76185e805c4e87ff7e35e0a84cad301be1b5984fc",
+      "bytes": 127498077,
+      "tensor_numel_by_dtype": {
+        "torch.float32": 31811951,
+        "torch.int64": 58
+      }
+    }
+  },
+  "strict_keys": {
+    "missing_keys": [],
+    "unexpected_keys": []
+  },
+  "initialization_sec": 4.997988688992336,
+  "initialized_allocated_mib": 121.43505859375,
+  "initialized_reserved_mib": 146.0,
+  "cfg_mp": false,
+  "instance_amp_dtype": "torch.float32",
+  "pretrained_loaded": true,
+  "keypoints": 2048,
+  "filter_threshold": 0.1,
+  "geometry": "same outer3px MAGSAC, internal MAGSAC retained for controlled comparison",
+  "active_checkpoint": "@RESEARCH_ROOT@/phase10/training/pilot_B128.pth",
+  "active_checkpoint_sha256": "3d88e37c10bc289c2b2bcd4dfe82296a434035ce7d1209adf504908871e1e8d6",
+  "active_checkpoint_bytes": 127484217,
+  "changed_state_tensors": 198,
+  "pilot_missing": [],
+  "pilot_unexpected": [],
+  "Teacher_used_in_Student_inference": false
+}

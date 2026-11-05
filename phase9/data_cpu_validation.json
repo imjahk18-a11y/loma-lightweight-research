@@ -1,0 +1,219 @@
+{
+  "passed": true,
+  "CPU_decode_pairs": 5,
+  "same_pixel_hashes_on_repeat": true,
+  "refused_roles": [
+    "test_locked",
+    "historical_quarantine",
+    "train"
+  ],
+  "checks": [
+    {
+      "sample_id": "bearing90k:v3d:row:22500",
+      "scene_id": "cityb:grid:0:0",
+      "UAV_shape": [
+        256,
+        256,
+        3
+      ],
+      "map_shape": [
+        512,
+        512,
+        3
+      ],
+      "source_jpeg_sha256": {
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_0_0_base_00.jpg": "281c784c2c48fa96aab17ba800780eeac3e187a5ee41c9829fe6228c967533e4",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_0_0_base_10.jpg": "1606d7422e4474dff8eea379376372b111a2cfdcaebbf3cabd5f0fbfef934d9c",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_0_0_base_01.jpg": "b031b75fc7c0c1aded952b70bf10b9370f732f6817bbd2ffe2670e1aa09e8957",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_0_0_base_11.jpg": "862e197a6201b38e0b75e3a0a946fb61becbcb04a5e868a82b8683cb85857874",
+        "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_0_0_s_083_v3d.jpg": "f2bbd1c804258a6983e4487cc8073bb7647a01630fcb2cc17408cb12b5cbc361"
+      },
+      "uav_rgb_sha256": "4c3393ba98479aa58a883bbfefbb3c6f74af3a742ea56dbd8c9c4e660483c982",
+      "block_rgb_sha256": "ed18b08f2a9172c7adfd97bc7932b912a67961515d404d95345f4822c2b866f1",
+      "preprocessing": {
+        "compose": "[[p1,p2],[p3,p4]]",
+        "source_rgb_sizes": [
+          256,
+          256
+        ],
+        "uav_size": [
+          256,
+          256
+        ],
+        "block_size": [
+          512,
+          512
+        ],
+        "JPEG_roundtrip_quality": 97,
+        "model_resize": "nearest multiple of14 using round:252/518, torchvision bilinear antialias",
+        "coords": "normalized[-1,1] to original256/512 pixels, minus0.5; center/unit256/128,32m/unit"
+      }
+    },
+    {
+      "sample_id": "bearing90k:v3d:row:41100",
+      "scene_id": "cityb:grid:12:6",
+      "UAV_shape": [
+        256,
+        256,
+        3
+      ],
+      "map_shape": [
+        512,
+        512,
+        3
+      ],
+      "source_jpeg_sha256": {
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_12_6_base_00.jpg": "fb71fd17299df0f6c4f9d3dd6a962aff451692792d34289dcf5462971edfd828",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_12_6_base_10.jpg": "0961bcf16abf420c2b49c327b5a105220bc232d5194d8976834885ead0f16862",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_12_6_base_01.jpg": "3c3adf86cc5dde96c8de5d8d208fd5b26abf28eb62bc812d26e0bf473d820e92",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_12_6_base_11.jpg": "6e1d094726a1a314280f0e38fdc3115d13de70f68502807b2bc98c9d3e09b6e6",
+        "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_6_s_083_v3d.jpg": "9e88a28a33c95f454a0ad9a5ef0c3b55bd737816f6898e6717b2d8496d635bb2"
+      },
+      "uav_rgb_sha256": "a958b4341207c04eda06790e1125a05946cc2a6e783782f437ced7e2252378a0",
+      "block_rgb_sha256": "1e438a8055d3a8a8cd90a32af8bb57966e5afc646573abb4f8f64505e6b39f47",
+      "preprocessing": {
+        "compose": "[[p1,p2],[p3,p4]]",
+        "source_rgb_sizes": [
+          256,
+          256
+        ],
+        "uav_size": [
+          256,
+          256
+        ],
+        "block_size": [
+          512,
+          512
+        ],
+        "JPEG_roundtrip_quality": 97,
+        "model_resize": "nearest multiple of14 using round:252/518, torchvision bilinear antialias",
+        "coords": "normalized[-1,1] to original256/512 pixels, minus0.5; center/unit256/128,32m/unit"
+      }
+    },
+    {
+      "sample_id": "bearing90k:v3d:row:25700",
+      "scene_id": "cityb:grid:2:2",
+      "UAV_shape": [
+        256,
+        256,
+        3
+      ],
+      "map_shape": [
+        512,
+        512,
+        3
+      ],
+      "source_jpeg_sha256": {
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_2_2_base_00.jpg": "9f4b836de7a2ce77ff398edc9ba64aa60474e38c6e6d676485fe67a411d73bbd",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_2_2_base_10.jpg": "ede276c0df41cd26e8ae56b6fa8c348539103f9b04c597c197ec715ed3a605ed",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_2_2_base_01.jpg": "5ab40aa9e12458fe6983d55e43bf3f95f50b4ed42028e6ceac071b9a346b8fa9",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_2_2_base_11.jpg": "e0c6f73fd8f6bdff5ff2dbd69947c1ee3821268679e65094bf9c5f2db76e4871",
+        "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_2_2_s_083_v3d.jpg": "72f822d89d6bfb030ceef5c01a7b3d5f075df17889441fd383bef89fa445db25"
+      },
+      "uav_rgb_sha256": "2c5097ae11744866ba49221bedc70241477e5c801ad7a24a09ff50ffc29f0dcf",
+      "block_rgb_sha256": "047b10de9b55625817f584e2402bd522e178ec278206c73dd9482af86722a471",
+      "preprocessing": {
+        "compose": "[[p1,p2],[p3,p4]]",
+        "source_rgb_sizes": [
+          256,
+          256
+        ],
+        "uav_size": [
+          256,
+          256
+        ],
+        "block_size": [
+          512,
+          512
+        ],
+        "JPEG_roundtrip_quality": 97,
+        "model_resize": "nearest multiple of14 using round:252/518, torchvision bilinear antialias",
+        "coords": "normalized[-1,1] to original256/512 pixels, minus0.5; center/unit256/128,32m/unit"
+      }
+    },
+    {
+      "sample_id": "bearing90k:v3d:row:32600",
+      "scene_id": "cityb:grid:6:11",
+      "UAV_shape": [
+        256,
+        256,
+        3
+      ],
+      "map_shape": [
+        512,
+        512,
+        3
+      ],
+      "source_jpeg_sha256": {
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_6_11_base_00.jpg": "8c125c1d7fae2cee582c02b1e249e60591dbff3d583cc569573b3443b4fc0a7f",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_6_11_base_10.jpg": "95b6020bc1026b6bfd8bd20363b92c342da2bd0b0ef7d14abbddd67668c2e08d",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_6_11_base_01.jpg": "bef8195602b38ffc5580a2a40321060c8469ebb3a0a9dd1e18874dc7d69b11ca",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_6_11_base_11.jpg": "447587ea70da323f863506cca1d15bbe19d8f09d8c063a12ddc8c9f7dee0723b",
+        "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_6_11_s_083_v3d.jpg": "aad97df7b05c010399e65e0c215c8eaae97566ab48f3996491d3b911fb9daaf8"
+      },
+      "uav_rgb_sha256": "6383686d16db80ae58dbf113e558318796a55cef7cb265a5d46efc145101aa80",
+      "block_rgb_sha256": "00cc77599a035314cad16932a1e5f385bccacd67ef87a48a4e51e35977d3c7b7",
+      "preprocessing": {
+        "compose": "[[p1,p2],[p3,p4]]",
+        "source_rgb_sizes": [
+          256,
+          256
+        ],
+        "uav_size": [
+          256,
+          256
+        ],
+        "block_size": [
+          512,
+          512
+        ],
+        "JPEG_roundtrip_quality": 97,
+        "model_resize": "nearest multiple of14 using round:252/518, torchvision bilinear antialias",
+        "coords": "normalized[-1,1] to original256/512 pixels, minus0.5; center/unit256/128,32m/unit"
+      }
+    },
+    {
+      "sample_id": "bearing90k:v3d:row:36900",
+      "scene_id": "cityb:grid:9:9",
+      "UAV_shape": [
+        256,
+        256,
+        3
+      ],
+      "map_shape": [
+        512,
+        512,
+        3
+      ],
+      "source_jpeg_sha256": {
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_9_9_base_00.jpg": "ba6d401895dccb550b2a66155f0e4895c08c33d0c304866aee3d6acaba57ea68",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_9_9_base_10.jpg": "66af7d7b93a25cae9a78209edc586dd654dd69380d42a1b897aa8bef7aac4c3b",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_9_9_base_01.jpg": "0cc8cccbee0eb40a85994d3650e132eef7fa069bb9c095b74877ceda4ca35363",
+        "Bearing_UAV_90K/cityb/sat_254k_36bc_b15_s100/block_9_9_base_11.jpg": "0c9c5c0f24fc69df0ae7d1739f7f5ae480d50da2cf2e1101f53e7ee79ab98981",
+        "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_9_9_s_083_v3d.jpg": "b0187da9a70e4f47ae528b8255e53633ab71f890639b7f94d1fcd8376b0371c2"
+      },
+      "uav_rgb_sha256": "2986e7ddf7ad5cd6b946616a2ad54d9908feb86d1a23dda44c80c7b1dc1783b2",
+      "block_rgb_sha256": "c3455bdbaf63962e58832c0f306646ef281bde4a947708da13a816ab82cd07bb",
+      "preprocessing": {
+        "compose": "[[p1,p2],[p3,p4]]",
+        "source_rgb_sizes": [
+          256,
+          256
+        ],
+        "uav_size": [
+          256,
+          256
+        ],
+        "block_size": [
+          512,
+          512
+        ],
+        "JPEG_roundtrip_quality": 97,
+        "model_resize": "nearest multiple of14 using round:252/518, torchvision bilinear antialias",
+        "coords": "normalized[-1,1] to original256/512 pixels, minus0.5; center/unit256/128,32m/unit"
+      }
+    }
+  ],
+  "images_written": 0,
+  "model_inference_executed": false
+}

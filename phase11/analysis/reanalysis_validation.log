@@ -1,0 +1,52 @@
+{
+  "success": {
+    "A": 38,
+    "B": 41,
+    "C": 41,
+    "D": 39
+  },
+  "interaction": {
+    "definition": "(D-C)-(B-A) = (D-B)-(C-A)",
+    "difference_in_differences_pp": -5.0,
+    "paired_CI95_pp": [
+      -15.0,
+      4.0
+    ],
+    "scene_CI95_pp": [
+      -15.09433962264151,
+      4.166666666666666
+    ],
+    "spatial_CI95_pp": [
+      -11.818181818181818,
+      1.2198885877747612
+    ],
+    "spatial_sign_flip_p": 0.3541645835416458,
+    "scope": "exploratory selected development100, not causal generalization"
+  },
+  "Teacher_compare": {
+    "A": {
+      "both_fail": 50,
+      "Teacher_only": 12,
+      "both_success": 30,
+      "Student_only": 8
+    },
+    "B": {
+      "both_fail": 47,
+      "Teacher_only": 12,
+      "Student_only": 11,
+      "both_success": 30
+    },
+    "C": {
+      "both_fail": 48,
+      "Teacher_only": 11,
+      "both_success": 31,
+      "Student_only": 10
+    },
+    "D": {
+      "both_fail": 46,
+      "Teacher_only": 15,
+      "both_success": 27,
+      "Student_only": 12
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "full": {
+    "file": "@WEIGHTS_CACHE@/loma_B.pt",
+    "sha256": "3a38824391e22b33bb3e10377c7736243fd8a2fbf1561446e7e133e497c35758",
+    "file_bytes": 757888113,
+    "parameters": 341523567,
+    "components": {
+      "posenc": 64,
+      "transformers": 11255040,
+      "log_assignment": 594441,
+      "detector": 6494021,
+      "descriptor": 323180001
+    },
+    "parameter_dtype_elements": {
+      "torch.bfloat16": 304368640,
+      "torch.float32": 37154927
+    },
+    "buffer_filter": "exclude BatchNorm running_mean/running_var/num_batches_tracked; total checked against strict-loaded Phase6 inventory"
+  },
+  "b128": {
+    "file": "@NEW_WEIGHTS_CACHE@/loma_B128.pth",
+    "sha256": "b509cb295b543e6eae37dea76185e805c4e87ff7e35e0a84cad301be1b5984fc",
+    "file_bytes": 127498077,
+    "parameters": 31784303,
+    "components": {
+      "input_proj": 33024,
+      "posenc": 64,
+      "transformers": 11255040,
+      "log_assignment": 594441,
+      "detector": 6494021,
+      "descriptor": 13407713
+    },
+    "parameter_dtype_elements": {
+      "torch.float32": 31784303
+    },
+    "buffer_filter": "exclude BatchNorm running_mean/running_var/num_batches_tracked; total checked against strict-loaded Phase6 inventory"
+  },
+  "training_options": {
+    "detector_state_tensors_bitwise_equal_full_b128": true,
+    "detector_tensor_count": 194,
+    "all_matching_parameters": 11882569,
+    "pure_transformer_parameters": 11255040,
+    "final_assignment_head_parameters": 66049,
+    "matching_with_final_head_only_parameters": 11354177,
+    "score_distillation_final_head_without_matchability_parameters": 11353920,
+    "trainable_ratio_all_matcher_pct": 37.38502304109044,
+    "adamw_fp32_parameter_gradient_m_v_bytes": 190121104,
+    "adamw_increment_over_existing_parameters_bytes": 142590828,
+    "fp32_score_matrix_bytes_at_N2048": 16777216,
+    "full_teacher_fp32_master_parameter_bytes": 1366094268,
+    "student_fp32_master_parameter_bytes": 127137212,
+    "estimate_scope": "tensor storage lower bounds only; no activation/workspace or measured training peak/time",
+    "inference_or_training_executed": false
+  }
+}

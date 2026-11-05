@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "model": "smoke_full",
+      "unique_n": 5,
+      "valid_pose_count": 5,
+      "CUDA_dtype_and_finite_passed": true
+    },
+    {
+      "model": "smoke_b128",
+      "unique_n": 5,
+      "valid_pose_count": 5,
+      "CUDA_dtype_and_finite_passed": true
+    }
+  ],
+  "not_accuracy_conclusion": true
+}

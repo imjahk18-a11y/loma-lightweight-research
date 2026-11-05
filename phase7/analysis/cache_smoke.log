@@ -1,0 +1,12 @@
+START bf16_uncached repeat 0
+END bf16_uncached repeat 0 returncode 0
+START bf16_cold repeat 0
+END bf16_cold repeat 0 returncode 0
+START bf16_online repeat 0
+END bf16_online repeat 0 returncode 0
+START fp16_uncached repeat 0
+END fp16_uncached repeat 0 returncode 0
+START fp16_cold repeat 0
+END fp16_cold repeat 0 returncode 0
+START fp16_online repeat 0
+END fp16_online repeat 0 returncode 0

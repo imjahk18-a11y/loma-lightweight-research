@@ -1,0 +1,154 @@
+{
+  "zip_path": "@DATASET_ZIP@",
+  "zip_bytes": 6344501973,
+  "metadata_member": "Bearing_UAV_90K/c4m_254k_96bc_b15_s100_v3d/metadata/metadata.csv",
+  "metadata_sha256": "f5e3f1ac3943793da33e7dffee4ff81b3eab05c1a32a5c057c3b79767052c3fa",
+  "metadata_fields": [
+    "block_x",
+    "block_y",
+    "x_norm",
+    "y_norm",
+    "x_uccs",
+    "y_uccs",
+    "theta",
+    "x_cosa",
+    "y_sina",
+    "p1_path",
+    "p2_path",
+    "p3_path",
+    "p4_path",
+    "target_path"
+  ],
+  "metadata_rows": 90000,
+  "city_counts": {
+    "citya": 22500,
+    "cityb": 22500,
+    "cityc": 22500,
+    "cityd": 22500
+  },
+  "scene_counts_by_city": {
+    "citya": 225,
+    "cityb": 225,
+    "cityc": 225,
+    "cityd": 225
+  },
+  "rows_per_scene_histogram": {
+    "100": 900
+  },
+  "unique_target_paths": 90000,
+  "historical1000_mapping_verified": true,
+  "historical1000_singapore_scenes": 223,
+  "final900_singapore_scenes": 221,
+  "development100_singapore_scenes": 84,
+  "dev_final_shared_scenes": 82,
+  "singapore_scenes_not_in_historical1000": 2,
+  "singapore_scenes_remaining_after_grid_neighbor1_exclusion": 0,
+  "grid_neighbor_rule_is_conservative_proxy_not_verified_ground_footprint": true,
+  "sampled_sidecars_count": 900,
+  "sidecar_schema_field_counts": {
+    "image": 900,
+    "lat": 900,
+    "lng": 900,
+    "height_meter": 900,
+    "width_meter": 900,
+    "height_pixel": 900,
+    "width_pixel": 900,
+    "coorsys": 900,
+    "lat_per_pixel": 900,
+    "lng_per_pixel": 900,
+    "latm_per_pixel": 900,
+    "lngm_per_pixel": 900,
+    "left_mid": 900,
+    "right_mid": 900,
+    "top_mid": 900,
+    "bottom_mid": 900,
+    "alt": 900,
+    "time": 900
+  },
+  "sidecar_dates_by_city_one_per_scene": {
+    "citya": {
+      "20250805": 225
+    },
+    "cityb": {
+      "20250805": 225
+    },
+    "cityc": {
+      "20250805": 225
+    },
+    "cityd": {
+      "20250805": 225
+    }
+  },
+  "sampled_city_lat_lng_bounds": {
+    "citya": {
+      "lat": [
+        35.666638216708336,
+        35.675183630583916
+      ],
+      "lng": [
+        139.68758246659704,
+        139.69819087337788
+      ]
+    },
+    "cityb": {
+      "lat": [
+        25.02674992059382,
+        25.03517567814169
+      ],
+      "lng": [
+        121.5099076597088,
+        121.51934201097805
+      ]
+    },
+    "cityc": {
+      "lat": [
+        1.2854820953316473,
+        1.294055826682222
+      ],
+      "lng": [
+        103.83765656097266,
+        103.84628885236593
+      ]
+    },
+    "cityd": {
+      "lat": [
+        37.75108490577642,
+        37.759698683506365
+      ],
+      "lng": [
+        -122.45876442545027,
+        -122.44787591363345
+      ]
+    }
+  },
+  "route_id_frame_timestamp_camera_intrinsics_depth_dense_gt_not_established": true,
+  "rawmetadata_fields": [
+    "block_x",
+    "block_y",
+    "x_norm",
+    "y_norm",
+    "x_uccs",
+    "y_uccs",
+    "theta",
+    "x_cosa",
+    "y_sina",
+    "p1_path",
+    "p2_path",
+    "p3_path",
+    "p4_path",
+    "target_path",
+    "target_patch_3d"
+  ],
+  "rawmetadata_2d_image_example": "Bearing_UAV_90K/cityc/sat_254k_37bc_b15_s100/blk_0_0_s_000.jpg",
+  "rawmetadata_3d_image_example": "Bearing_UAV_90K/cityc/uav_254k_37bc_b15_s100/blk_0_0_s_000_v3d.jpg",
+  "rawmetadata_2d_image_member_present": true,
+  "proposal_not_frozen_or_executed": {
+    "train": "citya",
+    "validation": "cityb",
+    "new_test_candidate": "cityd",
+    "historical_quarantine": "entire cityc"
+  },
+  "new_test_unseen_by_all_prior_projects_not_certified": true,
+  "no_images_extracted": true,
+  "no_pixel_near_duplicate_or_complete_geographic_footprint_audit": true
+}

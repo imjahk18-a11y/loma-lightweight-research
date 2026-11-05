@@ -1,0 +1,16 @@
+{
+  "pairs": 4,
+  "proposals": 464,
+  "human_review_subset": 80,
+  "selection": "stratified random: confidence quartiles within each pair,5 per stratum, seed20261104+row+quartile",
+  "target_pixel_tolerance_native_UAV_px": 3.0,
+  "target_pixel_tolerance_native_map_px": 3.0,
+  "independent_reviewer_disagreement_tolerance_px": 2.0,
+  "required_reviewers": 2,
+  "human_annotations_completed": false,
+  "true_pixel_precision": null,
+  "inference_heading_GT_used": false,
+  "new_training_steps": 0,
+  "precision_denominator": "resolved visible judged proposals; report resolution coverage and stratification weights separately",
+  "generalization_scope": "only464 selected Teacher proposals in four already-used training pairs"
+}

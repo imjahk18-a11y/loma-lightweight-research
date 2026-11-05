@@ -1,0 +1,39 @@
+{
+  "universe": 2001,
+  "expanded": 221,
+  "tasks": 279,
+  "pairs": [
+    {
+      "original_row": "0",
+      "confidence_top1": 602,
+      "mutual_confident": 420,
+      "MAGSAC_inliers_CPU_replay": 195,
+      "geometric_final_positives": 195,
+      "H_replay_matches_saved": true
+    },
+    {
+      "original_row": "2400",
+      "confidence_top1": 722,
+      "mutual_confident": 493,
+      "MAGSAC_inliers_CPU_replay": 177,
+      "geometric_final_positives": 151,
+      "H_replay_matches_saved": true
+    },
+    {
+      "original_row": "5400",
+      "confidence_top1": 528,
+      "mutual_confident": 356,
+      "MAGSAC_inliers_CPU_replay": 93,
+      "geometric_final_positives": 88,
+      "H_replay_matches_saved": true
+    },
+    {
+      "original_row": "11400",
+      "confidence_top1": 149,
+      "mutual_confident": 126,
+      "MAGSAC_inliers_CPU_replay": 30,
+      "geometric_final_positives": 30,
+      "H_replay_matches_saved": true
+    }
+  ]
+}

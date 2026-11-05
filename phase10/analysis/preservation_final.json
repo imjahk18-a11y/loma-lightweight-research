@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "SHA256_preserved_counts": {
+    "phase6": 492,
+    "phase7": 623,
+    "phase8": 25,
+    "phase9": 56,
+    "frozen_runtime": 43,
+    "team_project": 264,
+    "original_images": 2000,
+    "official_weights": 4,
+    "manifests": 9,
+    "corrected_manifests": 2
+  },
+  "optimizer_steps": 20,
+  "maximum_allowed_optimizer_steps": 20,
+  "unique_training_pairs": 4,
+  "student_total_parameters": 31784303,
+  "only_Transformer_state_tensors_changed": 198,
+  "frozen_modules_and_buffers_bitwise_unchanged": true,
+  "cityb_model_samples": 0,
+  "legacy900_reevaluation": 0,
+  "Student_inference_uses_Teacher": false,
+  "Git_commands_commits_pushes_PRs": false,
+  "new_files_only_under_phase10": true,
+  "training_was_FP32": true
+}

@@ -1,0 +1,53 @@
+{
+  "passed": true,
+  "preserved_artifacts": {
+    "phase6": 492,
+    "phase7": 623,
+    "phase8": 25,
+    "phase9": 56
+  },
+  "source_files": 43,
+  "weights": {
+    "loma_B.pt": {
+      "path": "@WEIGHTS_CACHE@/loma_B.pt",
+      "bytes": 757888113,
+      "sha256": "3a38824391e22b33bb3e10377c7736243fd8a2fbf1561446e7e133e497c35758"
+    },
+    "loma_B128.pth": {
+      "path": "@NEW_WEIGHTS_CACHE@/loma_B128.pth",
+      "bytes": 127498077,
+      "sha256": "b509cb295b543e6eae37dea76185e805c4e87ff7e35e0a84cad301be1b5984fc"
+    },
+    "dad.pth": {
+      "path": "@WEIGHTS_CACHE@/dad.pth",
+      "bytes": 26075286,
+      "sha256": "7d827844649faf5213ba97e7adb43e16b936dd3d11ab2d0fc0d602c67fae781f"
+    },
+    "dinov2_vitl14_pretrain.pth": {
+      "path": "@WEIGHTS_CACHE@/dinov2_vitl14_pretrain.pth",
+      "bytes": 1217586395,
+      "sha256": "d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428"
+    }
+  },
+  "split": "citya x0..7 train, x8..9 buffer, x10..14 development; cityb test_locked; cityc/cityd historical quarantine",
+  "manifest_hashes": {
+    "dev_pilot.csv": "a64907a492fe7b9d34dcd46b781fc9bfc175f2a22ba763904bf449e36b56fc22",
+    "dev_smoke.csv": "746e18bb74314050e9eaf53f1d959c97f73aa36bffe2015250ab3d0224789427",
+    "development.csv": "840673ccf491bde54aa04a33369d9edd12f10bd11f4065b1b9333790d3c6d514",
+    "historical_quarantine.csv": "87a1d67cd4faf6995832b239c998d9a36357dfca9a08ccbb37c62622a0bc0fb0",
+    "scene_inventory.csv": "17f1009939afd004388f64a204f8b93a890bd044c9755feab5ba841bfe67afd5",
+    "spatial_buffer.csv": "ebf7e9079155723d30441370ebb3bfe1ff7f70e2035b20d6c5e8eae709bbd72f",
+    "test_locked.csv": "b359ee2a51f54654b70a8e829ec8f336f092bb5e61bdbd918becce2beb917a4a",
+    "train.csv": "3d5159c917926a3510e0d6d52f295a2bbbd519b4902c47f25463505174167aee",
+    "train_smoke.csv": "aa8a915ca5293b4acafe5185a0cd534fecbf1d03dde97e01a0859d485439dc2e"
+  },
+  "torch": "2.8.0+cu126",
+  "torch_cuda_runtime": "12.6",
+  "python": "3.11.3 (main, Apr 19 2023, 23:54:32) [GCC 11.2.0]",
+  "GPU": "NVIDIA RTX A6000",
+  "GPU_inventory": "Tue Nov  3 22:17:15 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA RTX A6000               Off |   00000000:81:00.0 Off |                  Off |\n| 30%   31C    P8             25W /  300W |      15MiB /  49140MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A          175107      G   /usr/lib/xorg/Xorg                        4MiB |\n+-----------------------------------------------------------------------------------------+\n",
+  "compute_processes": "",
+  "driver": "580.178.04",
+  "toolkit_note": "nvcc absent on PATH; no toolkit installation needed for existing CUDA PyTorch",
+  "GPU_allocation_started": false
+}

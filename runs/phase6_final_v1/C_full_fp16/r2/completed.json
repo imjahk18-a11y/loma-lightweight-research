@@ -1,0 +1,9 @@
+{
+  "condition": "C_full_fp16",
+  "kmin": 100,
+  "kmax_exclusive": 1000,
+  "n": 900,
+  "valid_pose_count": 900,
+  "precision_probe_passed": true,
+  "complete": true
+}

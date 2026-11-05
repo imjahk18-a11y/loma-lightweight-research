@@ -1,0 +1,5 @@
+{"condition": "D_b128_fp32", "rep": 0, "k": 0, "compute_ms": 135.148, "inliers": 29, "error_m": 4.295}
+{"condition": "D_b128_fp32", "rep": 0, "k": 1, "compute_ms": 136.013, "inliers": 68, "error_m": 3.768}
+{"condition": "D_b128_fp32", "rep": 0, "k": 2, "compute_ms": 137.333, "inliers": 6, "error_m": 32.715}
+{"condition": "D_b128_fp32", "rep": 0, "k": 3, "compute_ms": 138.447, "inliers": 98, "error_m": 6.627}
+{"condition": "D_b128_fp32", "rep": 0, "k": 4, "compute_ms": 135.076, "inliers": 20, "error_m": 25.768}

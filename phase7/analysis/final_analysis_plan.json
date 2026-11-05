@@ -1,0 +1,12 @@
+{
+  "declared_while_frozen_final_run_in_progress": true,
+  "original_frozen_targets_unchanged": true,
+  "accuracy_n": 900,
+  "latency_repetitions": 5,
+  "primary": "existing paired-k exact McNemar Holm4, paired bootstrap CI95 10000",
+  "supplement": "map-pixel-identity cluster bootstrap to acknowledge same-map dependence, not substitute for frozen adoption rule",
+  "cache_model_choices": "Full bf16 and fp16 set by user before final outcomes",
+  "cache_capacity_set_before_cache_GPU_runs": 64,
+  "cache_data": "development k0..99 only",
+  "navigation_hitrate_generalization": false
+}

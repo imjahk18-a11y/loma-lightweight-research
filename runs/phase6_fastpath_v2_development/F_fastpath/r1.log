@@ -1,0 +1,5 @@
+{"condition": "F_fastpath", "rep": 1, "k": 19, "compute_ms": 247.7, "inliers": 5, "error_m": 41.561}
+{"condition": "F_fastpath", "rep": 1, "k": 39, "compute_ms": 247.691, "inliers": 30, "error_m": 4.925}
+{"condition": "F_fastpath", "rep": 1, "k": 59, "compute_ms": 248.616, "inliers": 106, "error_m": 4.64}
+{"condition": "F_fastpath", "rep": 1, "k": 79, "compute_ms": 250.099, "inliers": 57, "error_m": 3.412}
+{"condition": "F_fastpath", "rep": 1, "k": 99, "compute_ms": 248.853, "inliers": 7, "error_m": 13.093}

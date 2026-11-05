@@ -1,0 +1,21 @@
+{
+  "pilot_allowed": true,
+  "approved_files": [
+    "row_0.pt",
+    "row_2400.pt",
+    "row_5400.pt",
+    "row_11400.pt"
+  ],
+  "reviewer": "assistant visual sanity check of actual exported contact sheet",
+  "viewed_file": "phase10/targets/review_contact_sheet.png",
+  "observations": {
+    "row0": "road markings and building/road boundaries plausibly correspond under viewpoint rotation",
+    "row2400": "roof and street boundaries show broadly consistent correspondences",
+    "row5400": "waterfront/building boundaries plausible; viewpoint differences remain",
+    "row11400": "sparse vegetation and ground boundaries plausible but more ambiguous than built structures",
+    "row8400": "rejected by original geometry/center gates; not used for training"
+  },
+  "scope": "sufficient only for small wiring/stability pilot, not exact correspondence precision certification",
+  "exact_pixel_GT_available": false,
+  "no_threshold_relaxation_or_sample_replacement": true
+}

@@ -1,0 +1,5 @@
+{"dtype": "bf16", "mode": "online", "k": 19, "hit": false, "compute_ms": 188.737}
+{"dtype": "bf16", "mode": "online", "k": 39, "hit": false, "compute_ms": 187.757}
+{"dtype": "bf16", "mode": "online", "k": 59, "hit": false, "compute_ms": 185.963}
+{"dtype": "bf16", "mode": "online", "k": 79, "hit": false, "compute_ms": 190.665}
+{"dtype": "bf16", "mode": "online", "k": 99, "hit": false, "compute_ms": 187.629}

@@ -1,0 +1,5 @@
+{"dtype": "fp16", "mode": "online", "k": 19, "hit": false, "compute_ms": 179.461}
+{"dtype": "fp16", "mode": "online", "k": 39, "hit": false, "compute_ms": 180.204}
+{"dtype": "fp16", "mode": "online", "k": 59, "hit": false, "compute_ms": 178.133}
+{"dtype": "fp16", "mode": "online", "k": 79, "hit": false, "compute_ms": 181.232}
+{"dtype": "fp16", "mode": "online", "k": 99, "hit": false, "compute_ms": 178.788}

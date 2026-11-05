@@ -1,0 +1,19 @@
+{
+  "ready_to_train": false,
+  "training_executed": false,
+  "actual_human_labels": 0,
+  "new_fit_pairs_with_QC": 0,
+  "ablation_configs": [
+    "nll_only",
+    "kl_only",
+    "nll_kl"
+  ],
+  "unknowns_not_forced_to_GT": true,
+  "blockers": [
+    "human reviews not completed",
+    "new training pair QC absent",
+    "pixel/flight-route leak audit incomplete",
+    "validation subset/data order not frozen",
+    "GPU training not authorized this phase"
+  ]
+}

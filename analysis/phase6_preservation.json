@@ -1,0 +1,134 @@
+{
+  "protected_project_files_unchanged": 264,
+  "protected_image_hashes_verified": 2000,
+  "protected_manifest_hashes_verified": 3,
+  "gt_not_in_inference_arguments": true,
+  "precision_audits_verified": true,
+  "source_identity_verified": true,
+  "source_compatibility_policy": "Exact shared source hashes, except documented AST-identical reference path for the fastpath-only NumPy conversion fix",
+  "cohorts": [
+    {
+      "cohort": "runs/phase6_smoke_v2",
+      "condition": "A_full_fp32",
+      "unique_samples": 5,
+      "timing_rows": 5,
+      "repetitions": 1,
+      "strict_pretrained_keys_zero": true,
+      "registered_parameters": 341523567,
+      "repeat_predictions_identical": true
+    },
+    {
+      "cohort": "runs/phase6_smoke_v2",
+      "condition": "B_full_bf16",
+      "unique_samples": 5,
+      "timing_rows": 5,
+      "repetitions": 1,
+      "strict_pretrained_keys_zero": true,
+      "registered_parameters": 341523567,
+      "repeat_predictions_identical": true
+    },
+    {
+      "cohort": "runs/phase6_smoke_v2",
+      "condition": "C_full_fp16",
+      "unique_samples": 5,
+      "timing_rows": 5,
+      "repetitions": 1,
+      "strict_pretrained_keys_zero": true,
+      "registered_parameters": 341523567,
+      "repeat_predictions_identical": true
+    },
+    {
+      "cohort": "runs/phase6_smoke_v2",
+      "condition": "D_b128_fp32",
+      "unique_samples": 5,
+      "timing_rows": 5,
+      "repetitions": 1,
+      "strict_pretrained_keys_zero": true,
+      "registered_parameters": 31784303,
+      "repeat_predictions_identical": true
+    },
+    {
+      "cohort": "runs/phase6_smoke_v2",
+      "condition": "E_b128_fp16",
+      "unique_samples": 5,
+      "timing_rows": 5,
+      "repetitions": 1,
+      "strict_pretrained_keys_zero": true,
+      "registered_parameters": 31784303,
+      "repeat_predictions_identical": true
+    },
+    {
+      "cohort": "runs/phase6_development_v1",
+      "condition": "A_full_fp32",
+      "unique_samples": 100,
+      "timing_rows": 500,
+      "repetitions": 5,
+      "strict_pretrained_keys_zero": true,
+      "registered_parameters": 341523567,
+      "repeat_predictions_identical": true
+    },
+    {
+      "cohort": "runs/phase6_development_v1",
+      "condition": "B_full_bf16",
+      "unique_samples": 100,
+      "timing_rows": 500,
+      "repetitions": 5,
+      "strict_pretrained_keys_zero": true,
+      "registered_parameters": 341523567,
+      "repeat_predictions_identical": true
+    },
+    {
+      "cohort": "runs/phase6_development_v1",
+      "condition": "C_full_fp16",
+      "unique_samples": 100,
+      "timing_rows": 500,
+      "repetitions": 5,
+      "strict_pretrained_keys_zero": true,
+      "registered_parameters": 341523567,
+      "repeat_predictions_identical": true
+    },
+    {
+      "cohort": "runs/phase6_development_v1",
+      "condition": "D_b128_fp32",
+      "unique_samples": 100,
+      "timing_rows": 500,
+      "repetitions": 5,
+      "strict_pretrained_keys_zero": true,
+      "registered_parameters": 31784303,
+      "repeat_predictions_identical": true
+    },
+    {
+      "cohort": "runs/phase6_development_v1",
+      "condition": "E_b128_fp16",
+      "unique_samples": 100,
+      "timing_rows": 500,
+      "repetitions": 5,
+      "strict_pretrained_keys_zero": true,
+      "registered_parameters": 31784303,
+      "repeat_predictions_identical": true
+    },
+    {
+      "cohort": "runs/phase6_fastpath_v2_smoke",
+      "condition": "F_fastpath",
+      "unique_samples": 5,
+      "timing_rows": 5,
+      "repetitions": 1,
+      "strict_pretrained_keys_zero": true,
+      "registered_parameters": 341523567,
+      "repeat_predictions_identical": true
+    },
+    {
+      "cohort": "runs/phase6_fastpath_v2_development",
+      "condition": "F_fastpath",
+      "unique_samples": 100,
+      "timing_rows": 500,
+      "repetitions": 5,
+      "strict_pretrained_keys_zero": true,
+      "registered_parameters": 341523567,
+      "repeat_predictions_identical": true
+    }
+  ],
+  "git_commands_run": false,
+  "training_performed": false,
+  "final_k100_999_executed": false
+}

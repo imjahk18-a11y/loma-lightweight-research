@@ -1,0 +1,29 @@
+{
+  "dataset": "T1 reconstructed Singapore",
+  "order": "original k order, random evaluation identities; no time-contiguous flight trace available",
+  "ground_truth_coordinates_or_heading_read": false,
+  "gpu_inference_run": false,
+  "navigation_hit_rate_claim": false,
+  "development_k0_99": {
+    "n_queries": 100,
+    "unique_uav_images": 100,
+    "unique_map_pixel_images": 84,
+    "repeated_map_queries_unbounded": 16,
+    "causal_lru64_hits": 15,
+    "causal_lru64_hit_pct": 15.0,
+    "first_request_cache_empty": true,
+    "future_keys_prefetched": false,
+    "interpretation": "Identity/reuse count under supplied GT-block T1 requests; NOT real navigation hit rate"
+  },
+  "all_1000_identity_audit_only": {
+    "n_queries": 1000,
+    "unique_uav_images": 1000,
+    "unique_map_pixel_images": 223,
+    "repeated_map_queries_unbounded": 777,
+    "causal_lru64_hits": 260,
+    "causal_lru64_hit_pct": 26.0,
+    "first_request_cache_empty": true,
+    "future_keys_prefetched": false,
+    "interpretation": "Identity/reuse count under supplied GT-block T1 requests; NOT real navigation hit rate"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "status": "prepared_only_no_GPU_experiment_no_training",
+  "split_seal": "data_v2/seal.json",
+  "split_seal_sha256": "6ceb8b279caa898ba31a97014d98e561462a5792ac92e542c0a8b1cd1103c3ea",
+  "roles": {
+    "train": 12000,
+    "spatial_buffer": 3000,
+    "development": 7500,
+    "test_locked": 22500,
+    "historical_quarantine": 45000
+  },
+  "historical_rows_in_active_splits": 0,
+  "test_candidate_city": "cityb",
+  "test_and_historical_loader_locked": true,
+  "independent_Singapore_test_available": false,
+  "all_prior_use_pretraining_near_duplicate_flight_independence_certified": false,
+  "student": {
+    "total_parameters": 31784303,
+    "trainable_parameters": 11255040,
+    "trainable_modules": [
+      "transformers"
+    ],
+    "frozen_modules": [
+      "DaD",
+      "DeDoDe-B",
+      "input_proj",
+      "posenc",
+      "log_assignment"
+    ],
+    "new_layers": 0,
+    "pretrained_checkpoint_modified": false,
+    "teacher_required_at_inference": false
+  },
+  "teacher": {
+    "model": "Full LoMa-B",
+    "precision": "strict_fp32",
+    "offline_only": true,
+    "shared_keypoint_source": "one frozen teacher DaD"
+  },
+  "settings_candidates": {
+    "baseline": {
+      "keypoints": 2048,
+      "threshold": 0.1
+    },
+    "threshold_low": {
+      "keypoints": 2048,
+      "threshold": 0.05
+    },
+    "threshold_high": {
+      "keypoints": 2048,
+      "threshold": 0.2
+    },
+    "keypoints_low": {
+      "keypoints": 1024,
+      "threshold": 0.1
+    },
+    "keypoints_high": {
+      "keypoints": 3072,
+      "threshold": 0.1
+    }
+  },
+  "loss_initial_not_selected": {
+    "temperature": 1.0,
+    "KL_weight": 1.0,
+    "pseudo_positive_weight": 0.1,
+    "unmatched_BCE_weight": 0.0,
+    "mask": "confidence, mutual, symmetric geometry, spatial hull, offline TRAIN center gate",
+    "not_exact_pixel_correspondence_GT": true
+  },
+  "target_filter_initial_not_selected": {
+    "confidence": 0.1,
+    "ransac_px": 3.0,
+    "min_inliers": 8,
+    "min_inlier_ratio": 0.2,
+    "min_hull_fraction": 0.02,
+    "reverse_residual_px": 3.0,
+    "offline_train_center_gate_m": 10.0
+  },
+  "evaluation": {
+    "legacy_success_values": "Singapore historical references only; not new baselines",
+    "new_baselines_remeasured": [
+      "Full FP32",
+      "B128 FP32"
+    ],
+    "accuracy_unit": "unique sample, not5 repeats",
+    "paired_bootstrap_replicates": 10000,
+    "dependencies": [
+      "scene cluster",
+      "spatial3x3 block sensitivity"
+    ],
+    "tests": [
+      "McNemar exact secondary",
+      "spatial block paired sign flip Monte Carlo",
+      "Holm"
+    ],
+    "Full_gap_claim": "candidate-Full CI95 lower >=-1pp in sample, scene and spatial analyses; no claim from nonsignificant p alone",
+    "B128_improvement": "paired success gain and uncertainty on new independent data; no selection using test",
+    "speed": "must preserve speed advantage vs newly measured Full; report actual tradeoff vs B128 baseline"
+  },
+  "resource_estimates_NOT_measured": {
+    "FP32_student_parameters_plus_Transformer_gradient_Adam_MiB": 250.05120468139648,
+    "FP32_Transformer_weight_gradient_Adam_MiB": 171.73828125,
+    "N2048_FP32_score_matrix_MiB": 16.0,
+    "student_pilot_initial_reservation_GiB": 16,
+    "offline_teacher_initial_reservation_GiB": 8,
+    "actual_training_peak_VRAM": null,
+    "actual_training_step_latency": null
+  },
+  "validation": {
+    "CPU_unit_tests": 20,
+    "strict_real_pretrained_CPU_gradient_check": true,
+    "gradient_tensors": 198,
+    "CPU_synthetic_not_real_image_or_accuracy": true,
+    "CPU_data_decode_pairs": 5,
+    "optimizer_steps": 0,
+    "GPU_smoke_executed": false,
+    "teacher_real_image_targets_generated": 0,
+    "training_executed": false
+  },
+  "next_sequence": [
+    "finish near-duplicate/history audit and freeze test protocol",
+    "newdev5 pretrained GPU smoke",
+    "newdev100 one-variable threshold then keypoint experiment",
+    "train5 offline Teacher target QC",
+    "separately authorized Transformer-only GPU backward/pilot",
+    "freeze and future locked test once"
+  ],
+  "Git_operations_permitted": false
+}

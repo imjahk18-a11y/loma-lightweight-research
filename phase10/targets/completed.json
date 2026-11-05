@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "attempted": 5,
+  "accepted": 4,
+  "optimizer_created": false,
+  "optimizer_steps": 0,
+  "teacher_in_deployed_inference": false
+}

@@ -1,0 +1,19 @@
+{
+  "unique_n_per_condition": 900,
+  "timing_n_per_condition": 4500,
+  "total_timing_rows": 22500,
+  "repeated_predictions_identical": true,
+  "frozen_code_configuration_preserved": true,
+  "frozen_file_sha256": "c9f99799ad24ad31bfc42e46d2a9017b234c74d13bf576df9e35ebdc1ff72e72",
+  "primary_test": "exact McNemar paired by k, Holm4 correction",
+  "primary_intervals": "10,000 paired query bootstrap; latency repeats clustered by k",
+  "supplementary_intervals": "10,000 paired map-cluster bootstrap due reused satellite blocks",
+  "frozen_accuracy_margin_pp": 1.0,
+  "frozen_speed_target": 1.5,
+  "development_primary_candidate": "F_fastpath",
+  "development_primary_candidate_in_final_five": false,
+  "candidate_or_threshold_retuned_after_final": false,
+  "lightweight_conditions_passing_all_frozen_targets": [],
+  "F_fastpath_final_run": "not requested/executed; development result cannot be labeled final900",
+  "navigation_hardware_generalization": false
+}

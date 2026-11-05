@@ -1,0 +1,5 @@
+{
+  "condition": "F_fastpath",
+  "error": "AttributeError(\"'numpy.ndarray' object has no attribute 'float'\")",
+  "complete": false
+}

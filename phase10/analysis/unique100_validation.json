@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "unique_images": 100,
+  "unique_scenes": 75,
+  "scene_image_count_histogram": {
+    "1": 50,
+    "2": 25
+  },
+  "original75_retained": true,
+  "source_rows_paths_GT_strings_exact": true,
+  "min_grid_chebyshev_gap_train_development": 3,
+  "manifest_sha256": "2b7add26041d87a872c86bfa680f50233b80bdfe8b9dce10f8e712338400a7ed",
+  "original_Phase9_manifest_not_modified": true,
+  "pilot_optimizer_steps_not_repeated": true
+}

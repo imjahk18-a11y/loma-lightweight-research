@@ -1,0 +1,6 @@
+{
+  "gpu_inventory_after_phase6": "0, NVIDIA RTX A6000, 49140, 15, 0",
+  "compute_processes_after_phase6": "",
+  "no_compute_processes_remaining": true,
+  "final_900_sample_inference_executed": false
+}

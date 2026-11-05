@@ -1,0 +1,8 @@
+{
+  "url": "https://github.com/davnords/storage/releases/download/loma/loma_B128.pth",
+  "path": "@NEW_WEIGHTS_CACHE@/loma_B128.pth",
+  "bytes": 127498077,
+  "sha256": "b509cb295b543e6eae37dea76185e805c4e87ff7e35e0a84cad301be1b5984fc",
+  "download_verified": true,
+  "pretrained_model_loaded": false
+}

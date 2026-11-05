@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "CPU_actual_function_outputs": {
+    "256": [
+      3,
+      252,
+      252
+    ],
+    "512": [
+      3,
+      518,
+      518
+    ]
+  },
+  "original_historical_504px_doc_corrected_in_new_README_only": true,
+  "new_model_inference": false
+}

@@ -1,0 +1,39 @@
+{
+  "stage": "smoke",
+  "n": 5,
+  "repetitions": 1,
+  "conditions": [
+    {
+      "dtype": "bf16",
+      "mode": "uncached"
+    },
+    {
+      "dtype": "bf16",
+      "mode": "cold"
+    },
+    {
+      "dtype": "bf16",
+      "mode": "online"
+    },
+    {
+      "dtype": "fp16",
+      "mode": "uncached"
+    },
+    {
+      "dtype": "fp16",
+      "mode": "cold"
+    },
+    {
+      "dtype": "fp16",
+      "mode": "online"
+    }
+  ],
+  "original_k_order_preserved": true,
+  "time_contiguous_navigation_trace": false,
+  "source_hashes": {
+    "@RESEARCH_ROOT@/phase7/scripts/cache_backend.py": "da40dc4901e8550843922c5c194ab34424e431605ff7882e7bd6dffb2819f819",
+    "@RESEARCH_ROOT@/phase7/scripts/cache_benchmark.py": "f1f67c888abbfb2ac3640a704f4a143712df169731625ff1e6f9362fb6803c7f",
+    "@RESEARCH_ROOT@/phase7/scripts/cache_matrix.py": "44c87a98bbcbb5f461dcc20d977fc7941ad22056648cd326ea35ead758f4eb49",
+    "@RESEARCH_ROOT@/phase7/scripts/feature_lru.py": "70b60811171b74fd666c9ea0f3d26f08be2f0fdd932c58974e388276aab4205f"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "source_pairs": 4,
+  "universe": 2001,
+  "legacy80": 80,
+  "expanded_panel": 221,
+  "overlap": 22,
+  "unique_review_tasks": 279,
+  "pair_audit": [
+    {
+      "original_row": "0",
+      "confidence_top1": 602,
+      "mutual_confident": 420,
+      "MAGSAC_inliers_CPU_replay": 195,
+      "geometric_final_positives": 195,
+      "H_replay_matches_saved": true
+    },
+    {
+      "original_row": "2400",
+      "confidence_top1": 722,
+      "mutual_confident": 493,
+      "MAGSAC_inliers_CPU_replay": 177,
+      "geometric_final_positives": 151,
+      "H_replay_matches_saved": true
+    },
+    {
+      "original_row": "5400",
+      "confidence_top1": 528,
+      "mutual_confident": 356,
+      "MAGSAC_inliers_CPU_replay": 93,
+      "geometric_final_positives": 88,
+      "H_replay_matches_saved": true
+    },
+    {
+      "original_row": "11400",
+      "confidence_top1": 149,
+      "mutual_confident": 126,
+      "MAGSAC_inliers_CPU_replay": 30,
+      "geometric_final_positives": 30,
+      "H_replay_matches_saved": true
+    }
+  ],
+  "selection_uses_GT_or_success": false,
+  "candidate_universe": "row-best confidence >0.1 with image bounds, within four previously selected training pairs",
+  "limitations": [
+    "no below-confidence0.1 precision coverage",
+    "four pairs were previously selected by Teacher+geometry+center-label gate",
+    "all legacy80 are geometric inliers; no inlier/outlier precision contrast from legacy80 alone",
+    "expanded panel is a separate estimator; do not pool weights or claim all-city representativeness"
+  ],
+  "human_precision": null,
+  "human_labels_completed": 0,
+  "GPU_calls": 0,
+  "optimizer_steps": 0,
+  "environment": {
+    "torch": "2.8.0+cu126",
+    "opencv": "4.12.0",
+    "numpy": "2.2.6",
+    "device": "CPU"
+  },
+  "teacher_target_sha256": {
+    "row_0.pt": "a046e891f000d9f6ef0abe49de539d4a02304d043990e44b6fc87b5032130d74",
+    "row_2400.pt": "59ebf3741c72ed98dfc96f4f453095a429715aa7f5b195c47f2f9e881668d653",
+    "row_5400.pt": "66e03e33722d484470464636d1d5d068d7d626bb9dc5926fb8f49c9b03deeeb3",
+    "row_11400.pt": "81f4357fa163d7cb6a212540c9f5f736ef3dd315606c1f6f6b3d9db2cc922a27"
+  }
+}

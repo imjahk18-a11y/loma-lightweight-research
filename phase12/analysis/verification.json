@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "preserved_SHA256_counts": {
+    "phase6": 492,
+    "phase7": 623,
+    "phase8": 25,
+    "phase9": 56,
+    "phase10": 256,
+    "phase11": 151,
+    "frozen_sources": 43,
+    "team_project_files": 264,
+    "official_weights": 4,
+    "Pilot_checkpoint": 1
+  },
+  "review_tasks": 279,
+  "actual_human_labels": 0,
+  "precision_computed": false,
+  "synthetic_CPU_unit_tests": 20,
+  "UI_test": "Node actual generated JavaScript with in-memory DOM; not a rendered browser/manual annotation test",
+  "real_model_training_or_backward": false,
+  "synthetic_tensor_backward_checks": true,
+  "optimizer_steps": 0,
+  "GPU_calls": 0,
+  "Git_operations": false,
+  "cityb_images_opened": false,
+  "Singapore_images_opened": false,
+  "old_files_modified": false,
+  "new_outputs_only_under_phase12": true
+}

@@ -1,0 +1,41 @@
+{
+  "unique_images": 8,
+  "two_local_UI_copies": true,
+  "original_review_image_bytes_verified": true,
+  "human_labels_created": 0,
+  "Teacher_precision_measured": false,
+  "outputs": [
+    {
+      "image": "row0_uav.png",
+      "sha256": "9fa14ac4a84e0cdf2e53e0b94a7eb4e6f4ed1dd57c08a41b4d9ae2da620f91d2"
+    },
+    {
+      "image": "row0_map.png",
+      "sha256": "e087db5f1f80c23f8b8e095c2d00a591fcf191721f4cdff85c4472f034f48681"
+    },
+    {
+      "image": "row2400_uav.png",
+      "sha256": "66cb3b491c1855e2e09b249a16246c1c9b6b49ca7384924eafa99314c8faddeb"
+    },
+    {
+      "image": "row2400_map.png",
+      "sha256": "94d4c196f246b28f31208e31f82d42a58346eb80687ce20e8437795760e44e24"
+    },
+    {
+      "image": "row5400_uav.png",
+      "sha256": "15e98740877c583a07cf7fe252fcd03493e1605d23cfc9c8b060443af6042361"
+    },
+    {
+      "image": "row5400_map.png",
+      "sha256": "c3fef546c163a48f4334f4b4b0a7a7247c806cbaa5a52a0aefe555a327a86b42"
+    },
+    {
+      "image": "row11400_uav.png",
+      "sha256": "ee7330ac500bd509982d9304a96f42ccdbbde458595bf5ecbe8d5f1bbab0ceea"
+    },
+    {
+      "image": "row11400_map.png",
+      "sha256": "dd72ff9f34de2ce435715b5096ac26941b39116d3989ac37973bf8def83b857c"
+    }
+  ]
+}

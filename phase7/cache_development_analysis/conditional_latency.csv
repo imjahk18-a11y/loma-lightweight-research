@@ -1,0 +1,7 @@
+dtype,mode,subset,unique_queries,timing_rows,mean_compute_ms,median_compute_ms,p95_compute_ms,reference_same_query_mean_ms,speedup_same_query_subset,peak_allocated_mib,interpretation
+bf16,cold,cold_miss,100,500,189.3896934655495,187.66554346075282,192.82419991795902,188.33734356611967,0.9944434679618864,3381.2978515625,conditional on past supplied-map query; not 100% hit navigation throughput
+bf16,online,cold_miss,85,425,189.66600122395903,187.55483301356435,194.1735682077706,188.61531000721322,0.9944603080680489,3512.22705078125,conditional on past supplied-map query; not 100% hit navigation throughput
+bf16,online,warm_hit,15,75,111.62844294837366,111.21074098628014,115.33358235610648,186.76220039992282,1.6730700121500153,1955.9931640625,conditional on past supplied-map query; not 100% hit navigation throughput
+fp16,cold,cold_miss,100,500,181.97099050413817,180.31226500170305,184.02343738707714,181.096606612904,0.9951949270111035,3381.2978515625,conditional on past supplied-map query; not 100% hit navigation throughput
+fp16,online,cold_miss,85,425,182.23382153904393,180.242711910978,184.35564320534468,181.3448885017458,0.9951220194484717,3512.22705078125,conditional on past supplied-map query; not 100% hit navigation throughput
+fp16,online,warm_hit,15,75,108.78197097374748,108.5698140086606,112.2680041473359,179.68967590946704,1.6518332431468064,1955.9931640625,conditional on past supplied-map query; not 100% hit navigation throughput

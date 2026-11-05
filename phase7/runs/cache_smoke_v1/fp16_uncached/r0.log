@@ -1,0 +1,5 @@
+{"dtype": "fp16", "mode": "uncached", "k": 0, "hit": false, "compute_ms": 179.583}
+{"dtype": "fp16", "mode": "uncached", "k": 1, "hit": false, "compute_ms": 178.012}
+{"dtype": "fp16", "mode": "uncached", "k": 2, "hit": false, "compute_ms": 319.132}
+{"dtype": "fp16", "mode": "uncached", "k": 3, "hit": false, "compute_ms": 178.582}
+{"dtype": "fp16", "mode": "uncached", "k": 4, "hit": false, "compute_ms": 179.202}

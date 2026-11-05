@@ -1,0 +1,44 @@
+{
+  "preprocess_shape_0": [
+    1,
+    3,
+    252,
+    252
+  ],
+  "preprocess_shape_1": [
+    1,
+    3,
+    518,
+    518
+  ],
+  "detector0_shape": [
+    1,
+    1536,
+    2
+  ],
+  "detector0_dtype": "torch.float32",
+  "descriptor0_shape": [
+    1,
+    1536,
+    128
+  ],
+  "descriptor0_dtype": "torch.float32",
+  "detector1_shape": [
+    1,
+    1536,
+    2
+  ],
+  "detector1_dtype": "torch.float32",
+  "descriptor1_shape": [
+    1,
+    1536,
+    128
+  ],
+  "descriptor1_dtype": "torch.float32",
+  "matching_shape": [
+    1,
+    1536,
+    1536
+  ],
+  "matching_dtype": "torch.float32"
+}

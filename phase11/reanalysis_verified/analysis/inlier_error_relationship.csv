@@ -1,0 +1,5 @@
+contrast,inlier_increased,inlier_increased_error_improved,inlier_increased_error_worsened,Spearman_inlier_delta_vs_error_delta_descriptive
+distillation_at_t010,51,25,23,0.11712616395136408
+distillation_at_t015,51,25,25,-0.006840078340283132
+threshold_official,4,1,3,0.035802019584100425
+threshold_pilot,5,2,3,0.0892104985304672

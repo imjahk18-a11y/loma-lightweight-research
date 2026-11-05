@@ -1,0 +1,74 @@
+{
+  "status": "DESIGN_ONLY_BLOCKED_ON_HUMAN_TARGET_QC_AND_ROUTE_AUDIT",
+  "training_executed_this_phase": false,
+  "prerequisites": [
+    "two independent human reviews/adjudication of target subset",
+    "calibrate Teacher confidence/geometry masks on training QC only",
+    "pixel near-duplicate/flight-route audit before split certification"
+  ],
+  "student_start": "original official B128, not existing four-pair Pilot",
+  "total_parameters": 31784303,
+  "trainable_parameters": 11255040,
+  "trainable": "transformers.* only",
+  "frozen": [
+    "detector",
+    "DeDoDe-B descriptor",
+    "input projection",
+    "positional encoder",
+    "output heads",
+    "all non-Transformer parameters/buffers"
+  ],
+  "inference_structure_change": false,
+  "Teacher_in_student_inference": false,
+  "loss_ablations": [
+    "no training baseline",
+    "confidence-weighted pseudo-positive NLL only",
+    "masked row/column KL only",
+    "masked KL + 0.1 NLL"
+  ],
+  "loss_caveat": "0.1 is legacy Pilot coefficient, not newly selected; all ablations same data/order/budget; do not treat unverified unmatched points as negatives",
+  "target_policy": {
+    "positive": "mutual confident Teacher pair plus finite, nondegenerate, sufficiently distributed bidirectional geometric support; still pseudo not GT",
+    "uncertain": "ignore unknown/occluded/repeated ambiguous points; geometry rejection may also reflect parallax",
+    "negative": "Teacher-verified non-match required; do not label all unselected points negative",
+    "KL": "mask low-quality anchors/cells, renormalize valid mass, log kept/ignored counts; compare separately to NLL",
+    "pair_weight": "reduce/exclude low human-QC precision pairs before increasing training volume",
+    "spatial_weight": "cap highly concentrated support; calibrate cutoffs only on training QC, no new cutoff claimed validated"
+  },
+  "proposed_split": {
+    "fit": "citya x0..3 excluding existing Pilot/QC scenes",
+    "buffer": "citya x4..5 excluded",
+    "inner_validation": "citya x6..7, exclude radius2 grid neighborhood of old trained scene7,9",
+    "fit_candidate_rows": 5700,
+    "fit_candidate_scenes": 57,
+    "validation_candidate_rows": 2000,
+    "validation_candidate_scenes": 20,
+    "outer_development": "existing x10..14 remains exploratory; never claim as new independent test",
+    "cityb": "locked; not read for new analysis or inference",
+    "Singapore": "historical quarantine; no tuning/training/evaluation",
+    "limitations": "grid separation is not a certificate of independent flights; metadata-only candidate counts; no new image extraction/manifests"
+  },
+  "proposed_budget_not_authorized_for_execution": {
+    "batch_size": 1,
+    "max_steps": 200,
+    "validate_every_steps": 20,
+    "early_stop_patience": 3,
+    "selection": "inner-val success <10m, tie lower mean error, remaining tie earlier step; also compare common fixed-step checkpoints",
+    "reproducibility": "same fixed seed/data order/precision/budget across losses, freeze before any new run",
+    "log": [
+      "training peak allocated/reserved VRAM",
+      "target build cost",
+      "step and total wall time",
+      "frozen-state hashes",
+      "nonfinite gradients",
+      "inner-val uncertainty"
+    ]
+  },
+  "cost_reference_only": {
+    "source": "Phase10 four-pair cached-feature Pilot; not measured Phase11 training",
+    "cached_step_sec_approx": 1.235,
+    "peak_allocated_MiB_approx": 2863,
+    "larger_keypoint_count_or_live_Teacher_may_increase_cost": true
+  },
+  "required_independent_confirmation": "not available this phase; noninferiority to Full requires paired interval with lower bound >-1pp on new, legitimately held-out data"
+}

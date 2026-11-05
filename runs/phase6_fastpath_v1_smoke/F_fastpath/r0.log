@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "@RESEARCH_ROOT@/scripts/benchmark.py", line 372, in main
+    try:run(a)
+        ^^^^^^
+  File "@RESEARCH_ROOT@/scripts/benchmark.py", line 318, in run
+    backend.infer(*probe_images,CFG['seed'])
+  File "@RESEARCH_ROOT@/scripts/benchmark.py", line 225, in infer
+    p0,p1=raw[0].float().cpu().numpy(),raw[1].float().cpu().numpy()
+          ^^^^^^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'float'

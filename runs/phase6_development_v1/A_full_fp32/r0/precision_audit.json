@@ -1,0 +1,19 @@
+{
+  "expected_compute_dtype": "torch.float32",
+  "conv_linear_observations": {
+    "torch.float32": 598
+  },
+  "observations_by_component": {
+    "detector": {
+      "torch.float32": 84
+    },
+    "descriptor": {
+      "torch.float32": 348
+    },
+    "matcher": {
+      "torch.float32": 166
+    }
+  },
+  "fp32_stability_operations_expected": true,
+  "all_master_parameters_fp32": true
+}

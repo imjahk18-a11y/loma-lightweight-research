@@ -1,0 +1,45 @@
+{
+  "official_checkpoint_verified": true,
+  "checkpoint": {
+    "path": "@NEW_WEIGHTS_CACHE@/loma_B128.pth",
+    "sha256": "b509cb295b543e6eae37dea76185e805c4e87ff7e35e0a84cad301be1b5984fc",
+    "bytes": 127498077,
+    "tensor_numel_by_dtype": {
+      "torch.int64": 58,
+      "torch.float32": 31811951
+    }
+  },
+  "strict_keys": {
+    "missing_keys": [],
+    "unexpected_keys": []
+  },
+  "pretrained_loaded": true,
+  "registered_parameters": 31784303,
+  "detector": "DaD",
+  "descriptor_arch": "dedode_b",
+  "descriptor": "DeDoDeDescriptor",
+  "has_dinov2": false,
+  "input_dim": 128,
+  "gpu_initialized_allocated_mib": 121.43505859375,
+  "actual_cuda_precision_audit": {
+    "expected_compute_dtype": "torch.float32",
+    "conv_linear_observations": {
+      "torch.float32": 380
+    },
+    "observations_by_component": {
+      "detector": {
+        "torch.float32": 84
+      },
+      "descriptor": {
+        "torch.float32": 128
+      },
+      "matcher": {
+        "torch.float32": 168
+      }
+    },
+    "fp32_stability_operations_expected": true,
+    "all_master_parameters_fp32": true
+  },
+  "actual_gpu_development_samples_per_precision": 100,
+  "timing_repetitions": 5
+}

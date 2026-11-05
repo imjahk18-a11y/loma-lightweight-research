@@ -1,0 +1,14 @@
+test_actual_lru_recency_and_eviction (__main__.CacheTests.test_actual_lru_recency_and_eviction) ... ok
+test_cache_runner_rejects_final_range (__main__.CacheTests.test_cache_runner_rejects_final_range) ... usage: cache_benchmark [-h] --dtype {bf16,fp16} --mode {uncached,cold,online}
+                       --out OUT [--gpu GPU] [--repetition REPETITION] [--n N]
+cache_benchmark: error: Cache work is restricted to development smoke5 or k0..99
+ok
+test_key_invalidates_precision_shape_or_pixels (__main__.CacheTests.test_key_invalidates_precision_shape_or_pixels) ... ok
+test_original_frozen_files_are_unchanged (__main__.CacheTests.test_original_frozen_files_are_unchanged) ... ok
+test_payload_budget_and_oversized_entry (__main__.CacheTests.test_payload_budget_and_oversized_entry) ... ok
+test_real_development_queries_are_causal_not_prefilled (__main__.CacheTests.test_real_development_queries_are_causal_not_prefilled) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.009s
+
+OK

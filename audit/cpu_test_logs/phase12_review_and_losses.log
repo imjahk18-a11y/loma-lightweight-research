@@ -1,0 +1,25 @@
+test_conflict_needs_real_adjudication (test_phase12.HumanReviewTests.test_conflict_needs_real_adjudication) ... ok
+test_coordinate_conflict (test_phase12.HumanReviewTests.test_coordinate_conflict) ... ok
+test_no_human_no_precision (test_phase12.HumanReviewTests.test_no_human_no_precision) ... ok
+test_nonfinite_coordinate_rejected (test_phase12.HumanReviewTests.test_nonfinite_coordinate_rejected) ... ok
+test_one_human_cannot_finalize (test_phase12.HumanReviewTests.test_one_human_cannot_finalize) ... ok
+test_predeclared_pixel_tolerance (test_phase12.HumanReviewTests.test_predeclared_pixel_tolerance) ... ok
+test_same_reviewer_cannot_supply_two_roles (test_phase12.HumanReviewTests.test_same_reviewer_cannot_supply_two_roles) ... ok
+test_self_declaration_required (test_phase12.HumanReviewTests.test_self_declaration_required) ... ok
+test_two_human_consensus (test_phase12.HumanReviewTests.test_two_human_consensus) ... ok
+test_uncertain_not_false_negative (test_phase12.HumanReviewTests.test_uncertain_not_false_negative) ... ok
+test_unknown_proposal_rejected (test_phase12.HumanReviewTests.test_unknown_proposal_rejected) ... ok
+test_weighted_precision_denominator (test_phase12.HumanReviewTests.test_weighted_precision_denominator) ... ok
+test_gradients_only_declared_cells (test_phase12.MaskedLossTests.test_gradients_only_declared_cells) ... ok
+test_isolated_positive_no_invented_negatives (test_phase12.MaskedLossTests.test_isolated_positive_no_invented_negatives) ... ok
+test_kl_only_ignores_nll_cells (test_phase12.MaskedLossTests.test_kl_only_ignores_nll_cells) ... ok
+test_loss_sum_controlled (test_phase12.MaskedLossTests.test_loss_sum_controlled) ... ok
+test_nll_only_no_kl_unknown_gradients (test_phase12.MaskedLossTests.test_nll_only_no_kl_unknown_gradients) ... ok
+test_no_support_skip_zero (test_phase12.MaskedLossTests.test_no_support_skip_zero) ... ok
+test_nonfinite_logits_rejected (test_phase12.MaskedLossTests.test_nonfinite_logits_rejected) ... ok
+test_overlap_rejected (test_phase12.MaskedLossTests.test_overlap_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.023s
+
+OK

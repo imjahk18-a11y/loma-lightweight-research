@@ -1,0 +1,7 @@
+{
+  "rule_frozen": false,
+  "calibration_sample_ids": [],
+  "human_label_provenance_sha256": "",
+  "kept_confidence_bins": [],
+  "status": "empty design, not fitted; D = C intersect reviewed-quality-approved bins; evaluate only on disjoint complete image pairs"
+}

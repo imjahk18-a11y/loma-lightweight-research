@@ -1,0 +1,6 @@
+condition,n_unique_queries,n_map_clusters,accuracy_delta_mapcluster_ci95_low_pp,accuracy_delta_mapcluster_ci95_high_pp,role
+A_full_fp32,900,221,0.0,0.0,supplementary dependence sensitivity; frozen primary per-k paired CI not replaced
+B_full_bf16,900,221,-2.3782590064583267,1.045326553763876,supplementary dependence sensitivity; frozen primary per-k paired CI not replaced
+C_full_fp16,900,221,-2.402786635155244,0.33557046979865773,supplementary dependence sensitivity; frozen primary per-k paired CI not replaced
+D_b128_fp32,900,221,-9.340688504701244,-3.5107587768969424,supplementary dependence sensitivity; frozen primary per-k paired CI not replaced
+E_b128_fp16,900,221,-10.470098039215687,-5.052607408302617,supplementary dependence sensitivity; frozen primary per-k paired CI not replaced

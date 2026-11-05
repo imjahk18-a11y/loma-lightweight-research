@@ -1,0 +1,21 @@
+{
+  "phase": "1-5 analysis only",
+  "git_commands_run": false,
+  "gpu_inference_run": false,
+  "benchmark_runner_implemented": false,
+  "cpu_inventory_completed": true,
+  "full_cpu_pretrained_load": true,
+  "b128_cpu_architecture_only": true,
+  "b128_downloaded": false,
+  "original_sample_count": 1000,
+  "sample_indices": "k=0..999 unchanged",
+  "zero_degree_warp_pixel_identity_checked_samples": 5,
+  "matching_fastpath_parity_verified": false,
+  "local_script_ast_checks_passed": true,
+  "unmeasured_metrics_blank_in_template": true,
+  "plan_status": "planned_not_run",
+  "new_environment_installed": false,
+  "large_files_copied": false,
+  "protected_project_files_unchanged_at_completion": 264,
+  "protected_project_file_hashes_match_start": true
+}

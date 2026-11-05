@@ -1,0 +1,7 @@
+{
+  "stage": "complete",
+  "utc": "2026-11-03T10:14:53.332206+00:00",
+  "final_unique_n_per_condition": 900,
+  "final_latency_repetitions": 5,
+  "cache_scope": "development100 only"
+}

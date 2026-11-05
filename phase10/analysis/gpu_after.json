@@ -1,0 +1,6 @@
+{
+  "gpu": "0, NVIDIA RTX A6000, 49140, 15, 0",
+  "compute_processes": "",
+  "all_Phase10_GPU_jobs_finished": true,
+  "additional_training_after_cohort_repair": false
+}

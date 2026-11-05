@@ -1,0 +1,29 @@
+{
+  "frozen_source_files_verified": 43,
+  "freeze_sha256": "c9f99799ad24ad31bfc42e46d2a9017b234c74d13bf576df9e35ebdc1ff72e72",
+  "protocol_equal": true,
+  "old_phase6_artifacts_unchanged": 492,
+  "protected_project_files_unchanged": 264,
+  "dataset_images_verified": 2000,
+  "official_weights_verified": 4,
+  "final_range": [
+    100,
+    999
+  ],
+  "unique_samples_per_condition": 900,
+  "latency_repetitions": 5,
+  "timing_rows_per_condition": 4500,
+  "conditions": [
+    "A_full_fp32",
+    "B_full_bf16",
+    "C_full_fp16",
+    "D_b128_fp32",
+    "E_b128_fp16"
+  ],
+  "gpu_index": 0,
+  "torch": "2.8.0+cu126",
+  "cuda_runtime": "12.6",
+  "gpu_available_confirmed": true,
+  "git_commands_run": false,
+  "old_outputs_overwritten": false
+}

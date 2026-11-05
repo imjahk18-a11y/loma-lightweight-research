@@ -1,0 +1,10 @@
+{
+  "review_tasks": 80,
+  "proposal_manifest": 464,
+  "manual_GT_completed": false,
+  "annotation_coordinate_system": "native zero-based pixel centers; UAV256x256/map512x512, no display scaling in CSV",
+  "reviewer_pair_agreement_tolerance_px": 2,
+  "Teacher_correct_tolerance_per_image_px": 3,
+  "independent_landmark_slots": 40,
+  "slots_are_not_completed_correspondences": true
+}

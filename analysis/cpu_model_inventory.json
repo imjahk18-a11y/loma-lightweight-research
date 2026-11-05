@@ -1,0 +1,67 @@
+{
+  "analysis_only": true,
+  "device": "cpu",
+  "torch": "2.8.0+cu126",
+  "cuda_build": "12.6",
+  "gpu_inference_run": false,
+  "downloads": false,
+  "full_loma": {
+    "registered_parameters": 341523567,
+    "component_parameters": {
+      "matcher": 11849545,
+      "detector": 6494021,
+      "descriptor": 323180001
+    },
+    "dinov2_parameters": 304368640,
+    "buffer_elements": 36928,
+    "cpu_construction_parameter_dtypes": {
+      "torch.float32": 341523567
+    },
+    "fp32_parameter_bytes_theoretical": 1366094268,
+    "fp16_parameter_bytes_theoretical": 683047134,
+    "note": "Theoretical parameter bytes exclude buffers/serialization; AMP does not halve files.",
+    "pretrained_loaded": true,
+    "gpu_loaded": false,
+    "inference_run": false,
+    "loaded_cache_files": [
+      "dad.pth",
+      "dinov2_vitl14_pretrain.pth",
+      "loma_B.pt"
+    ]
+  },
+  "loma_b128_architecture": {
+    "registered_parameters": 31784303,
+    "component_parameters": {
+      "matcher": 11882569,
+      "detector": 6494021,
+      "descriptor": 13407713
+    },
+    "dinov2_parameters": 0,
+    "buffer_elements": 27706,
+    "cpu_construction_parameter_dtypes": {
+      "torch.float32": 31784303
+    },
+    "fp32_parameter_bytes_theoretical": 127137212,
+    "fp16_parameter_bytes_theoretical": 63568606,
+    "note": "Theoretical parameter bytes exclude buffers/serialization; AMP does not halve files.",
+    "pretrained_loaded": false,
+    "architecture_only": true,
+    "gpu_loaded": false,
+    "inference_run": false,
+    "checkpoint_status": "Not downloaded. No B128 matching experiment performed."
+  },
+  "cache_files_read": {
+    "dad.pth": {
+      "url": "https://github.com/Parskatt/dad/releases/download/v0.1.0/dad.pth",
+      "bytes": 26075286
+    },
+    "dinov2_vitl14_pretrain.pth": {
+      "url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitl14/dinov2_vitl14_pretrain.pth",
+      "bytes": 1217586395
+    },
+    "loma_B.pt": {
+      "url": "https://github.com/davnords/storage/releases/download/loma/loma_B.pt",
+      "bytes": 757888113
+    }
+  }
+}

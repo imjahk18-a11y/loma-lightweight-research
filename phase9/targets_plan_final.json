@@ -1,0 +1,11 @@
+{
+  "plan_only": true,
+  "n": 5,
+  "teacher_targets_generated": 0,
+  "GPU_accessed": false,
+  "teacher": "Full FP32",
+  "student": "B128 FP32",
+  "shared_DaD": true,
+  "GT_inference_input": false,
+  "training_center_label_gate_m_after_inference": 10.0
+}

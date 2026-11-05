@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "tests_run": 4,
+  "results": [
+    {
+      "group": "phase6_original_sources",
+      "returncode": 0
+    },
+    {
+      "group": "phase7_original_sources",
+      "returncode": 0
+    }
+  ],
+  "scope": "Original-location guards only; not advertised as portable offline tests",
+  "source_writes_or_GPU": false
+}

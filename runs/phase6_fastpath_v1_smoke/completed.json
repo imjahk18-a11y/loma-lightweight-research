@@ -1,0 +1,16 @@
+{
+  "phase": "smoke",
+  "outcomes": [
+    {
+      "condition": "F_fastpath",
+      "repeat": 0,
+      "returncode": 1,
+      "run": "@RESEARCH_ROOT@/runs/phase6_fastpath_v1_smoke/F_fastpath/r0"
+    }
+  ],
+  "failed_conditions": [
+    "F_fastpath"
+  ],
+  "complete": false,
+  "note": "Failed precision conditions are excluded, never reclassified as ordinary matching failures"
+}

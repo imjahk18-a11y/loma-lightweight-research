@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "results": [
+    {
+      "analysis": "singapore_final",
+      "returncode": 0
+    },
+    {
+      "analysis": "citya_phase11",
+      "returncode": 0
+    }
+  ],
+  "matches_archived_tables": true,
+  "runtime_hashes_recertified": false,
+  "new_model_inference": false,
+  "new_measurements": false,
+  "offline_provenance_callback": "Archive script hashes replace only current runtime hash metadata; numerical analysis unchanged.",
+  "scope": "Recalculation of saved measurements only; 5 timing repeats never become 5x accuracy n."
+}

@@ -1,0 +1,5 @@
+{"condition": "A_full_fp32", "rep": 0, "k": 0, "compute_ms": 249.946, "inliers": 32, "error_m": 1.8}
+{"condition": "A_full_fp32", "rep": 0, "k": 1, "compute_ms": 255.317, "inliers": 39, "error_m": 4.429}
+{"condition": "A_full_fp32", "rep": 0, "k": 2, "compute_ms": 252.393, "inliers": 16, "error_m": 5.752}
+{"condition": "A_full_fp32", "rep": 0, "k": 3, "compute_ms": 249.738, "inliers": 140, "error_m": 6.855}
+{"condition": "A_full_fp32", "rep": 0, "k": 4, "compute_ms": 248.801, "inliers": 10, "error_m": 9.539}

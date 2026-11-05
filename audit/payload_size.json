@@ -1,0 +1,59 @@
+{
+  "files_including_reports": 1591,
+  "bytes_including_reports": 152553479,
+  "MB": 152.553479,
+  "largest_files": [
+    {
+      "file": "phase9/data_v2/historical_quarantine.csv",
+      "bytes": 13327354
+    },
+    {
+      "file": "phase9/data_v1/historical_quarantine.csv",
+      "bytes": 6663847
+    },
+    {
+      "file": "phase9/data_v1/development.csv",
+      "bytes": 6438765
+    },
+    {
+      "file": "phase9/data_v2/test_locked.csv",
+      "bytes": 6438765
+    },
+    {
+      "file": "phase9/data_v1/test_locked.csv",
+      "bytes": 6438620
+    },
+    {
+      "file": "phase9/data_v1/train.csv",
+      "bytes": 6281434
+    },
+    {
+      "file": "phase10/runs_unique100/dev_full/diagnostics.jsonl",
+      "bytes": 5079820
+    },
+    {
+      "file": "phase10/runs_unique100/dev_t005/diagnostics.jsonl",
+      "bytes": 4990300
+    },
+    {
+      "file": "phase10/runs/dev_full/diagnostics.jsonl",
+      "bytes": 4476040
+    },
+    {
+      "file": "phase10/runs/dev_t005/diagnostics.jsonl",
+      "bytes": 4259195
+    },
+    {
+      "file": "phase10/runs_unique100/dev_pilot_student/diagnostics.jsonl",
+      "bytes": 4183780
+    },
+    {
+      "file": "phase10/runs_unique100/dev_n1024/diagnostics.jsonl",
+      "bytes": 3957330
+    }
+  ],
+  "inventory_hash_exclusions": [
+    "audit/file_inventory.csv",
+    "audit/payload_size.json"
+  ]
+}

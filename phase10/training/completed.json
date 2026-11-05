@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "optimizer_steps": 20,
+  "unique_training_pairs": 4,
+  "total_parameters": 31784303,
+  "trainable_parameters": 11255040,
+  "changed_state_tensors": 198,
+  "only_Transformer_changed": true,
+  "frozen_parameters_and_buffers_unchanged": true,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "checkpoint": "@RESEARCH_ROOT@/phase10/training/pilot_B128.pth",
+  "checkpoint_bytes": 127484217,
+  "checkpoint_sha256": "3d88e37c10bc289c2b2bcd4dfe82296a434035ce7d1209adf504908871e1e8d6",
+  "Teacher_in_Student_inference": false,
+  "accuracy_improvement_claim": false
+}

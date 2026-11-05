@@ -1,0 +1,3 @@
+Superseded Phase9 draft. cityd was found in the existing historical evaluation manifest.
+Use phase9/data_v2 instead. Current Dataset role guards refuse this old split.
+No performance result or model training used this draft.

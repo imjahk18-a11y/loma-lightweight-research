@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "dtype": "fp16",
+  "mode": "online",
+  "repetition": 1,
+  "n": 100,
+  "hits": 15,
+  "misses": 85,
+  "peak_cache_entries": 64,
+  "peak_cache_payload_bytes": 135266304,
+  "cache_evictions": 21,
+  "cache_empty_after_warmup": true,
+  "map_key_uses_received_pixels_only": true,
+  "audit_history_unique_keys": 84,
+  "python_index_and_audit_shallow_bytes": 33436,
+  "storage": {}
+}

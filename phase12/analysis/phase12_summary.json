@@ -1,0 +1,196 @@
+{
+  "phase": 12,
+  "status": "review_and_analysis_prepared_no_real_human_labels_no_training",
+  "legacy80": {
+    "source_unchanged": "phase11/annotations/review_subset.csv",
+    "four_pairs_only": true,
+    "population": 464,
+    "sampling": "pair confidence rank quartiles,5 per quartile; unequal inclusion weights preserved",
+    "limitations": [
+      "all80 geometry inliers",
+      "equal20 per pair overrepresents small pair in naive pooling",
+      "inherited four-pair center-GT gate selection bias"
+    ]
+  },
+  "additional_review": {
+    "universe": 2001,
+    "panel": 221,
+    "overlap_with_legacy80": 22,
+    "unique_tasks": 279,
+    "MAGSAC_inlier": 109,
+    "MAGSAC_outlier": 88,
+    "MAGSAC_not_evaluated": 24,
+    "new_selection_uses_GT_or_success": false,
+    "scope": "same four cached pairs only, confidence>0.1 row-best with bounds"
+  },
+  "spatial_cell_coverage": [
+    {
+      "panel": "legacy80",
+      "image": "uav",
+      "occupied_population_cells_summed_over_pairs": 54,
+      "cells_included_in_sample": 40
+    },
+    {
+      "panel": "legacy80",
+      "image": "map",
+      "occupied_population_cells_summed_over_pairs": 27,
+      "cells_included_in_sample": 22
+    },
+    {
+      "panel": "expanded_probability",
+      "image": "uav",
+      "occupied_population_cells_summed_over_pairs": 62,
+      "cells_included_in_sample": 57
+    },
+    {
+      "panel": "expanded_probability",
+      "image": "map",
+      "occupied_population_cells_summed_over_pairs": 33,
+      "cells_included_in_sample": 29
+    }
+  ],
+  "mask_counts": {
+    "A_confidence_top1": 2001,
+    "B_plus_mutual": 1395,
+    "C_plus_geometry": 464,
+    "D_human_calibrated": null
+  },
+  "human_quality": {
+    "actual_reviewers_submitted": 0,
+    "final_labels": 0,
+    "Teacher_precision": null,
+    "wrong_inclusion_rate": null,
+    "Uncertain_rate": null,
+    "confidence_intervals": null,
+    "unknown_is_not_negative": true
+  },
+  "analysis_runner": "phase12/scripts/analyze_reviews.py",
+  "analysis_outputs": "phase12/analysis/pending_review/; all human rates blank",
+  "CIs_design": "unweighted Wilson and weighted Kish-Wilson sensitivity; conditional visible, ignores pair/spatial dependence; not all-city inference",
+  "split_audit": {
+    "metadata_only": true,
+    "no_images_extracted": true,
+    "city": "citya",
+    "roles": {
+      "fit_candidates": {
+        "candidate_rows": 5700,
+        "scenes": 57,
+        "old_development100_already_seen_scenes": 0
+      },
+      "dev_calibration": {
+        "candidate_rows": 1500,
+        "scenes": 15,
+        "old_development100_already_seen_scenes": 15
+      },
+      "dev_buffer": {
+        "candidate_rows": 3000,
+        "scenes": 30,
+        "old_development100_already_seen_scenes": 30
+      },
+      "dev_inner_validation": {
+        "candidate_rows": 3000,
+        "scenes": 30,
+        "old_development100_already_seen_scenes": 30
+      }
+    },
+    "split": "fit x0..3 excluding old QC/Pilot scenes; dev-calibration x10; excluded inner buffer x11..12; dev-inner-validation x13..14",
+    "original_train_dev_buffer_x8_9_preserved": true,
+    "scene_overlap_across_active_roles": 0,
+    "sample_or_source_family_overlap_across_roles": 0,
+    "spatial_grid_gap_between_dev_calibration_and_inner_validation": 3,
+    "notes": [
+      "old development100 included both new dev subregions; this is exploratory inner-validation, not a new independent test",
+      "near-duplicate pixel and flight route audit still required before learning",
+      "fit candidates are eligibility metadata, not a plan to train all5700; propose at most24 fresh scene-separated training pairs after QC"
+    ],
+    "cityb_opened": false,
+    "Singapore_used": false,
+    "GT_heading_field_omitted": true,
+    "manifest_sha256": {
+      "fit_candidates": "15c7e57705fea88812e49c0b923b7c8cf613bb38502e6b4d3502d7047af0af92",
+      "dev_calibration": "2606ef112ff7254351d070980c1bd04728500675ea2a23c901507996f8f8cafd",
+      "dev_buffer": "8193bbe757c1a5232a85fc443401681c4b62bcafc90935d293675bac36738998",
+      "dev_inner_validation": "cb725f92d17ecef7a1a9820e96d948c6706ef16162b9bc1acbb58bf1f703e7b0"
+    }
+  },
+  "loss_ablation": {
+    "configs": [
+      "phase12/configs/nll_only.json",
+      "phase12/configs/kl_only.json",
+      "phase12/configs/nll_kl.json"
+    ],
+    "total_parameters": 31784303,
+    "trainable_transformer_parameters": 11255040,
+    "ready_to_train": false,
+    "actual_training_steps": 0,
+    "live_model_backward_calls": 0,
+    "synthetic_CPU_tensor_gradient_checks": true,
+    "key_limitation": "row-best labels may not supply informative reviewed NLL alternatives; new QC soft support required",
+    "frozen_hashes_pending": [
+      "target_mask_manifest_sha256",
+      "fixed_data_order_sha256",
+      "validation_subset_sha256"
+    ]
+  },
+  "next_GPU_requirements": [
+    "human reviews not completed",
+    "new training pair QC absent",
+    "pixel/flight-route leak audit incomplete",
+    "validation subset/data order not frozen",
+    "GPU training not authorized this phase"
+  ],
+  "size_and_speed": "unchanged architecture/Student-only inference, no added parameter modules; actual latency must be remeasured after future training",
+  "validation": {
+    "passed": true,
+    "preserved_SHA256_counts": {
+      "phase6": 492,
+      "phase7": 623,
+      "phase8": 25,
+      "phase9": 56,
+      "phase10": 256,
+      "phase11": 151,
+      "frozen_sources": 43,
+      "team_project_files": 264,
+      "official_weights": 4,
+      "Pilot_checkpoint": 1
+    },
+    "review_tasks": 279,
+    "actual_human_labels": 0,
+    "precision_computed": false,
+    "synthetic_CPU_unit_tests": 20,
+    "UI_test": "Node actual generated JavaScript with in-memory DOM; not a rendered browser/manual annotation test",
+    "real_model_training_or_backward": false,
+    "synthetic_tensor_backward_checks": true,
+    "optimizer_steps": 0,
+    "GPU_calls": 0,
+    "Git_operations": false,
+    "cityb_images_opened": false,
+    "Singapore_images_opened": false,
+    "old_files_modified": false,
+    "new_outputs_only_under_phase12": true
+  },
+  "preserved": {
+    "Phase6_to_11": true,
+    "official_and_Pilot_weights": true,
+    "team_project": true,
+    "new_outputs_only_under_phase12": true
+  },
+  "forbidden_actions_performed": {
+    "training": false,
+    "GPU_inference": false,
+    "cityb_image_access": false,
+    "Singapore_image_access": false,
+    "Git_commands": false
+  },
+  "artifacts": {
+    "README": "phase12/README.md",
+    "review": "phase12/annotations/review.html",
+    "protocol": "phase12/annotations/PROTOCOL.md",
+    "candidate_universe": "phase12/annotations/candidate_universe.csv",
+    "representativeness": "phase12/analysis/representativeness.csv",
+    "pending_quality": "phase12/analysis/pending_review/quality_by_group.csv",
+    "mask_comparison": "phase12/analysis/pending_review/mask_comparison.csv",
+    "loss_primitives": "phase12/scripts/losses.py",
+    "split_audit": "phase12/analysis/split_audit.json"
+  }
+}

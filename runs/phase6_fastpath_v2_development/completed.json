@@ -1,0 +1,38 @@
+{
+  "phase": "development",
+  "outcomes": [
+    {
+      "condition": "F_fastpath",
+      "repeat": 0,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_fastpath_v2_development/F_fastpath/r0"
+    },
+    {
+      "condition": "F_fastpath",
+      "repeat": 1,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_fastpath_v2_development/F_fastpath/r1"
+    },
+    {
+      "condition": "F_fastpath",
+      "repeat": 2,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_fastpath_v2_development/F_fastpath/r2"
+    },
+    {
+      "condition": "F_fastpath",
+      "repeat": 3,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_fastpath_v2_development/F_fastpath/r3"
+    },
+    {
+      "condition": "F_fastpath",
+      "repeat": 4,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_fastpath_v2_development/F_fastpath/r4"
+    }
+  ],
+  "failed_conditions": [],
+  "complete": true,
+  "note": "Failed precision conditions are excluded, never reclassified as ordinary matching failures"
+}

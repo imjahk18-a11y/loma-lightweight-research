@@ -1,0 +1,27 @@
+{
+  "queried_url": "https://api.github.com/repos/davnords/storage/releases/tags/loma",
+  "release_url": "https://github.com/davnords/storage/releases/tag/loma",
+  "tag": "loma",
+  "assets": [
+    {
+      "name": "loma_B.pt",
+      "content_type": "application/octet-stream",
+      "state": "uploaded",
+      "size": 757888113,
+      "digest": "sha256:3a38824391e22b33bb3e10377c7736243fd8a2fbf1561446e7e133e497c35758",
+      "updated_at": "2026-03-28T14:18:28Z",
+      "browser_download_url": "https://github.com/davnords/storage/releases/download/loma/loma_B.pt"
+    },
+    {
+      "name": "loma_B128.pth",
+      "content_type": "application/octet-stream",
+      "state": "uploaded",
+      "size": 127498077,
+      "digest": "sha256:b509cb295b543e6eae37dea76185e805c4e87ff7e35e0a84cad301be1b5984fc",
+      "updated_at": "2026-03-28T14:11:57Z",
+      "browser_download_url": "https://github.com/davnords/storage/releases/download/loma/loma_B128.pth"
+    }
+  ],
+  "weights_downloaded": false,
+  "inference_run": false
+}

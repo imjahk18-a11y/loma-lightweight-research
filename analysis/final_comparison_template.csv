@@ -1,0 +1,6 @@
+condition,params,weight_MB,planned_unique_n,actual_n,latency_ms,median_ms,p95_ms,fps,peak_vram_mib,success_10m_pct,mean_error_m,status
+A_full_fp32,341523567,757.888113,900,,,,,,,,,NOT_RUN
+B_full_bf16,341523567,757.888113,900,,,,,,,,,NOT_RUN
+C_full_fp16,341523567,757.888113,900,,,,,,,,,NOT_RUN
+D_b128_fp32,31784303,127.498077,900,,,,,,,,,NOT_RUN
+E_b128_fp16,31784303,127.498077,900,,,,,,,,,NOT_RUN

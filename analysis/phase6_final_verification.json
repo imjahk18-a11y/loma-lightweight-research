@@ -1,0 +1,42 @@
+{
+  "official_weights_final_hash_audit": [
+    {
+      "name": "loma_B.pt",
+      "sha256": "3a38824391e22b33bb3e10377c7736243fd8a2fbf1561446e7e133e497c35758",
+      "bytes": 757888113,
+      "unchanged_or_verified_official": true
+    },
+    {
+      "name": "loma_B128.pth",
+      "sha256": "b509cb295b543e6eae37dea76185e805c4e87ff7e35e0a84cad301be1b5984fc",
+      "bytes": 127498077,
+      "unchanged_or_verified_official": true
+    },
+    {
+      "name": "dad.pth",
+      "sha256": "7d827844649faf5213ba97e7adb43e16b936dd3d11ab2d0fc0d602c67fae781f",
+      "bytes": 26075286,
+      "unchanged_or_verified_official": true
+    },
+    {
+      "name": "dinov2_vitl14_pretrain.pth",
+      "sha256": "d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428",
+      "bytes": 1217586395,
+      "unchanged_or_verified_official": true
+    }
+  ],
+  "frozen_runtime_hashes_still_match": true,
+  "all_actual_prediction_rows_k_below_100": true,
+  "final_comparison_metrics_blank": true,
+  "prepared_final_cli_validated_without_gpu": true,
+  "cpu_statistics_and_source_guard_tests_passed": 8,
+  "training_run": false,
+  "git_commands_run": false,
+  "final_900_run": false,
+  "gpu_after": {
+    "gpu_inventory_after_phase6": "0, NVIDIA RTX A6000, 49140, 15, 0",
+    "compute_processes_after_phase6": "",
+    "no_compute_processes_remaining": true,
+    "final_900_sample_inference_executed": false
+  }
+}

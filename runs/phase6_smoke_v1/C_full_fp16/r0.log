@@ -1,0 +1,5 @@
+{"condition": "C_full_fp16", "rep": 0, "k": 0, "compute_ms": 178.766, "inliers": 33, "error_m": 1.704}
+{"condition": "C_full_fp16", "rep": 0, "k": 1, "compute_ms": 181.243, "inliers": 31, "error_m": 3.502}
+{"condition": "C_full_fp16", "rep": 0, "k": 2, "compute_ms": 179.546, "inliers": 17, "error_m": 5.733}
+{"condition": "C_full_fp16", "rep": 0, "k": 3, "compute_ms": 177.954, "inliers": 138, "error_m": 6.846}
+{"condition": "C_full_fp16", "rep": 0, "k": 4, "compute_ms": 177.393, "inliers": 10, "error_m": 10.33}

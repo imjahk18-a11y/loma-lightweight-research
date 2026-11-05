@@ -1,0 +1,14 @@
+{
+  "reference_condition": "A_full_fp32",
+  "optimized_condition": "F_fastpath",
+  "n_pairs": 5,
+  "matched_points_hash_identical": true,
+  "inlier_count_identical": true,
+  "pose_identical_atol_1e9": true,
+  "success_identical": true,
+  "error_identical_atol_1e9": true,
+  "all_development_pairs_identical": true,
+  "reference_repeat_predictions_identical": true,
+  "optimized_repeat_predictions_identical": true,
+  "scope": "same model and precision; matched points only CPU transfer and one common outer MAGSAC; no GT input"
+}

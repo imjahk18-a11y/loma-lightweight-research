@@ -1,0 +1,26 @@
+{
+  "protected_project_files_unchanged": 264,
+  "evaluation_manifest_hashes_verified": 3,
+  "evaluation_image_hashes_verified": 2000,
+  "new_sampling_or_GT_created": false,
+  "cached_weights_verified": [
+    {
+      "name": "loma_B.pt",
+      "bytes": 757888113,
+      "sha256": "3a38824391e22b33bb3e10377c7736243fd8a2fbf1561446e7e133e497c35758"
+    },
+    {
+      "name": "dad.pth",
+      "bytes": 26075286,
+      "sha256": "7d827844649faf5213ba97e7adb43e16b936dd3d11ab2d0fc0d602c67fae781f"
+    },
+    {
+      "name": "dinov2_vitl14_pretrain.pth",
+      "bytes": 1217586395,
+      "sha256": "d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428"
+    }
+  ],
+  "b128_checkpoint_in_existing_cache": false,
+  "gpu_inference_run": false,
+  "git_commands_run": false
+}

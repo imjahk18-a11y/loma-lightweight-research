@@ -1,0 +1,12 @@
+{
+  "checked_at_UTC": "2026-11-04 03:20:51 UTC",
+  "source": "host nvidia-smi query-gpu and query-compute-apps",
+  "gpu": 0,
+  "name": "NVIDIA RTX A6000",
+  "total_MiB": 49140,
+  "used_MiB": 15,
+  "utilization_pct": 0,
+  "compute_processes": [],
+  "Phase11_inference_finished": true,
+  "other_user_processes_modified": false
+}

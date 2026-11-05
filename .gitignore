@@ -1,0 +1,50 @@
+# External/private runtime resources
+.export-audit/
+.runtime/
+.reproduce/
+.local/
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.cache/
+data/
+assets/
+weights/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+*.zip
+*.tar
+*.tar.gz
+*.npz
+*.npy
+# Imagery is regenerated locally, never uploaded
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tif
+*.tiff
+*.gif
+*.svg
+*.pdf
+# Never broaden this archive beyond phases 6-12
+phase13/
+phase14*/
+three_model_benchmark/
+# Credentials and workstation configuration
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.DS_Store

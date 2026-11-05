@@ -1,0 +1,10 @@
+START A_full_fp32 repeat 0
+END A_full_fp32 repeat 0 returncode 0
+START B_full_bf16 repeat 0
+END B_full_bf16 repeat 0 returncode 0
+START C_full_fp16 repeat 0
+END C_full_fp16 repeat 0 returncode 0
+START D_b128_fp32 repeat 0
+END D_b128_fp32 repeat 0 returncode 0
+START E_b128_fp16 repeat 0
+END E_b128_fp16 repeat 0 returncode 0

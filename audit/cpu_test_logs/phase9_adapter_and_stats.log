@@ -1,0 +1,25 @@
+test_analysis_counts_unique_samples_not_repeats (test_phase9.Guards.test_analysis_counts_unique_samples_not_repeats) ... ok
+test_bootstrap_constant_paired_delta (test_phase9.Guards.test_bootstrap_constant_paired_delta) ... ok
+test_coherent_but_wrong_teacher_rejected_by_offline_training_label (test_phase9.Guards.test_coherent_but_wrong_teacher_rejected_by_offline_training_label) ... ok
+test_custom_one_variable_only (test_phase9.Guards.test_custom_one_variable_only) ... ok
+test_default_plan_no_execution (test_phase9.Guards.test_default_plan_no_execution) ... ok
+test_dtype_or_full_reference_does_not_silently_select_settings (test_phase9.Guards.test_dtype_or_full_reference_does_not_silently_select_settings) ... ok
+test_geometric_targets (test_phase9.Guards.test_geometric_targets) ... ok
+test_infer_has_no_ground_truth_arguments (test_phase9.Guards.test_infer_has_no_ground_truth_arguments) ... ok
+test_inference_clone_is_ordinary (test_phase9.Guards.test_inference_clone_is_ordinary) ... ok
+test_kl_identical_is_zero (test_phase9.Guards.test_kl_identical_is_zero) ... ok
+test_logit_guard (test_phase9.Guards.test_logit_guard) ... ok
+test_no_trust_no_loss_or_gradient (test_phase9.Guards.test_no_trust_no_loss_or_gradient) ... ok
+test_nonfinite_threshold_refused (test_phase9.Guards.test_nonfinite_threshold_refused) ... ok
+test_one_variable_conditions (test_phase9.Guards.test_one_variable_conditions) ... ok
+test_positive_requires_mask (test_phase9.Guards.test_positive_requires_mask) ... ok
+test_shared_keypoint_order_stub (test_phase9.Guards.test_shared_keypoint_order_stub) ... ok
+test_space_and_historical_role_boundaries (test_phase9.Guards.test_space_and_historical_role_boundaries) ... ok
+test_spatial_null_has_unit_pvalue (test_phase9.Guards.test_spatial_null_has_unit_pvalue) ... ok
+test_teacher_never_has_gradient (test_phase9.Guards.test_teacher_never_has_gradient) ... ok
+test_unknown_is_not_unmatched (test_phase9.Guards.test_unknown_is_not_unmatched) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.972s
+
+OK

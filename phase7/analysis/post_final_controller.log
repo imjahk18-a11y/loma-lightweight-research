@@ -1,0 +1,7 @@
+{"stage": "waiting_for_frozen_final", "utc": "2026-11-03T09:12:56.935710+00:00"}
+{"stage": "final_analysis", "utc": "2026-11-03T09:53:36.959628+00:00"}
+{"stage": "cache_smoke", "utc": "2026-11-03T09:53:39.187588+00:00"}
+{"stage": "cache_smoke_analysis", "utc": "2026-11-03T09:55:44.272749+00:00"}
+{"stage": "cache_development", "utc": "2026-11-03T09:55:44.717582+00:00"}
+{"stage": "cache_development_analysis", "utc": "2026-11-03T10:14:52.748414+00:00"}
+{"stage": "complete", "utc": "2026-11-03T10:14:53.332206+00:00", "final_unique_n_per_condition": 900, "final_latency_repetitions": 5, "cache_scope": "development100 only"}

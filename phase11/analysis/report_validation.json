@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "CPU_reanalysis_exact_SHA256_match_files": [
+    "threshold_distillation_comparison.csv",
+    "matching_failure_analysis.csv",
+    "analysis/factorial_summary.json",
+    "analysis/paired_contrasts.csv",
+    "analysis/success_transitions.csv",
+    "analysis/threshold_removed_correspondences.csv",
+    "analysis/inlier_error_relationship.csv"
+  ],
+  "Python_AST_passed": true,
+  "human_annotation_statistics_generated": false,
+  "browser_runtime_test_executed": false
+}

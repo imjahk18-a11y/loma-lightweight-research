@@ -1,0 +1,38 @@
+{
+  "phase6": {
+    "manifest": "@RESEARCH_ROOT@/PHASE6_ARTIFACT_SHA256.json",
+    "manifest_sha256": "c0642fffc0cd147c2d055ed8dbe0d62a304679a7e2a36d290d196dbd1bdc9da1",
+    "base": "@RESEARCH_ROOT@",
+    "files": 492
+  },
+  "phase7": {
+    "manifest": "@RESEARCH_ROOT@/phase7/ARTIFACT_SHA256.json",
+    "manifest_sha256": "ad2d5221eea3173a2dc8189df967f43961163d60fbbacea006f6b6626f649e3f",
+    "base": "@RESEARCH_ROOT@",
+    "files": 623
+  },
+  "phase8": {
+    "manifest": "@RESEARCH_ROOT@/phase8/ARTIFACT_SHA256.json",
+    "manifest_sha256": "5a6ac9cdf42df2d8d5eeafdb477c92587517e346fd411c2e7ceeefae19b1d184",
+    "base": "@RESEARCH_ROOT@/phase8",
+    "files": 25
+  },
+  "phase9": {
+    "manifest": "@RESEARCH_ROOT@/phase9/ARTIFACT_SHA256.json",
+    "manifest_sha256": "148280149ff3a16cf3b16b64f6b98d884e2d936e0da64c4cadc6e834f0614e08",
+    "base": "@RESEARCH_ROOT@/phase9",
+    "files": 56
+  },
+  "phase10": {
+    "manifest": "@RESEARCH_ROOT@/phase10/ARTIFACT_SHA256.json",
+    "manifest_sha256": "758d345284c84876c6e1eb116b3b99dbe56e445f850fb98c4b622d7942682fc3",
+    "base": "@RESEARCH_ROOT@/phase10",
+    "files": 256
+  },
+  "phase11": {
+    "manifest": "@RESEARCH_ROOT@/phase11/ARTIFACT_SHA256.json",
+    "manifest_sha256": "b3bb2ac2be74bd7c437e8e344f72253540259a491dfe0279de8df94c579c90d2",
+    "base": "@RESEARCH_ROOT@/phase11",
+    "files": 151
+  }
+}

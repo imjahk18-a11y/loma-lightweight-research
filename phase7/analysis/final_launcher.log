@@ -1,0 +1,50 @@
+START A_full_fp32 repeat 0
+END A_full_fp32 repeat 0 returncode 0
+START B_full_bf16 repeat 0
+END B_full_bf16 repeat 0 returncode 0
+START C_full_fp16 repeat 0
+END C_full_fp16 repeat 0 returncode 0
+START D_b128_fp32 repeat 0
+END D_b128_fp32 repeat 0 returncode 0
+START E_b128_fp16 repeat 0
+END E_b128_fp16 repeat 0 returncode 0
+START B_full_bf16 repeat 1
+END B_full_bf16 repeat 1 returncode 0
+START C_full_fp16 repeat 1
+END C_full_fp16 repeat 1 returncode 0
+START D_b128_fp32 repeat 1
+END D_b128_fp32 repeat 1 returncode 0
+START E_b128_fp16 repeat 1
+END E_b128_fp16 repeat 1 returncode 0
+START A_full_fp32 repeat 1
+END A_full_fp32 repeat 1 returncode 0
+START C_full_fp16 repeat 2
+END C_full_fp16 repeat 2 returncode 0
+START D_b128_fp32 repeat 2
+END D_b128_fp32 repeat 2 returncode 0
+START E_b128_fp16 repeat 2
+END E_b128_fp16 repeat 2 returncode 0
+START A_full_fp32 repeat 2
+END A_full_fp32 repeat 2 returncode 0
+START B_full_bf16 repeat 2
+END B_full_bf16 repeat 2 returncode 0
+START D_b128_fp32 repeat 3
+END D_b128_fp32 repeat 3 returncode 0
+START E_b128_fp16 repeat 3
+END E_b128_fp16 repeat 3 returncode 0
+START A_full_fp32 repeat 3
+END A_full_fp32 repeat 3 returncode 0
+START B_full_bf16 repeat 3
+END B_full_bf16 repeat 3 returncode 0
+START C_full_fp16 repeat 3
+END C_full_fp16 repeat 3 returncode 0
+START E_b128_fp16 repeat 4
+END E_b128_fp16 repeat 4 returncode 0
+START A_full_fp32 repeat 4
+END A_full_fp32 repeat 4 returncode 0
+START B_full_bf16 repeat 4
+END B_full_bf16 repeat 4 returncode 0
+START C_full_fp16 repeat 4
+END C_full_fp16 repeat 4 returncode 0
+START D_b128_fp32 repeat 4
+END D_b128_fp32 repeat 4 returncode 0

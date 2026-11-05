@@ -1,0 +1,158 @@
+{
+  "phase": "final",
+  "outcomes": [
+    {
+      "condition": "A_full_fp32",
+      "repeat": 0,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/A_full_fp32/r0"
+    },
+    {
+      "condition": "B_full_bf16",
+      "repeat": 0,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/B_full_bf16/r0"
+    },
+    {
+      "condition": "C_full_fp16",
+      "repeat": 0,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/C_full_fp16/r0"
+    },
+    {
+      "condition": "D_b128_fp32",
+      "repeat": 0,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/D_b128_fp32/r0"
+    },
+    {
+      "condition": "E_b128_fp16",
+      "repeat": 0,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/E_b128_fp16/r0"
+    },
+    {
+      "condition": "B_full_bf16",
+      "repeat": 1,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/B_full_bf16/r1"
+    },
+    {
+      "condition": "C_full_fp16",
+      "repeat": 1,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/C_full_fp16/r1"
+    },
+    {
+      "condition": "D_b128_fp32",
+      "repeat": 1,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/D_b128_fp32/r1"
+    },
+    {
+      "condition": "E_b128_fp16",
+      "repeat": 1,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/E_b128_fp16/r1"
+    },
+    {
+      "condition": "A_full_fp32",
+      "repeat": 1,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/A_full_fp32/r1"
+    },
+    {
+      "condition": "C_full_fp16",
+      "repeat": 2,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/C_full_fp16/r2"
+    },
+    {
+      "condition": "D_b128_fp32",
+      "repeat": 2,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/D_b128_fp32/r2"
+    },
+    {
+      "condition": "E_b128_fp16",
+      "repeat": 2,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/E_b128_fp16/r2"
+    },
+    {
+      "condition": "A_full_fp32",
+      "repeat": 2,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/A_full_fp32/r2"
+    },
+    {
+      "condition": "B_full_bf16",
+      "repeat": 2,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/B_full_bf16/r2"
+    },
+    {
+      "condition": "D_b128_fp32",
+      "repeat": 3,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/D_b128_fp32/r3"
+    },
+    {
+      "condition": "E_b128_fp16",
+      "repeat": 3,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/E_b128_fp16/r3"
+    },
+    {
+      "condition": "A_full_fp32",
+      "repeat": 3,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/A_full_fp32/r3"
+    },
+    {
+      "condition": "B_full_bf16",
+      "repeat": 3,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/B_full_bf16/r3"
+    },
+    {
+      "condition": "C_full_fp16",
+      "repeat": 3,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/C_full_fp16/r3"
+    },
+    {
+      "condition": "E_b128_fp16",
+      "repeat": 4,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/E_b128_fp16/r4"
+    },
+    {
+      "condition": "A_full_fp32",
+      "repeat": 4,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/A_full_fp32/r4"
+    },
+    {
+      "condition": "B_full_bf16",
+      "repeat": 4,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/B_full_bf16/r4"
+    },
+    {
+      "condition": "C_full_fp16",
+      "repeat": 4,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/C_full_fp16/r4"
+    },
+    {
+      "condition": "D_b128_fp32",
+      "repeat": 4,
+      "returncode": 0,
+      "run": "@RESEARCH_ROOT@/runs/phase6_final_v1/D_b128_fp32/r4"
+    }
+  ],
+  "failed_conditions": [],
+  "complete": true,
+  "note": "Failed precision conditions are excluded, never reclassified as ordinary matching failures"
+}

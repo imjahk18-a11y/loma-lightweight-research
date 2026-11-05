@@ -1,0 +1,17 @@
+{
+  "before_any_cache_GPU_execution": true,
+  "final_cohort_not_yet_complete": true,
+  "critical_scripts": {
+    "cache_backend.py": "da40dc4901e8550843922c5c194ab34424e431605ff7882e7bd6dffb2819f819",
+    "cache_benchmark.py": "f1f67c888abbfb2ac3640a704f4a143712df169731625ff1e6f9362fb6803c7f",
+    "cache_matrix.py": "44c87a98bbcbb5f461dcc20d977fc7941ad22056648cd326ea35ead758f4eb49",
+    "feature_lru.py": "70b60811171b74fd666c9ea0f3d26f08be2f0fdd932c58974e388276aab4205f"
+  },
+  "policy_sha256": "59ec6f80ed45edcbb090419545b8edc185cd2474a3b9da6d5b4a76802005e5d5",
+  "precision_choices": [
+    "bf16",
+    "fp16"
+  ],
+  "cache_cap_entries": 64,
+  "no_configuration_choice_from_final_accuracy": true
+}

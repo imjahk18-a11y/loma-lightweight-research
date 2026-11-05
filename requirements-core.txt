@@ -1,0 +1,7 @@
+# Observed analysis/test environment; no packages were installed during export.
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.2.3
+Pillow==12.0.0
+opencv-python==4.12.0.88
+# Adapter/loss CPU tests also require torch (choose an appropriate CPU/CUDA build).

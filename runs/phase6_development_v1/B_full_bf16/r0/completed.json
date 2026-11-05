@@ -1,0 +1,9 @@
+{
+  "condition": "B_full_bf16",
+  "kmin": 0,
+  "kmax_exclusive": 100,
+  "n": 100,
+  "valid_pose_count": 100,
+  "precision_probe_passed": true,
+  "complete": true
+}
