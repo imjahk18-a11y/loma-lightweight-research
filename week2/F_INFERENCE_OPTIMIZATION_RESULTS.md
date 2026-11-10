@@ -27,8 +27,13 @@ Half-resolution input (0.5×) produced 50% success and was rejected. Stage-level
 4. Preserve all experiment files and publish reviewed scripts and small result tables only.
 
 ## Server-side originals (not included in Git)
-- `/home/gpu_02/loma-week2-20261110/experiments/2026-11-13_light2/`
-- `/home/gpu_02/loma-week2-20261110/meeting_2026-11-11_v1/TEAM_INTEGRATION.md`
-- `/home/gpu_02/loma-week2-20261110/meeting_2026-11-11_v1/paired_transition_summary.csv`
+- `${WEEK2_WORKSPACE}/experiments/2026-11-13_light2/`
+- `${WEEK2_WORKSPACE}/meeting_2026-11-11_v1/TEAM_INTEGRATION.md`
+- `${WEEK2_WORKSPACE}/meeting_2026-11-11_v1/paired_transition_summary.csv`
 
 **Do not upload:** raw UAV/satellite dataset imagery, raw NAT2021 frames, pretrained checkpoints, secrets, virtual environments, logs or all 6,000+ workspace files.
+
+
+## Reproducible source export
+
+The code, selected numerical CSVs, protocols and provenance documents are now under [F/README.md](F/README.md). This section supersedes historical statements above that source/CSV upload is pending. No source images or weights are included. The original independent/Oracle limitations still apply.
