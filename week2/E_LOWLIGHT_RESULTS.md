@@ -36,9 +36,14 @@ Official-distribution sample (20 sequences, 60 frames), not an official whole-da
 Under this **short-frame, high-overlap** setup, unprocessed night images had the best geometric consistency. An estimated valid homography is not proof of geolocation accuracy; NAT2021 has no satellite/geo ground truth for Success@10m in this evaluation.
 
 ## Server-side originals (not included in Git)
-- `/home/gpu_02/loma-week2-20261110/experiments/2026-11-13_lowlight/`
+- `${WEEK2_WORKSPACE}/experiments/2026-11-13_lowlight/`
 - `.../calibration_audit/CALIBRATION_REPORT.md`
 - `.../nat2021_frame_matching_v1/REPORT.md`
 - `.../nat2021_frame_matching_v1/samples.csv`
 
 **Pending:** Upload only reviewed research code and small derived CSV/Markdown files. Do not commit NAT2021 raw frames, Bearing-UAV raw images, large weights, environment directories, credentials, or unreviewed copyrighted material. Get team code access for official location/navigation evaluation.
+
+
+## Reproducible source export
+
+The code, selected numerical CSVs, protocols and provenance documents are now under [E/README.md](E/README.md). This section supersedes historical statements above that source/CSV upload is pending. No source images or weights are included. The original independent/Oracle limitations still apply.
