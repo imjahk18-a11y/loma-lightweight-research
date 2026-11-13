@@ -1,0 +1,30 @@
+{
+  "versions": {
+    "torch": "2.5.1+cu121",
+    "torchvision": "0.20.1+cu121",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.8",
+    "opencv-python-headless": "4.12.0.88"
+  },
+  "original_test_unchanged": {
+    "public_loma_b.csv": true,
+    "bearing_finetuned.csv": true,
+    "samples.csv": true
+  },
+  "implementation_sha256": {
+    "followup/finalize.py": "ff4bb7c4f87728445313246fd89ffb3493767bc32fb89edbe75ca9befd80b4a1",
+    "followup/benchmark.py": "ddbcaa5cafde21a02afbaf8b073fb60dc3d864e06585e468cb25710b1f756d9a",
+    "followup/__init__.py": "0e3e963ffecd28870d244bacab39f4f9bbf00482e5d9421ae532c60f4250f14d",
+    "followup/analyze.py": "134dc813db7b011b2f00aea4f20a9ad6f9a47f3f857803d89666911fc13aec9c",
+    "followup/select_validation.py": "9fe9d6772357c4e592e071bed7bd42490a9824b458a1ba6c3640f87f874dc272",
+    "followup/diagnose.py": "d4c60c8064effb70fbcb06cf96c86e21c5fab7e0931cd808de9374589633c2d8",
+    "train.py": "53f084213ebaf38a2c3385ebdd65e84b500c21c7620c98cb4ab7a0fb64fea861"
+  },
+  "config_sha256": {
+    "followup_city_balanced.json": "7e2911529682ed07449c58be7665540c1a0013fea470a75f78c7f1eee6022b89",
+    "followup_natural.json": "53977d2777df4c8562fecf4784186796482ea978c2e8f5692d9f94c435b3d0df"
+  },
+  "protocol_sha256": "345dc788fccc42eb76ed45a92905925756fcd2c2f12288814ef7381697c4fc71",
+  "test_diagnosis_used_for_selection": false
+}

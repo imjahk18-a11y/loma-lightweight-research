@@ -1,0 +1,7 @@
+{
+  "observed_delta_s": 0.037223434415864176,
+  "angle_delta": 0.1328125,
+  "angle_count_component_s": 0.02627424466905859,
+  "per_angle_cost_component_s": 0.010949189746805648,
+  "caution": "Original test timing was one pass; arithmetic decomposition is not causal and residual is NOT pure neural network time."
+}

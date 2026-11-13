@@ -1,0 +1,27 @@
+{
+  "note": "Teacher-label agreement on training pairs only, not independent geometry accuracy",
+  "quality": [
+    {
+      "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_3_10_s_018_v3d.jpg",
+      "pseudo_label_recall": 1.0,
+      "matches": 174
+    },
+    {
+      "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_2_9_s_005_v3d.jpg",
+      "pseudo_label_recall": 1.0,
+      "matches": 156
+    },
+    {
+      "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_0_0_s_097_v3d.jpg",
+      "pseudo_label_recall": 1.0,
+      "matches": 147
+    },
+    {
+      "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_5_6_s_062_v3d.jpg",
+      "pseudo_label_recall": 1.0,
+      "matches": 145
+    }
+  ],
+  "loss_first": 0.010158904828131199,
+  "loss_last": 0.008854292333126068
+}

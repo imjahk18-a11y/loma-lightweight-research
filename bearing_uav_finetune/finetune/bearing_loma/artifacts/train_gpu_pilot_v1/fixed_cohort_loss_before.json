@@ -1,0 +1,18 @@
+[
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_3_10_s_018_v3d.jpg",
+    "loss": 0.01598420925438404
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_2_9_s_005_v3d.jpg",
+    "loss": 0.007849734276533127
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_0_0_s_097_v3d.jpg",
+    "loss": 0.0106178168207407
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_5_6_s_062_v3d.jpg",
+    "loss": 0.016923418268561363
+  }
+]

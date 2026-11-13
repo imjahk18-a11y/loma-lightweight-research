@@ -1,0 +1,4722 @@
+[
+  {
+    "name": "posenc.Wr.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.self_attn.Wqkv.weight",
+    "numel": 196608,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.self_attn.Wqkv.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.self_attn.out_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.self_attn.out_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.self_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.self_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.self_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.self_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.self_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.self_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.cross_attn.to_qk.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.cross_attn.to_qk.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.cross_attn.to_v.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.cross_attn.to_v.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.cross_attn.to_out.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.cross_attn.to_out.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.cross_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.cross_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.cross_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.cross_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.cross_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.0.cross_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.self_attn.Wqkv.weight",
+    "numel": 196608,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.self_attn.Wqkv.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.self_attn.out_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.self_attn.out_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.self_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.self_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.self_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.self_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.self_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.self_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.cross_attn.to_qk.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.cross_attn.to_qk.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.cross_attn.to_v.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.cross_attn.to_v.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.cross_attn.to_out.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.cross_attn.to_out.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.cross_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.cross_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.cross_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.cross_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.cross_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.1.cross_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.self_attn.Wqkv.weight",
+    "numel": 196608,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.self_attn.Wqkv.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.self_attn.out_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.self_attn.out_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.self_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.self_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.self_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.self_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.self_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.self_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.cross_attn.to_qk.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.cross_attn.to_qk.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.cross_attn.to_v.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.cross_attn.to_v.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.cross_attn.to_out.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.cross_attn.to_out.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.cross_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.cross_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.cross_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.cross_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.cross_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.2.cross_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.self_attn.Wqkv.weight",
+    "numel": 196608,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.self_attn.Wqkv.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.self_attn.out_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.self_attn.out_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.self_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.self_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.self_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.self_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.self_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.self_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.cross_attn.to_qk.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.cross_attn.to_qk.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.cross_attn.to_v.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.cross_attn.to_v.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.cross_attn.to_out.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.cross_attn.to_out.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.cross_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.cross_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.cross_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.cross_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.cross_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.3.cross_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.self_attn.Wqkv.weight",
+    "numel": 196608,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.self_attn.Wqkv.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.self_attn.out_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.self_attn.out_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.self_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.self_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.self_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.self_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.self_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.self_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.cross_attn.to_qk.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.cross_attn.to_qk.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.cross_attn.to_v.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.cross_attn.to_v.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.cross_attn.to_out.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.cross_attn.to_out.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.cross_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.cross_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.cross_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.cross_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.cross_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.4.cross_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.self_attn.Wqkv.weight",
+    "numel": 196608,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.self_attn.Wqkv.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.self_attn.out_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.self_attn.out_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.self_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.self_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.self_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.self_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.self_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.self_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.cross_attn.to_qk.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.cross_attn.to_qk.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.cross_attn.to_v.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.cross_attn.to_v.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.cross_attn.to_out.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.cross_attn.to_out.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.cross_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.cross_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.cross_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.cross_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.cross_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.5.cross_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.self_attn.Wqkv.weight",
+    "numel": 196608,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.self_attn.Wqkv.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.self_attn.out_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.self_attn.out_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.self_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.self_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.self_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.self_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.self_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.self_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.cross_attn.to_qk.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.cross_attn.to_qk.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.cross_attn.to_v.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.cross_attn.to_v.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.cross_attn.to_out.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.cross_attn.to_out.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.cross_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.cross_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.cross_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.cross_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.cross_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.6.cross_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.self_attn.Wqkv.weight",
+    "numel": 196608,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.self_attn.Wqkv.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.self_attn.out_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.self_attn.out_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.self_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.self_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.self_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.self_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.self_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.self_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.cross_attn.to_qk.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.cross_attn.to_qk.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.cross_attn.to_v.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.cross_attn.to_v.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.cross_attn.to_out.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.cross_attn.to_out.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.cross_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.cross_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.cross_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.cross_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.cross_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "transformers.7.cross_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "transformers.8.self_attn.Wqkv.weight",
+    "numel": 196608,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.self_attn.Wqkv.bias",
+    "numel": 768,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.self_attn.out_proj.weight",
+    "numel": 65536,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.self_attn.out_proj.bias",
+    "numel": 256,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.self_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.self_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.self_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.self_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.self_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.self_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.cross_attn.to_qk.weight",
+    "numel": 65536,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.cross_attn.to_qk.bias",
+    "numel": 256,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.cross_attn.to_v.weight",
+    "numel": 65536,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.cross_attn.to_v.bias",
+    "numel": 256,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.cross_attn.to_out.weight",
+    "numel": 65536,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.cross_attn.to_out.bias",
+    "numel": 256,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.cross_attn.ffn.0.weight",
+    "numel": 262144,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.cross_attn.ffn.0.bias",
+    "numel": 512,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.cross_attn.ffn.1.weight",
+    "numel": 512,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.cross_attn.ffn.1.bias",
+    "numel": 512,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.cross_attn.ffn.3.weight",
+    "numel": 131072,
+    "trainable": true
+  },
+  {
+    "name": "transformers.8.cross_attn.ffn.3.bias",
+    "numel": 256,
+    "trainable": true
+  },
+  {
+    "name": "log_assignment.0.matchability.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.0.matchability.bias",
+    "numel": 1,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.0.final_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.0.final_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.1.matchability.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.1.matchability.bias",
+    "numel": 1,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.1.final_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.1.final_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.2.matchability.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.2.matchability.bias",
+    "numel": 1,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.2.final_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.2.final_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.3.matchability.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.3.matchability.bias",
+    "numel": 1,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.3.final_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.3.final_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.4.matchability.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.4.matchability.bias",
+    "numel": 1,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.4.final_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.4.final_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.5.matchability.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.5.matchability.bias",
+    "numel": 1,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.5.final_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.5.final_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.6.matchability.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.6.matchability.bias",
+    "numel": 1,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.6.final_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.6.final_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.7.matchability.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.7.matchability.bias",
+    "numel": 1,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.7.final_proj.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.7.final_proj.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "log_assignment.8.matchability.weight",
+    "numel": 256,
+    "trainable": true
+  },
+  {
+    "name": "log_assignment.8.matchability.bias",
+    "numel": 1,
+    "trainable": true
+  },
+  {
+    "name": "log_assignment.8.final_proj.weight",
+    "numel": 65536,
+    "trainable": true
+  },
+  {
+    "name": "log_assignment.8.final_proj.bias",
+    "numel": 256,
+    "trainable": true
+  },
+  {
+    "name": "_detector.encoder.layers.0.weight",
+    "numel": 1728,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.0.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.1.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.1.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.4.weight",
+    "numel": 73728,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.4.bias",
+    "numel": 128,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.5.weight",
+    "numel": 128,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.5.bias",
+    "numel": 128,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.8.weight",
+    "numel": 294912,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.8.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.9.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.9.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.11.weight",
+    "numel": 589824,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.11.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.12.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.12.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.15.weight",
+    "numel": 1179648,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.15.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.16.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.16.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.18.weight",
+    "numel": 2359296,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.18.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.19.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.encoder.layers.19.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.block1.0.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.block1.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.block1.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.block1.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.block1.3.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.block1.3.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.0.0.weight",
+    "numel": 12800,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.0.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.0.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.0.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.0.3.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.0.3.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.1.0.weight",
+    "numel": 12800,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.1.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.1.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.1.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.1.3.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.1.3.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.2.0.weight",
+    "numel": 12800,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.2.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.2.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.2.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.2.3.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.hidden_blocks.2.3.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.out_conv.weight",
+    "numel": 131584,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.8.out_conv.bias",
+    "numel": 257,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.block1.0.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.block1.0.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.block1.1.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.block1.1.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.block1.3.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.block1.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.0.0.weight",
+    "numel": 6400,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.0.0.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.0.1.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.0.1.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.0.3.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.0.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.1.0.weight",
+    "numel": 6400,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.1.0.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.1.1.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.1.1.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.1.3.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.1.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.2.0.weight",
+    "numel": 6400,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.2.0.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.2.1.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.2.1.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.2.3.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.hidden_blocks.2.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.out_conv.weight",
+    "numel": 33024,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.4.out_conv.bias",
+    "numel": 129,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.block1.0.weight",
+    "numel": 16384,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.block1.0.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.block1.1.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.block1.1.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.block1.3.weight",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.block1.3.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.0.0.weight",
+    "numel": 1600,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.0.0.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.0.1.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.0.1.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.0.3.weight",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.0.3.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.1.0.weight",
+    "numel": 1600,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.1.0.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.1.1.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.1.1.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.1.3.weight",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.1.3.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.2.0.weight",
+    "numel": 1600,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.2.0.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.2.1.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.2.1.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.2.3.weight",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.hidden_blocks.2.3.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.out_conv.weight",
+    "numel": 2112,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.2.out_conv.bias",
+    "numel": 33,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.block1.0.weight",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.block1.0.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.block1.1.weight",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.block1.1.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.block1.3.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.block1.3.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.0.0.weight",
+    "numel": 800,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.0.0.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.0.1.weight",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.0.1.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.0.3.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.0.3.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.1.0.weight",
+    "numel": 800,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.1.0.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.1.1.weight",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.1.1.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.1.3.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.1.3.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.2.0.weight",
+    "numel": 800,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.2.0.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.2.1.weight",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.2.1.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.2.3.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.hidden_blocks.2.3.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.out_conv.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_detector.decoder.layers.1.out_conv.bias",
+    "numel": 2,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.0.weight",
+    "numel": 1728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.0.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.1.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.1.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.3.weight",
+    "numel": 36864,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.3.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.4.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.4.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.7.weight",
+    "numel": 73728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.7.bias",
+    "numel": 128,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.8.weight",
+    "numel": 128,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.8.bias",
+    "numel": 128,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.10.weight",
+    "numel": 147456,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.10.bias",
+    "numel": 128,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.11.weight",
+    "numel": 128,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.11.bias",
+    "numel": 128,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.14.weight",
+    "numel": 294912,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.14.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.15.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.15.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.17.weight",
+    "numel": 589824,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.17.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.18.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.18.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.20.weight",
+    "numel": 589824,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.20.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.21.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.21.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.23.weight",
+    "numel": 589824,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.23.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.24.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.24.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.27.weight",
+    "numel": 1179648,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.27.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.28.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.28.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.30.weight",
+    "numel": 2359296,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.30.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.31.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.31.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.33.weight",
+    "numel": 2359296,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.33.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.34.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.34.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.36.weight",
+    "numel": 2359296,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.36.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.37.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.vgg.layers.37.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.cls_token",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.pos_embed",
+    "numel": 1402880,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.mask_token",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.patch_embed.proj.weight",
+    "numel": 602112,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.patch_embed.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.norm1.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.norm1.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.attn.qkv.weight",
+    "numel": 3145728,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.attn.qkv.bias",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.attn.proj.weight",
+    "numel": 1048576,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.attn.proj.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.ls1.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.norm2.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.norm2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.mlp.fc1.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.mlp.fc1.bias",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.mlp.fc2.weight",
+    "numel": 4194304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.mlp.fc2.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.ls2.gamma",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.norm.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.encoder.frozen_dinov2.dinov2_vitl14.norm.bias",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.block1.0.weight",
+    "numel": 786432,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.block1.0.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.block1.1.weight",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.block1.1.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.block1.3.weight",
+    "numel": 589824,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.block1.3.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.0.0.weight",
+    "numel": 19200,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.0.0.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.0.1.weight",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.0.1.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.0.3.weight",
+    "numel": 589824,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.0.3.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.1.0.weight",
+    "numel": 19200,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.1.0.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.1.1.weight",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.1.1.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.1.3.weight",
+    "numel": 589824,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.1.3.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.2.0.weight",
+    "numel": 19200,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.2.0.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.2.1.weight",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.2.1.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.2.3.weight",
+    "numel": 589824,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.2.3.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.3.0.weight",
+    "numel": 19200,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.3.0.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.3.1.weight",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.3.1.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.3.3.weight",
+    "numel": 589824,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.3.3.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.4.0.weight",
+    "numel": 19200,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.4.0.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.4.1.weight",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.4.1.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.4.3.weight",
+    "numel": 589824,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.hidden_blocks.4.3.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.out_conv.weight",
+    "numel": 589824,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.14.out_conv.bias",
+    "numel": 768,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.block1.0.weight",
+    "numel": 524288,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.block1.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.block1.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.block1.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.block1.3.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.block1.3.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.0.0.weight",
+    "numel": 12800,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.0.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.0.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.0.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.0.3.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.0.3.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.1.0.weight",
+    "numel": 12800,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.1.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.1.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.1.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.1.3.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.1.3.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.2.0.weight",
+    "numel": 12800,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.2.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.2.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.2.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.2.3.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.2.3.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.3.0.weight",
+    "numel": 12800,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.3.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.3.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.3.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.3.3.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.3.3.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.4.0.weight",
+    "numel": 12800,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.4.0.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.4.1.weight",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.4.1.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.4.3.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.hidden_blocks.4.3.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.out_conv.weight",
+    "numel": 262144,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.8.out_conv.bias",
+    "numel": 512,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.block1.0.weight",
+    "numel": 131072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.block1.0.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.block1.1.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.block1.1.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.block1.3.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.block1.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.0.0.weight",
+    "numel": 6400,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.0.0.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.0.1.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.0.1.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.0.3.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.0.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.1.0.weight",
+    "numel": 6400,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.1.0.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.1.1.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.1.1.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.1.3.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.1.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.2.0.weight",
+    "numel": 6400,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.2.0.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.2.1.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.2.1.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.2.3.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.2.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.3.0.weight",
+    "numel": 6400,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.3.0.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.3.1.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.3.1.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.3.3.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.3.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.4.0.weight",
+    "numel": 6400,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.4.0.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.4.1.weight",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.4.1.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.4.3.weight",
+    "numel": 65536,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.hidden_blocks.4.3.bias",
+    "numel": 256,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.out_conv.weight",
+    "numel": 98304,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.4.out_conv.bias",
+    "numel": 384,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.block1.0.weight",
+    "numel": 16384,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.block1.0.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.block1.1.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.block1.1.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.block1.3.weight",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.block1.3.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.0.0.weight",
+    "numel": 1600,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.0.0.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.0.1.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.0.1.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.0.3.weight",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.0.3.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.1.0.weight",
+    "numel": 1600,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.1.0.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.1.1.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.1.1.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.1.3.weight",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.1.3.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.2.0.weight",
+    "numel": 1600,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.2.0.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.2.1.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.2.1.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.2.3.weight",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.2.3.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.3.0.weight",
+    "numel": 1600,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.3.0.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.3.1.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.3.1.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.3.3.weight",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.3.3.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.4.0.weight",
+    "numel": 1600,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.4.0.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.4.1.weight",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.4.1.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.4.3.weight",
+    "numel": 4096,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.hidden_blocks.4.3.bias",
+    "numel": 64,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.out_conv.weight",
+    "numel": 18432,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.2.out_conv.bias",
+    "numel": 288,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.block1.0.weight",
+    "numel": 3072,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.block1.0.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.block1.1.weight",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.block1.1.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.block1.3.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.block1.3.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.0.0.weight",
+    "numel": 800,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.0.0.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.0.1.weight",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.0.1.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.0.3.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.0.3.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.1.0.weight",
+    "numel": 800,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.1.0.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.1.1.weight",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.1.1.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.1.3.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.1.3.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.2.0.weight",
+    "numel": 800,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.2.0.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.2.1.weight",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.2.1.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.2.3.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.2.3.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.3.0.weight",
+    "numel": 800,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.3.0.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.3.1.weight",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.3.1.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.3.3.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.3.3.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.4.0.weight",
+    "numel": 800,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.4.0.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.4.1.weight",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.4.1.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.4.3.weight",
+    "numel": 1024,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.hidden_blocks.4.3.bias",
+    "numel": 32,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.out_conv.weight",
+    "numel": 8224,
+    "trainable": false
+  },
+  {
+    "name": "_descriptor.decoder.layers.1.out_conv.bias",
+    "numel": 257,
+    "trainable": false
+  }
+]

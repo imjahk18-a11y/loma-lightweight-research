@@ -1,0 +1,17 @@
+{
+  "n": 128,
+  "exact_map_center_count": 0,
+  "gt_x_range": [
+    -0.9859038793503114,
+    0.9955498801573645
+  ],
+  "gt_y_range": [
+    -0.9851025787454388,
+    0.9847507130132191
+  ],
+  "gt_std_xy": [
+    0.5792447607629023,
+    0.5628927670847956
+  ],
+  "map_definition": "four fixed original satellite tiles, not GPS recentered crops"
+}

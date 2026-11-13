@@ -123,3 +123,8 @@ GPU 재실행에는 **별도로 권한 있는 팀 `imatch` 소스**, 공식 VisM
 현재 성과는 B128 크기·속도 절감의 정량화다. 정확도 손실 회복, Teacher precision, 신규 독립 지역 일반화, GT-free 지도 선택, 탑재 장치 처리량은 입증하지 못했다. 다음 순서는 실제 독립 검수와 target 품질 감사→새 scene/공간 분리 QC→동일 초기값의 통제된 작은 loss ablation→설정 동결 후 독립 평가다. Phase12 실행 비활성 gate는 이 아카이브 준비로 해제되지 않는다.
 
 개인 원격 주소는 지정하지 않았고 push/PR은 수행하지 않았다. 이 저장소를 공개로 전환하거나 외부에 공유하기 전에는 데이터·팀 코드·각 모델의 권한을 다시 확인해야 한다.
+
+
+## Bearing-UAV LoMa-B fine-tuning
+
+Full-data fine-tuning code, validation-selected results, and reproducibility: [bearing_uav_finetune](bearing_uav_finetune/README.md).

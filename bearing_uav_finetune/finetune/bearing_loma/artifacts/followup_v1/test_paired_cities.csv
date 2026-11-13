@@ -1,0 +1,4 @@
+city,n,both_success,public_only,finetuned_only,both_fail,mcnemar_exact_p,delta_success_pp,heading_worsened_ge30,heading_improved_ge30
+ALL,128,99,3,3,23,1.0,0.0,6,2
+SF,64,62,0,0,2,1.0,0.0,0,0
+Singapore,64,37,3,3,21,1.0,0.0,6,2

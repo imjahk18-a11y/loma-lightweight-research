@@ -1,0 +1,47 @@
+{
+  "reporting_only": true,
+  "inputs": {
+    "samples.csv": "95dae96f3b4e9b5de41cd2080c5a98ba2209bc013ee9e05dd450444aa0a16c5c",
+    "bearing_finetuned.csv": "3bf6a2c7415c3337803b434e6325225ad851abff0e7c811cb3748ed93d4ccb74",
+    "comparison.csv": "2c9814aae5effacbb8d2c25ac61b936a73a50331796e82992b1a6680c06e89ad",
+    "public_loma_b.csv": "3a2e38ac93badd10bb2e50f4c5cdc7e5969b4799930747140d9b866426aef468"
+  },
+  "paired": [
+    {
+      "city": "ALL",
+      "n": 128,
+      "both_success": 99,
+      "public_only": 3,
+      "finetuned_only": 3,
+      "both_fail": 23,
+      "mcnemar_exact_p": 1.0,
+      "delta_success_pp": 0.0,
+      "heading_worsened_ge30": 6,
+      "heading_improved_ge30": 2
+    },
+    {
+      "city": "SF",
+      "n": 64,
+      "both_success": 62,
+      "public_only": 0,
+      "finetuned_only": 0,
+      "both_fail": 2,
+      "mcnemar_exact_p": 1.0,
+      "delta_success_pp": 0.0,
+      "heading_worsened_ge30": 0,
+      "heading_improved_ge30": 0
+    },
+    {
+      "city": "Singapore",
+      "n": 64,
+      "both_success": 37,
+      "public_only": 3,
+      "finetuned_only": 3,
+      "both_fail": 21,
+      "mcnemar_exact_p": 1.0,
+      "delta_success_pp": 0.0,
+      "heading_worsened_ge30": 6,
+      "heading_improved_ge30": 2
+    }
+  ]
+}

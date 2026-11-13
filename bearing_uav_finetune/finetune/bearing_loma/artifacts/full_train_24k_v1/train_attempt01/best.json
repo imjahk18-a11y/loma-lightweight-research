@@ -1,0 +1,9 @@
+{
+  "checkpoint": "/home/gpu_02/trone-imatch-main/finetune/bearing_loma/artifacts/full_train_24k_v1/train_attempt01/step002765.pt",
+  "step": 2765,
+  "validation_rank": [
+    0.57421875,
+    -31.87488796975248
+  ],
+  "smoke": false
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "Small controlled follow-up. Test diagnostics are reporting only. No follow-up checkpoint is evaluated on test.",
+  "arms": [
+    "public LoMa-B",
+    "natural 60-pair sampling, 20 optimizer steps",
+    "same 60-pair pool, city-balanced sampling, 20 optimizer steps"
+  ],
+  "selection": "Validation 64 original fixed images ONLY. Public baseline remains eligible. Per-city and overall position success and heading mean/validity must not regress against public baseline. Among eligible checkpoints maximize overall <10m success, then minimize raw mean error, then minimize heading mean. If none qualify retain public.",
+  "city_balance": "Alternate training city per microbatch; deterministic hash order within city; bounded 80 pair presentations; no pseudo-label thresholds changed.",
+  "independent_of_test": "Arms, optimizer, quality thresholds, steps and selection rule frozen here before further test diagnosis. Never choose using test diagnostics or latency.",
+  "validation_n": 64,
+  "benchmark": {
+    "split": "validation only, first 8 of the frozen 64",
+    "repetitions": 5,
+    "warmup": 3,
+    "precision": "FP32",
+    "batch": 1,
+    "modes": [
+      "adaptive 8-dir stop15",
+      "fixed single angle0, stop disabled"
+    ],
+    "pure_network": "CUDA events for cached-feature matcher; 5 blocks x 100 passes; no feature extraction/MAGSAC/rotation"
+  },
+  "source_test": {
+    "public_loma_b.csv": "3a2e38ac93badd10bb2e50f4c5cdc7e5969b4799930747140d9b866426aef468",
+    "bearing_finetuned.csv": "3bf6a2c7415c3337803b434e6325225ad851abff0e7c811cb3748ed93d4ccb74",
+    "samples.csv": "95dae96f3b4e9b5de41cd2080c5a98ba2209bc013ee9e05dd450444aa0a16c5c"
+  }
+}

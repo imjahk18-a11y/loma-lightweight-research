@@ -1,0 +1,14 @@
+{
+  "candidates": 24000,
+  "approved": 11060,
+  "approved_by_city": {
+    "Taipei": 10589,
+    "Tokyo": 471
+  },
+  "unique_groups_by_city": {
+    "Taipei": 111,
+    "Tokyo": 45
+  },
+  "labels": 1213064,
+  "unchanged_thresholds": true
+}

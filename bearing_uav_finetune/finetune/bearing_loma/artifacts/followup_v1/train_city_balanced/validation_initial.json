@@ -1,0 +1,21 @@
+{
+  "n": 64,
+  "success_under10m": 0.578125,
+  "failure_rate": 0.0,
+  "raw_mean_m": 21.561934968496843,
+  "raw_median_m": 5.526074761684179,
+  "valid_only_mean_m": 21.561934968496843,
+  "valid_only_median_m": 5.526074761684179,
+  "legacy_clip_center_mean_m": 15.060476551759109,
+  "legacy_clip_center_median_m": 4.345056088341524,
+  "legacy_failure_rate": 0.25,
+  "heading_valid_rate": 1.0,
+  "heading_mean_deg": 24.477135316446194,
+  "heading_median_deg": 2.3519207628687298,
+  "mean_matches": 103.921875,
+  "mean_inliers": 55.25,
+  "mean_angles": 4.46875,
+  "latency_mean_s": 0.39900092376046814,
+  "latency_p50_s": 0.5071666864678264,
+  "latency_p95_s": 0.6032399473246187
+}
