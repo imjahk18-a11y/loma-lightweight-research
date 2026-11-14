@@ -1,0 +1,67 @@
+{
+  "changed_parameters": [
+    "transformers.8.self_attn.Wqkv.weight",
+    "transformers.8.self_attn.Wqkv.bias",
+    "transformers.8.self_attn.out_proj.weight",
+    "transformers.8.self_attn.out_proj.bias",
+    "transformers.8.self_attn.ffn.0.weight",
+    "transformers.8.self_attn.ffn.0.bias",
+    "transformers.8.self_attn.ffn.1.weight",
+    "transformers.8.self_attn.ffn.1.bias",
+    "transformers.8.self_attn.ffn.3.weight",
+    "transformers.8.self_attn.ffn.3.bias",
+    "transformers.8.cross_attn.to_qk.weight",
+    "transformers.8.cross_attn.to_qk.bias",
+    "transformers.8.cross_attn.to_v.weight",
+    "transformers.8.cross_attn.to_v.bias",
+    "transformers.8.cross_attn.to_out.weight",
+    "transformers.8.cross_attn.to_out.bias",
+    "transformers.8.cross_attn.ffn.0.weight",
+    "transformers.8.cross_attn.ffn.0.bias",
+    "transformers.8.cross_attn.ffn.1.weight",
+    "transformers.8.cross_attn.ffn.1.bias",
+    "transformers.8.cross_attn.ffn.3.weight",
+    "transformers.8.cross_attn.ffn.3.bias",
+    "log_assignment.8.matchability.weight",
+    "log_assignment.8.matchability.bias",
+    "log_assignment.8.final_proj.weight",
+    "log_assignment.8.final_proj.bias"
+  ],
+  "max_change": 0.000942423939704895,
+  "frozen_matcher_unchanged": true,
+  "malformed_label_checks": [
+    {
+      "case": "nan_feature",
+      "error": "Nonfinite label/feature"
+    },
+    {
+      "case": "outside_label",
+      "error": "Label index outside feature set"
+    }
+  ],
+  "amp_step_loss": 0.0032985860016196966,
+  "failure_accounting": {
+    "n": 2,
+    "success_under10m": 0.5,
+    "failure_rate": 0.5,
+    "raw_mean_m": "Infinity",
+    "raw_median_m": "Infinity",
+    "valid_only_mean_m": 2.0,
+    "valid_only_median_m": 2.0,
+    "legacy_clip_center_mean_m": 1.0,
+    "legacy_clip_center_median_m": 1.0,
+    "legacy_failure_rate": 0.5,
+    "heading_valid_rate": 0.5,
+    "heading_mean_deg": 3.0,
+    "heading_median_deg": 3.0,
+    "mean_matches": 10.0,
+    "mean_inliers": 7.5,
+    "mean_angles": 4.5,
+    "latency_mean_s": 1.5,
+    "latency_p50_s": 1.5,
+    "latency_p95_s": 1.95
+  },
+  "checkpoint_strict_load": true,
+  "selected_checkpoint_fixed_cohort_mean_loss": 0.004204697639943333,
+  "note": "AMP optimizer step performed on disposable in-memory model; saved checkpoint untouched."
+}

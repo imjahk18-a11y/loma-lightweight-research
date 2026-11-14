@@ -1,0 +1,36 @@
+0 Taipei 0 {'reason': 'accepted', 'n_labels': 124, 'geometry': {'n': 124, 'n_inlier': 124, 'inlier_ratio': 1.0, 'reason': 'accepted_geometry', 'symmetric_error_median': 0.4505466679206368, 'coverage_uav': (16, 0.8847631724839053), 'coverage_map': (10, 0.22124118434143014)}, 'planar_hypothesis_median_residual_px': 8.607613990683358}
+1 Tokyo 0 {'reason': 'low_inliers', 'n': 74, 'n_inlier': 18, 'inlier_ratio': 0.24324324324324326}
+1 Tokyo 45 {'reason': 'low_inliers', 'n': 69, 'n_inlier': 17, 'inlier_ratio': 0.2463768115942029}
+1 Tokyo 90 {'reason': 'low_inliers', 'n': 82, 'n_inlier': 25, 'inlier_ratio': 0.3048780487804878}
+1 Tokyo 135 {'reason': 'low_inliers', 'n': 66, 'n_inlier': 19, 'inlier_ratio': 0.2878787878787879}
+1 Tokyo 180 {'reason': 'low_inliers', 'n': 75, 'n_inlier': 12, 'inlier_ratio': 0.16}
+1 Tokyo 225 {'reason': 'low_inliers', 'n': 85, 'n_inlier': 16, 'inlier_ratio': 0.18823529411764706}
+1 Tokyo 270 {'reason': 'low_inliers', 'n': 93, 'n_inlier': 25, 'inlier_ratio': 0.26881720430107525}
+1 Tokyo 315 {'reason': 'low_inliers', 'n': 53, 'n_inlier': 9, 'inlier_ratio': 0.16981132075471697}
+2 Taipei 0 {'reason': 'accepted', 'n_labels': 123, 'geometry': {'n': 124, 'n_inlier': 123, 'inlier_ratio': 0.9919354838709677, 'reason': 'accepted_geometry', 'symmetric_error_median': 0.3504939583146448, 'coverage_uav': (16, 0.8773791183858162), 'coverage_map': (9, 0.22086821724869843)}, 'planar_hypothesis_median_residual_px': 9.788049578804964}
+3 Tokyo 0 {'reason': 'too_few_high_confidence', 'n': 10}
+3 Tokyo 45 {'reason': 'too_few_high_confidence', 'n': 13}
+3 Tokyo 90 {'reason': 'too_few_high_confidence', 'n': 9}
+3 Tokyo 135 {'reason': 'too_few_high_confidence', 'n': 2}
+3 Tokyo 180 {'reason': 'too_few_high_confidence', 'n': 6}
+3 Tokyo 225 {'reason': 'too_few_high_confidence', 'n': 8}
+3 Tokyo 270 {'reason': 'too_few_high_confidence', 'n': 10}
+3 Tokyo 315 {'reason': 'too_few_high_confidence', 'n': 10}
+4 Taipei 0 {'reason': 'accepted', 'n_labels': 110, 'geometry': {'n': 110, 'n_inlier': 110, 'inlier_ratio': 1.0, 'reason': 'accepted_geometry', 'symmetric_error_median': 0.39766448789268516, 'coverage_uav': (16, 0.8377226410260885), 'coverage_map': (7, 0.20987781013481044)}, 'planar_hypothesis_median_residual_px': 18.97072697581145}
+5 Tokyo 0 {'reason': 'low_inliers', 'n': 56, 'n_inlier': 9, 'inlier_ratio': 0.16071428571428573}
+5 Tokyo 45 {'reason': 'low_inliers', 'n': 35, 'n_inlier': 7, 'inlier_ratio': 0.2}
+5 Tokyo 90 {'reason': 'low_inliers', 'n': 50, 'n_inlier': 11, 'inlier_ratio': 0.22}
+5 Tokyo 135 {'reason': 'low_inliers', 'n': 40, 'n_inlier': 8, 'inlier_ratio': 0.2}
+5 Tokyo 180 {'reason': 'low_inliers', 'n': 24, 'n_inlier': 7, 'inlier_ratio': 0.2916666666666667}
+5 Tokyo 225 {'reason': 'low_inliers', 'n': 34, 'n_inlier': 7, 'inlier_ratio': 0.20588235294117646}
+5 Tokyo 270 {'reason': 'low_inliers', 'n': 64, 'n_inlier': 10, 'inlier_ratio': 0.15625}
+5 Tokyo 315 {'reason': 'low_inliers', 'n': 61, 'n_inlier': 10, 'inlier_ratio': 0.16393442622950818}
+6 Taipei 0 {'reason': 'accepted', 'n_labels': 102, 'geometry': {'n': 102, 'n_inlier': 102, 'inlier_ratio': 1.0, 'reason': 'accepted_geometry', 'symmetric_error_median': 0.41991868744809757, 'coverage_uav': (16, 0.8959652501862134), 'coverage_map': (9, 0.22487159696468328)}, 'planar_hypothesis_median_residual_px': 3.218661230335623}
+7 Tokyo 0 {'reason': 'low_inliers', 'n': 23, 'n_inlier': 6, 'inlier_ratio': 0.2608695652173913}
+7 Tokyo 45 {'reason': 'too_few_high_confidence', 'n': 10}
+7 Tokyo 90 {'reason': 'low_inliers', 'n': 18, 'n_inlier': 6, 'inlier_ratio': 0.3333333333333333}
+7 Tokyo 135 {'reason': 'low_inliers', 'n': 53, 'n_inlier': 25, 'inlier_ratio': 0.4716981132075472}
+7 Tokyo 180 {'reason': 'low_inliers', 'n': 34, 'n_inlier': 9, 'inlier_ratio': 0.2647058823529412}
+7 Tokyo 225 {'reason': 'low_inliers', 'n': 17, 'n_inlier': 5, 'inlier_ratio': 0.29411764705882354}
+7 Tokyo 270 {'reason': 'low_inliers', 'n': 21, 'n_inlier': 5, 'inlier_ratio': 0.23809523809523808}
+7 Tokyo 315 {'reason': 'low_inliers', 'n': 17, 'n_inlier': 4, 'inlier_ratio': 0.23529411764705882}

@@ -1,0 +1,12 @@
+{
+  "original_test_unchanged": true,
+  "new_arms_only_change_prespecified_sampler_and_budget": true,
+  "natural_gradient_and_parameter_update": true,
+  "natural_training_city_validation_only": true,
+  "natural_same_teacher_label_pool": true,
+  "city_balanced_gradient_and_parameter_update": true,
+  "city_balanced_training_city_validation_only": true,
+  "city_balanced_same_teacher_label_pool": true,
+  "all_heading_replays_match": true,
+  "new_models_test_evaluation_run": false
+}

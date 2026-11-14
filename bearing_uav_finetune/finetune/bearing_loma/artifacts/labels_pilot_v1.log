@@ -1,0 +1,18 @@
+0 Taipei 0 {'reason': 'accepted', 'n_labels': 124, 'geometry': {'n': 124, 'n_inlier': 124, 'inlier_ratio': 1.0, 'reason': 'accepted_geometry', 'symmetric_error_median': 0.4505462953263495, 'coverage_uav': (16, 0.8847631668442895), 'coverage_map': (10, 0.22124117760484907)}, 'planar_hypothesis_median_residual_px': 8.607609746241408}
+1 Tokyo 0 {'reason': 'low_inliers', 'n': 74, 'n_inlier': 18, 'inlier_ratio': 0.24324324324324326}
+1 Tokyo 45 {'reason': 'low_inliers', 'n': 69, 'n_inlier': 17, 'inlier_ratio': 0.2463768115942029}
+1 Tokyo 90 {'reason': 'low_inliers', 'n': 82, 'n_inlier': 25, 'inlier_ratio': 0.3048780487804878}
+1 Tokyo 135 {'reason': 'low_inliers', 'n': 66, 'n_inlier': 19, 'inlier_ratio': 0.2878787878787879}
+1 Tokyo 180 {'reason': 'low_inliers', 'n': 75, 'n_inlier': 12, 'inlier_ratio': 0.16}
+1 Tokyo 225 {'reason': 'low_inliers', 'n': 85, 'n_inlier': 16, 'inlier_ratio': 0.18823529411764706}
+1 Tokyo 270 {'reason': 'low_inliers', 'n': 93, 'n_inlier': 25, 'inlier_ratio': 0.26881720430107525}
+1 Tokyo 315 {'reason': 'low_inliers', 'n': 53, 'n_inlier': 9, 'inlier_ratio': 0.16981132075471697}
+2 Taipei 0 {'reason': 'accepted', 'n_labels': 123, 'geometry': {'n': 124, 'n_inlier': 123, 'inlier_ratio': 0.9919354838709677, 'reason': 'accepted_geometry', 'symmetric_error_median': 0.3505036355164368, 'coverage_uav': (16, 0.8773791183858162), 'coverage_map': (9, 0.2208682156332049)}, 'planar_hypothesis_median_residual_px': 9.788049578804964}
+3 Tokyo 0 {'reason': 'too_few_high_confidence', 'n': 10}
+3 Tokyo 45 {'reason': 'too_few_high_confidence', 'n': 13}
+3 Tokyo 90 {'reason': 'too_few_high_confidence', 'n': 9}
+3 Tokyo 135 {'reason': 'too_few_high_confidence', 'n': 2}
+3 Tokyo 180 {'reason': 'too_few_high_confidence', 'n': 6}
+3 Tokyo 225 {'reason': 'too_few_high_confidence', 'n': 8}
+3 Tokyo 270 {'reason': 'too_few_high_confidence', 'n': 10}
+3 Tokyo 315 {'reason': 'too_few_high_confidence', 'n': 10}

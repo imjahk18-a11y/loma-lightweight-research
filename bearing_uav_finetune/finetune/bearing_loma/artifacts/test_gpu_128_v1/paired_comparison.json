@@ -1,0 +1,7 @@
+{
+  "n": 128,
+  "finetuned_only_success": 3,
+  "public_only_success": 3,
+  "paired_mcnemar_exact_p": 1.0,
+  "delta_percentage_points": 0.0
+}

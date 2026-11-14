@@ -1,0 +1,22 @@
+{
+  "natural": {
+    "Tokyo": {
+      "draws": 6,
+      "unique_images": 4
+    },
+    "Taipei": {
+      "draws": 74,
+      "unique_images": 56
+    }
+  },
+  "city_balanced": {
+    "Tokyo": {
+      "draws": 40,
+      "unique_images": 4
+    },
+    "Taipei": {
+      "draws": 40,
+      "unique_images": 40
+    }
+  }
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_3_10_s_018_v3d.jpg",
+    "loss": 0.010735627263784409
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_2_9_s_005_v3d.jpg",
+    "loss": 0.004751311615109444
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_0_0_s_097_v3d.jpg",
+    "loss": 0.006190028041601181
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_5_6_s_062_v3d.jpg",
+    "loss": 0.010534372180700302
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_1_2_s_026_v3d.jpg",
+    "loss": 0.01187661662697792
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_1_1_s_000_v3d.jpg",
+    "loss": 0.010941178537905216
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_0_4_s_087_v3d.jpg",
+    "loss": 0.010860654525458813
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_2_4_s_083_v3d.jpg",
+    "loss": 0.0056395940482616425
+  },
+  {
+    "id": "Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_2_1_s_016_v3d.jpg",
+    "loss": 0.09200948476791382
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_5_4_s_033_v3d.jpg",
+    "loss": 0.002927911002188921
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_6_8_s_029_v3d.jpg",
+    "loss": 0.00325341266579926
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_2_8_s_020_v3d.jpg",
+    "loss": 0.006117521319538355
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_2_6_s_073_v3d.jpg",
+    "loss": 0.008873584680259228
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_2_3_s_000_v3d.jpg",
+    "loss": 0.00896778330206871
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_1_9_s_003_v3d.jpg",
+    "loss": 0.00423982972279191
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_5_8_s_081_v3d.jpg",
+    "loss": 0.0017800591886043549
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_5_3_s_019_v3d.jpg",
+    "loss": 0.0077753677032887936
+  },
+  {
+    "id": "Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_2_2_s_026_v3d.jpg",
+    "loss": 0.01939728856086731
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_7_2_s_059_v3d.jpg",
+    "loss": 0.008666913956403732
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_1_4_s_029_v3d.jpg",
+    "loss": 0.011822570115327835
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_3_1_s_079_v3d.jpg",
+    "loss": 0.018210716545581818
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_7_0_s_050_v3d.jpg",
+    "loss": 0.01157413236796856
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_1_5_s_000_v3d.jpg",
+    "loss": 0.003398365806788206
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_7_4_s_090_v3d.jpg",
+    "loss": 0.02238815650343895
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_6_6_s_063_v3d.jpg",
+    "loss": 0.015438107773661613
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_4_4_s_010_v3d.jpg",
+    "loss": 0.0014952601632103324
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_3_12_s_068_v3d.jpg",
+    "loss": 0.015601624734699726
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_5_7_s_080_v3d.jpg",
+    "loss": 0.006822389084845781
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_7_12_s_006_v3d.jpg",
+    "loss": 0.006310340482741594
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_4_11_s_006_v3d.jpg",
+    "loss": 0.015064293518662453
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_3_13_s_086_v3d.jpg",
+    "loss": 0.007366473786532879
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_4_3_s_094_v3d.jpg",
+    "loss": 0.007331850007176399
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_4_12_s_031_v3d.jpg",
+    "loss": 0.03204742446541786
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_4_13_s_015_v3d.jpg",
+    "loss": 0.001272849622182548
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_4_10_s_029_v3d.jpg",
+    "loss": 0.005193852353841066
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_0_11_s_042_v3d.jpg",
+    "loss": 0.0352238304913044
+  },
+  {
+    "id": "Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_2_7_s_029_v3d.jpg",
+    "loss": 0.06274248659610748
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_4_0_s_076_v3d.jpg",
+    "loss": 0.0027761473320424557
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_7_11_s_047_v3d.jpg",
+    "loss": 0.009361280128359795
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_1_8_s_001_v3d.jpg",
+    "loss": 0.0032839737832546234
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_3_0_s_051_v3d.jpg",
+    "loss": 0.006553589832037687
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_5_5_s_095_v3d.jpg",
+    "loss": 0.004124574828892946
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_1_7_s_090_v3d.jpg",
+    "loss": 0.02217159792780876
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_6_9_s_097_v3d.jpg",
+    "loss": 0.009476771578192711
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_7_3_s_081_v3d.jpg",
+    "loss": 0.0045314677990973
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_1_12_s_070_v3d.jpg",
+    "loss": 0.01676994562149048
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_0_5_s_010_v3d.jpg",
+    "loss": 0.008019008673727512
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_4_1_s_056_v3d.jpg",
+    "loss": 0.003463525790721178
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_4_5_s_089_v3d.jpg",
+    "loss": 0.0170427355915308
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_6_13_s_086_v3d.jpg",
+    "loss": 0.011805981397628784
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_4_9_s_001_v3d.jpg",
+    "loss": 0.01427753921598196
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_6_2_s_023_v3d.jpg",
+    "loss": 0.010716075077652931
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_5_10_s_011_v3d.jpg",
+    "loss": 0.01665472984313965
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_7_5_s_089_v3d.jpg",
+    "loss": 0.0037131120916455984
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_4_8_s_076_v3d.jpg",
+    "loss": 0.002135753631591797
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_6_4_s_018_v3d.jpg",
+    "loss": 0.006643716245889664
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_2_5_s_029_v3d.jpg",
+    "loss": 0.016140088438987732
+  },
+  {
+    "id": "Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_0_7_s_034_v3d.jpg",
+    "loss": 0.1397639662027359
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_7_10_s_002_v3d.jpg",
+    "loss": 0.02269466407597065
+  },
+  {
+    "id": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_7_8_s_011_v3d.jpg",
+    "loss": 0.012947659939527512
+  }
+]

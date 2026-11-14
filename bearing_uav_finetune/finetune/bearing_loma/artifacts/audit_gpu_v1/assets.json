@@ -1,0 +1,135 @@
+{
+  "archive": "/home/gpu_02/loma-week2-20261110/downloads/Bearing_UAV_90K.zip",
+  "archive_bytes": 6344501973,
+  "archive_sha256": "02779d6d2290d14eae5848a5be94d29b2c1c7339b003b31700d1f78f8c962431",
+  "entries": 273653,
+  "metadata_fields": [
+    "block_x",
+    "block_y",
+    "x_norm",
+    "y_norm",
+    "x_uccs",
+    "y_uccs",
+    "theta",
+    "x_cosa",
+    "y_sina",
+    "p1_path",
+    "p2_path",
+    "p3_path",
+    "p4_path",
+    "target_path"
+  ],
+  "n_rows": 90000,
+  "train_city_json_key_counts": {
+    "image": 45000,
+    "lat": 45000,
+    "lng": 45000,
+    "height_meter": 45000,
+    "width_meter": 45000,
+    "height_pixel": 45000,
+    "width_pixel": 45000,
+    "coorsys": 45000,
+    "lat_per_pixel": 45000,
+    "lng_per_pixel": 45000,
+    "latm_per_pixel": 45000,
+    "lngm_per_pixel": 45000,
+    "left_mid": 45000,
+    "right_mid": 45000,
+    "top_mid": 45000,
+    "bottom_mid": 45000,
+    "alt": 45000,
+    "time": 45000
+  },
+  "json_examples": {
+    "Tokyo": {
+      "path": "Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_0_0_s_000_v3d.json",
+      "content": {
+        "image": "blk_0_0_s_000_v3d.jpg",
+        "lat": 35.67474341759072,
+        "lng": 139.68780015474636,
+        "height_meter": 64,
+        "width_meter": 64,
+        "height_pixel": 256,
+        "width_pixel": 256,
+        "coorsys": 4326,
+        "lat_per_pixel": 2.2522522522522524e-06,
+        "lng_per_pixel": 2.772546433077096e-06,
+        "latm_per_pixel": 0.25,
+        "lngm_per_pixel": 0.25,
+        "left_mid": [
+          35.67474341759072,
+          139.68744526880292
+        ],
+        "right_mid": [
+          35.67474341759072,
+          139.6881550406898
+        ],
+        "top_mid": [
+          35.67503170587901,
+          139.68780015474636
+        ],
+        "bottom_mid": [
+          35.67445512930243,
+          139.68780015474636
+        ],
+        "alt": 204.5256824028201,
+        "time": 20250805
+      }
+    },
+    "Taipei": {
+      "path": "Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_0_0_s_000_v3d.json",
+      "content": {
+        "image": "blk_0_0_s_000_v3d.jpg",
+        "lat": 25.035012571050245,
+        "lng": 121.51016523187386,
+        "height_meter": 64,
+        "width_meter": 64,
+        "height_pixel": 256,
+        "width_pixel": 256,
+        "coorsys": 4326,
+        "lat_per_pixel": 2.2522522522522524e-06,
+        "lng_per_pixel": 2.485794202785494e-06,
+        "latm_per_pixel": 0.25,
+        "lngm_per_pixel": 0.25,
+        "left_mid": [
+          25.035012571050245,
+          121.5098470502159
+        ],
+        "right_mid": [
+          25.035012571050245,
+          121.51048341353182
+        ],
+        "top_mid": [
+          25.035300859338534,
+          121.51016523187386
+        ],
+        "bottom_mid": [
+          25.034724282761957,
+          121.51016523187386
+        ],
+        "alt": 204.5256824028201,
+        "time": 20250805
+      }
+    }
+  },
+  "geometry_candidates": [],
+  "camera_note": "Georeferencing resolution, lat/lng, alt and image bounds supplied; no calibrated K/R/t or per-pixel depth/correspondences found.",
+  "weights": {
+    "dad.pth": {
+      "path": "/home/gpu_02/loma-week2-20261110/downloads/weights/dad.pth",
+      "bytes": 26075286,
+      "sha256": "7d827844649faf5213ba97e7adb43e16b936dd3d11ab2d0fc0d602c67fae781f"
+    },
+    "dinov2_vitl14_pretrain.pth": {
+      "path": "/home/gpu_02/loma-week2-20261110/downloads/weights/dinov2_vitl14_pretrain.pth",
+      "bytes": 1217586395,
+      "sha256": "d5383ea8f4877b2472eb973e0fd72d557c7da5d3611bd527ceeb1d7162cbf428"
+    },
+    "loma_B.pt": {
+      "path": "/home/gpu_02/loma-week2-20261110/downloads/weights/loma_B.pt",
+      "bytes": 757888113,
+      "sha256": "3a38824391e22b33bb3e10377c7736243fd8a2fbf1561446e7e133e497c35758"
+    }
+  },
+  "applicable_AGENTS": "none at /AGENTS.md, /home/AGENTS.md, /home/gpu_02/AGENTS.md or inside project (excluding audit dependencies)"
+}

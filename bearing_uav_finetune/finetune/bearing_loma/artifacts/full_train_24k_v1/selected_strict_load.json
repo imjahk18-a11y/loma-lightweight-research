@@ -1,0 +1,7 @@
+{
+  "total_parameters": 341523567,
+  "base_sha256": "3a38824391e22b33bb3e10377c7736243fd8a2fbf1561446e7e133e497c35758",
+  "device": "cuda",
+  "precision": "fp32",
+  "strict_load": true
+}

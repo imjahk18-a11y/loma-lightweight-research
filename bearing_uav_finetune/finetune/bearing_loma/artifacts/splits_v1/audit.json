@@ -1,0 +1,27 @@
+{
+  "seed": 20261113,
+  "metadata_member": "Bearing_UAV_90K/c4m_254k_96bc_b15_s100_v3d/metadata/metadata.csv",
+  "metadata_sha256": "f5e3f1ac3943793da33e7dffee4ff81b3eab05c1a32a5c057c3b79767052c3fa",
+  "counts": {
+    "train": 24000,
+    "buffer": 12000,
+    "validation": 9000,
+    "test": 45000
+  },
+  "rule": "train block_x<=7; buffer 8..11; validation >=12; ALL 37bc/38bc test",
+  "group_definition": "city/block_x/block_y; all 100 samples retained together; no temporal order supplied",
+  "map_gap_px": 768,
+  "map_gap_m": 192,
+  "map_overlap_train_validation": 0,
+  "warning": "No camera geometry: rendered off-footprint visibility cannot be proved absent. Conservative wide spatial gap.",
+  "path_overlap": 0,
+  "exact_content_overlap": 0,
+  "near_duplicate_candidates": [],
+  "geometry_candidates": [],
+  "manifest_sha256": {
+    "buffer.csv": "d12ee69a5a7e5ae6ac222b9381dd903cf34d63701e2c2065bbbfb34d610a6620",
+    "test.csv": "73c4d3d0cd6fd27613d31e34eb81041b089869413fb008f779ee576d1475ef57",
+    "validation.csv": "5350b7f47f4380bb4b13c93aed44db05b99c141353c92225c2454e6cae72641d",
+    "train.csv": "9210fb6b11cc42077b569f521f93fe3c484633236935bd317d51828167fb73c2"
+  }
+}

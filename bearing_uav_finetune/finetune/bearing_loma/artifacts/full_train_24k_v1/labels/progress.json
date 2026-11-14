@@ -1,0 +1,11 @@
+{
+  "stage": "labels",
+  "completed": 24000,
+  "total": 24000,
+  "approved": 11060,
+  "elapsed_this_session_s": 26534.227640223224,
+  "seconds_per_candidate": 1.1055928183426342,
+  "eta_remaining_s": 0.0,
+  "pid": 3520874,
+  "updated_unix": 1794604377.5848944
+}

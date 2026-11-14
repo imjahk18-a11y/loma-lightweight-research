@@ -1,0 +1,14 @@
+{
+  "pid": 3520334,
+  "started_unix": 1794577826.983223,
+  "stage": "complete",
+  "protocol_sha256": "5db7fbd1b5632380fcedc4d394974d85dea445ce95afde56eab89011bcaba20d",
+  "total_candidates": 24000,
+  "gpu": "NVIDIA RTX A6000",
+  "updated_unix": 1794606909.8533897,
+  "child_pid": 2506130,
+  "approved_pairs": 11060,
+  "optimizer_steps": 8295,
+  "epochs": 3,
+  "selected_checkpoint": null
+}

@@ -1,0 +1,9 @@
+{
+  "checkpoint": "/home/gpu_02/trone-imatch-main/finetune/bearing_loma/artifacts/followup_v1/train_natural/step000005.pt",
+  "step": 5,
+  "validation_rank": [
+    0.59375,
+    -18.547650746347095
+  ],
+  "smoke": false
+}

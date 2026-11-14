@@ -1,0 +1,135 @@
+{
+  "config": {
+    "seed": 20261113,
+    "archive": "/home/gpu_02/loma-week2-20261110/downloads/Bearing_UAV_90K.zip",
+    "weights_dir": "/home/gpu_02/loma-week2-20261110/downloads/weights",
+    "num_keypoints": 512,
+    "teacher_threshold": 0.5,
+    "min_labels": 16,
+    "min_grid_cells": 4,
+    "min_hull_fraction": 0.08,
+    "reprojection_px": 2.0,
+    "consistency_px": 2.0,
+    "min_inlier_ratio": 0.5,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.0,
+    "accumulation": 4,
+    "steps": 200,
+    "eval_interval": 25,
+    "amp": false,
+    "train_scope": "last_block",
+    "angles": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "stop_inliers": 15,
+    "ransac_px": 3.0,
+    "warmup": 2,
+    "threads": 4
+  },
+  "protocol": "5 repetitions with alternating AB/BA order; per-model/mode 3 warmup pipelines; preloaded RGB; synchronize around wall timing; inference_mode; no AMP/TF32; batch1",
+  "validation_only": true,
+  "no_accuracy_or_checkpoint_selection": true,
+  "feature_cache_used_in_full_pipeline": false,
+  "cuda_measurement": "CUDA event elapsed stream time for fixed tensors; excludes CPU data loading, transfers to build inputs, RANSAC and angle search. Not a sum of kernel-only profiler durations.",
+  "hardware_before": "uuid, name, driver_version, memory.total [MiB], temperature.gpu, clocks.current.sm [MHz], clocks.current.memory [MHz], power.draw [W]\nGPU-8ae6efec-267d-56a6-3df9-704ab80346a2, NVIDIA RTX A6000, 580.178.04, 49140 MiB, 39, 1800 MHz, 7601 MHz, 70.96 W\n",
+  "hardware_after": "uuid, name, driver_version, memory.total [MiB], temperature.gpu, clocks.current.sm [MHz], clocks.current.memory [MHz], power.draw [W]\nGPU-8ae6efec-267d-56a6-3df9-704ab80346a2, NVIDIA RTX A6000, 580.178.04, 49140 MiB, 89, 1665 MHz, 7601 MHz, 254.77 W\n",
+  "checkpoint_sha256": "86694367f263cf2e48b8b223d171b75deb07ff0648ed4c6aafd766fa89b78690",
+  "pipeline_summary": [
+    {
+      "mode": "fixed_angle0",
+      "model": "public",
+      "n": 40,
+      "mean": 0.1915287939889822,
+      "p50": 0.19184178300201893,
+      "p95": 0.19496345546795055,
+      "std": 0.0022285351678821073,
+      "mean_angles": 1.0,
+      "cost_per_angle_s": 0.1915287939889822
+    },
+    {
+      "mode": "fixed_angle0",
+      "model": "old_finetuned_step100",
+      "n": 40,
+      "mean": 0.19147144783637488,
+      "p50": 0.19146762799937278,
+      "p95": 0.19444123595021665,
+      "std": 0.002060560286576194,
+      "mean_angles": 1.0,
+      "cost_per_angle_s": 0.19147144783637488
+    },
+    {
+      "mode": "adaptive",
+      "model": "public",
+      "n": 40,
+      "mean": 0.8948201691266149,
+      "p50": 0.878571288427338,
+      "p95": 1.6166565872263163,
+      "std": 0.70457065493065,
+      "mean_angles": 4.5,
+      "cost_per_angle_s": 0.1988489264725811
+    },
+    {
+      "mode": "adaptive",
+      "model": "old_finetuned_step100",
+      "n": 40,
+      "mean": 0.8967405093309935,
+      "p50": 0.886481101042591,
+      "p95": 1.6131217684247532,
+      "std": 0.704253284062398,
+      "mean_angles": 4.5,
+      "cost_per_angle_s": 0.1992756687402208
+    }
+  ],
+  "cuda_summary": [
+    {
+      "mode": "matcher_only",
+      "model": "public",
+      "n": 1000,
+      "mean": 15.759448601722717,
+      "p50": 15.332863807678223,
+      "p95": 17.839974117279052,
+      "std": 0.9714199730543075
+    },
+    {
+      "mode": "matcher_only",
+      "model": "old_finetuned_step100",
+      "n": 1000,
+      "mean": 15.77173093700409,
+      "p50": 15.330304145812988,
+      "p95": 17.75651912689209,
+      "std": 0.9770121495900448
+    },
+    {
+      "mode": "detector_descriptor_pair",
+      "model": "public",
+      "n": 30,
+      "mean": 177.6431106567383,
+      "p50": 178.38438415527344,
+      "p95": 181.39135818481446,
+      "std": 3.408639123500372
+    },
+    {
+      "mode": "detector_descriptor_pair",
+      "model": "old_finetuned_step100",
+      "n": 30,
+      "mean": 178.1040491739909,
+      "p50": 178.53644561767578,
+      "p95": 181.26857986450196,
+      "std": 2.823740943676322
+    }
+  ],
+  "decomposition": {
+    "delta_total_s": 0.00192034020437859,
+    "search_count_component_s": 0.0,
+    "per_angle_cost_component_s": 0.0019203402043786316,
+    "identity": "delta = (angles_ft-angles_public)*cost_public + angles_ft*(cost_ft-cost_public)",
+    "limitation": "Descriptive aggregate decomposition, not causal attribution. Per-angle cost also contains preprocessing, transfers, geometry and Python overhead. Pure matcher CUDA measurements are separate."
+  }
+}

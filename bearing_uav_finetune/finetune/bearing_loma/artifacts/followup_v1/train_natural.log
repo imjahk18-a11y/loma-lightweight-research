@@ -1,0 +1,1285 @@
+FROZEN posenc.Wr.weight 64
+FROZEN transformers.0.self_attn.Wqkv.weight 196608
+FROZEN transformers.0.self_attn.Wqkv.bias 768
+FROZEN transformers.0.self_attn.out_proj.weight 65536
+FROZEN transformers.0.self_attn.out_proj.bias 256
+FROZEN transformers.0.self_attn.ffn.0.weight 262144
+FROZEN transformers.0.self_attn.ffn.0.bias 512
+FROZEN transformers.0.self_attn.ffn.1.weight 512
+FROZEN transformers.0.self_attn.ffn.1.bias 512
+FROZEN transformers.0.self_attn.ffn.3.weight 131072
+FROZEN transformers.0.self_attn.ffn.3.bias 256
+FROZEN transformers.0.cross_attn.to_qk.weight 65536
+FROZEN transformers.0.cross_attn.to_qk.bias 256
+FROZEN transformers.0.cross_attn.to_v.weight 65536
+FROZEN transformers.0.cross_attn.to_v.bias 256
+FROZEN transformers.0.cross_attn.to_out.weight 65536
+FROZEN transformers.0.cross_attn.to_out.bias 256
+FROZEN transformers.0.cross_attn.ffn.0.weight 262144
+FROZEN transformers.0.cross_attn.ffn.0.bias 512
+FROZEN transformers.0.cross_attn.ffn.1.weight 512
+FROZEN transformers.0.cross_attn.ffn.1.bias 512
+FROZEN transformers.0.cross_attn.ffn.3.weight 131072
+FROZEN transformers.0.cross_attn.ffn.3.bias 256
+FROZEN transformers.1.self_attn.Wqkv.weight 196608
+FROZEN transformers.1.self_attn.Wqkv.bias 768
+FROZEN transformers.1.self_attn.out_proj.weight 65536
+FROZEN transformers.1.self_attn.out_proj.bias 256
+FROZEN transformers.1.self_attn.ffn.0.weight 262144
+FROZEN transformers.1.self_attn.ffn.0.bias 512
+FROZEN transformers.1.self_attn.ffn.1.weight 512
+FROZEN transformers.1.self_attn.ffn.1.bias 512
+FROZEN transformers.1.self_attn.ffn.3.weight 131072
+FROZEN transformers.1.self_attn.ffn.3.bias 256
+FROZEN transformers.1.cross_attn.to_qk.weight 65536
+FROZEN transformers.1.cross_attn.to_qk.bias 256
+FROZEN transformers.1.cross_attn.to_v.weight 65536
+FROZEN transformers.1.cross_attn.to_v.bias 256
+FROZEN transformers.1.cross_attn.to_out.weight 65536
+FROZEN transformers.1.cross_attn.to_out.bias 256
+FROZEN transformers.1.cross_attn.ffn.0.weight 262144
+FROZEN transformers.1.cross_attn.ffn.0.bias 512
+FROZEN transformers.1.cross_attn.ffn.1.weight 512
+FROZEN transformers.1.cross_attn.ffn.1.bias 512
+FROZEN transformers.1.cross_attn.ffn.3.weight 131072
+FROZEN transformers.1.cross_attn.ffn.3.bias 256
+FROZEN transformers.2.self_attn.Wqkv.weight 196608
+FROZEN transformers.2.self_attn.Wqkv.bias 768
+FROZEN transformers.2.self_attn.out_proj.weight 65536
+FROZEN transformers.2.self_attn.out_proj.bias 256
+FROZEN transformers.2.self_attn.ffn.0.weight 262144
+FROZEN transformers.2.self_attn.ffn.0.bias 512
+FROZEN transformers.2.self_attn.ffn.1.weight 512
+FROZEN transformers.2.self_attn.ffn.1.bias 512
+FROZEN transformers.2.self_attn.ffn.3.weight 131072
+FROZEN transformers.2.self_attn.ffn.3.bias 256
+FROZEN transformers.2.cross_attn.to_qk.weight 65536
+FROZEN transformers.2.cross_attn.to_qk.bias 256
+FROZEN transformers.2.cross_attn.to_v.weight 65536
+FROZEN transformers.2.cross_attn.to_v.bias 256
+FROZEN transformers.2.cross_attn.to_out.weight 65536
+FROZEN transformers.2.cross_attn.to_out.bias 256
+FROZEN transformers.2.cross_attn.ffn.0.weight 262144
+FROZEN transformers.2.cross_attn.ffn.0.bias 512
+FROZEN transformers.2.cross_attn.ffn.1.weight 512
+FROZEN transformers.2.cross_attn.ffn.1.bias 512
+FROZEN transformers.2.cross_attn.ffn.3.weight 131072
+FROZEN transformers.2.cross_attn.ffn.3.bias 256
+FROZEN transformers.3.self_attn.Wqkv.weight 196608
+FROZEN transformers.3.self_attn.Wqkv.bias 768
+FROZEN transformers.3.self_attn.out_proj.weight 65536
+FROZEN transformers.3.self_attn.out_proj.bias 256
+FROZEN transformers.3.self_attn.ffn.0.weight 262144
+FROZEN transformers.3.self_attn.ffn.0.bias 512
+FROZEN transformers.3.self_attn.ffn.1.weight 512
+FROZEN transformers.3.self_attn.ffn.1.bias 512
+FROZEN transformers.3.self_attn.ffn.3.weight 131072
+FROZEN transformers.3.self_attn.ffn.3.bias 256
+FROZEN transformers.3.cross_attn.to_qk.weight 65536
+FROZEN transformers.3.cross_attn.to_qk.bias 256
+FROZEN transformers.3.cross_attn.to_v.weight 65536
+FROZEN transformers.3.cross_attn.to_v.bias 256
+FROZEN transformers.3.cross_attn.to_out.weight 65536
+FROZEN transformers.3.cross_attn.to_out.bias 256
+FROZEN transformers.3.cross_attn.ffn.0.weight 262144
+FROZEN transformers.3.cross_attn.ffn.0.bias 512
+FROZEN transformers.3.cross_attn.ffn.1.weight 512
+FROZEN transformers.3.cross_attn.ffn.1.bias 512
+FROZEN transformers.3.cross_attn.ffn.3.weight 131072
+FROZEN transformers.3.cross_attn.ffn.3.bias 256
+FROZEN transformers.4.self_attn.Wqkv.weight 196608
+FROZEN transformers.4.self_attn.Wqkv.bias 768
+FROZEN transformers.4.self_attn.out_proj.weight 65536
+FROZEN transformers.4.self_attn.out_proj.bias 256
+FROZEN transformers.4.self_attn.ffn.0.weight 262144
+FROZEN transformers.4.self_attn.ffn.0.bias 512
+FROZEN transformers.4.self_attn.ffn.1.weight 512
+FROZEN transformers.4.self_attn.ffn.1.bias 512
+FROZEN transformers.4.self_attn.ffn.3.weight 131072
+FROZEN transformers.4.self_attn.ffn.3.bias 256
+FROZEN transformers.4.cross_attn.to_qk.weight 65536
+FROZEN transformers.4.cross_attn.to_qk.bias 256
+FROZEN transformers.4.cross_attn.to_v.weight 65536
+FROZEN transformers.4.cross_attn.to_v.bias 256
+FROZEN transformers.4.cross_attn.to_out.weight 65536
+FROZEN transformers.4.cross_attn.to_out.bias 256
+FROZEN transformers.4.cross_attn.ffn.0.weight 262144
+FROZEN transformers.4.cross_attn.ffn.0.bias 512
+FROZEN transformers.4.cross_attn.ffn.1.weight 512
+FROZEN transformers.4.cross_attn.ffn.1.bias 512
+FROZEN transformers.4.cross_attn.ffn.3.weight 131072
+FROZEN transformers.4.cross_attn.ffn.3.bias 256
+FROZEN transformers.5.self_attn.Wqkv.weight 196608
+FROZEN transformers.5.self_attn.Wqkv.bias 768
+FROZEN transformers.5.self_attn.out_proj.weight 65536
+FROZEN transformers.5.self_attn.out_proj.bias 256
+FROZEN transformers.5.self_attn.ffn.0.weight 262144
+FROZEN transformers.5.self_attn.ffn.0.bias 512
+FROZEN transformers.5.self_attn.ffn.1.weight 512
+FROZEN transformers.5.self_attn.ffn.1.bias 512
+FROZEN transformers.5.self_attn.ffn.3.weight 131072
+FROZEN transformers.5.self_attn.ffn.3.bias 256
+FROZEN transformers.5.cross_attn.to_qk.weight 65536
+FROZEN transformers.5.cross_attn.to_qk.bias 256
+FROZEN transformers.5.cross_attn.to_v.weight 65536
+FROZEN transformers.5.cross_attn.to_v.bias 256
+FROZEN transformers.5.cross_attn.to_out.weight 65536
+FROZEN transformers.5.cross_attn.to_out.bias 256
+FROZEN transformers.5.cross_attn.ffn.0.weight 262144
+FROZEN transformers.5.cross_attn.ffn.0.bias 512
+FROZEN transformers.5.cross_attn.ffn.1.weight 512
+FROZEN transformers.5.cross_attn.ffn.1.bias 512
+FROZEN transformers.5.cross_attn.ffn.3.weight 131072
+FROZEN transformers.5.cross_attn.ffn.3.bias 256
+FROZEN transformers.6.self_attn.Wqkv.weight 196608
+FROZEN transformers.6.self_attn.Wqkv.bias 768
+FROZEN transformers.6.self_attn.out_proj.weight 65536
+FROZEN transformers.6.self_attn.out_proj.bias 256
+FROZEN transformers.6.self_attn.ffn.0.weight 262144
+FROZEN transformers.6.self_attn.ffn.0.bias 512
+FROZEN transformers.6.self_attn.ffn.1.weight 512
+FROZEN transformers.6.self_attn.ffn.1.bias 512
+FROZEN transformers.6.self_attn.ffn.3.weight 131072
+FROZEN transformers.6.self_attn.ffn.3.bias 256
+FROZEN transformers.6.cross_attn.to_qk.weight 65536
+FROZEN transformers.6.cross_attn.to_qk.bias 256
+FROZEN transformers.6.cross_attn.to_v.weight 65536
+FROZEN transformers.6.cross_attn.to_v.bias 256
+FROZEN transformers.6.cross_attn.to_out.weight 65536
+FROZEN transformers.6.cross_attn.to_out.bias 256
+FROZEN transformers.6.cross_attn.ffn.0.weight 262144
+FROZEN transformers.6.cross_attn.ffn.0.bias 512
+FROZEN transformers.6.cross_attn.ffn.1.weight 512
+FROZEN transformers.6.cross_attn.ffn.1.bias 512
+FROZEN transformers.6.cross_attn.ffn.3.weight 131072
+FROZEN transformers.6.cross_attn.ffn.3.bias 256
+FROZEN transformers.7.self_attn.Wqkv.weight 196608
+FROZEN transformers.7.self_attn.Wqkv.bias 768
+FROZEN transformers.7.self_attn.out_proj.weight 65536
+FROZEN transformers.7.self_attn.out_proj.bias 256
+FROZEN transformers.7.self_attn.ffn.0.weight 262144
+FROZEN transformers.7.self_attn.ffn.0.bias 512
+FROZEN transformers.7.self_attn.ffn.1.weight 512
+FROZEN transformers.7.self_attn.ffn.1.bias 512
+FROZEN transformers.7.self_attn.ffn.3.weight 131072
+FROZEN transformers.7.self_attn.ffn.3.bias 256
+FROZEN transformers.7.cross_attn.to_qk.weight 65536
+FROZEN transformers.7.cross_attn.to_qk.bias 256
+FROZEN transformers.7.cross_attn.to_v.weight 65536
+FROZEN transformers.7.cross_attn.to_v.bias 256
+FROZEN transformers.7.cross_attn.to_out.weight 65536
+FROZEN transformers.7.cross_attn.to_out.bias 256
+FROZEN transformers.7.cross_attn.ffn.0.weight 262144
+FROZEN transformers.7.cross_attn.ffn.0.bias 512
+FROZEN transformers.7.cross_attn.ffn.1.weight 512
+FROZEN transformers.7.cross_attn.ffn.1.bias 512
+FROZEN transformers.7.cross_attn.ffn.3.weight 131072
+FROZEN transformers.7.cross_attn.ffn.3.bias 256
+TRAIN transformers.8.self_attn.Wqkv.weight 196608
+TRAIN transformers.8.self_attn.Wqkv.bias 768
+TRAIN transformers.8.self_attn.out_proj.weight 65536
+TRAIN transformers.8.self_attn.out_proj.bias 256
+TRAIN transformers.8.self_attn.ffn.0.weight 262144
+TRAIN transformers.8.self_attn.ffn.0.bias 512
+TRAIN transformers.8.self_attn.ffn.1.weight 512
+TRAIN transformers.8.self_attn.ffn.1.bias 512
+TRAIN transformers.8.self_attn.ffn.3.weight 131072
+TRAIN transformers.8.self_attn.ffn.3.bias 256
+TRAIN transformers.8.cross_attn.to_qk.weight 65536
+TRAIN transformers.8.cross_attn.to_qk.bias 256
+TRAIN transformers.8.cross_attn.to_v.weight 65536
+TRAIN transformers.8.cross_attn.to_v.bias 256
+TRAIN transformers.8.cross_attn.to_out.weight 65536
+TRAIN transformers.8.cross_attn.to_out.bias 256
+TRAIN transformers.8.cross_attn.ffn.0.weight 262144
+TRAIN transformers.8.cross_attn.ffn.0.bias 512
+TRAIN transformers.8.cross_attn.ffn.1.weight 512
+TRAIN transformers.8.cross_attn.ffn.1.bias 512
+TRAIN transformers.8.cross_attn.ffn.3.weight 131072
+TRAIN transformers.8.cross_attn.ffn.3.bias 256
+FROZEN log_assignment.0.matchability.weight 256
+FROZEN log_assignment.0.matchability.bias 1
+FROZEN log_assignment.0.final_proj.weight 65536
+FROZEN log_assignment.0.final_proj.bias 256
+FROZEN log_assignment.1.matchability.weight 256
+FROZEN log_assignment.1.matchability.bias 1
+FROZEN log_assignment.1.final_proj.weight 65536
+FROZEN log_assignment.1.final_proj.bias 256
+FROZEN log_assignment.2.matchability.weight 256
+FROZEN log_assignment.2.matchability.bias 1
+FROZEN log_assignment.2.final_proj.weight 65536
+FROZEN log_assignment.2.final_proj.bias 256
+FROZEN log_assignment.3.matchability.weight 256
+FROZEN log_assignment.3.matchability.bias 1
+FROZEN log_assignment.3.final_proj.weight 65536
+FROZEN log_assignment.3.final_proj.bias 256
+FROZEN log_assignment.4.matchability.weight 256
+FROZEN log_assignment.4.matchability.bias 1
+FROZEN log_assignment.4.final_proj.weight 65536
+FROZEN log_assignment.4.final_proj.bias 256
+FROZEN log_assignment.5.matchability.weight 256
+FROZEN log_assignment.5.matchability.bias 1
+FROZEN log_assignment.5.final_proj.weight 65536
+FROZEN log_assignment.5.final_proj.bias 256
+FROZEN log_assignment.6.matchability.weight 256
+FROZEN log_assignment.6.matchability.bias 1
+FROZEN log_assignment.6.final_proj.weight 65536
+FROZEN log_assignment.6.final_proj.bias 256
+FROZEN log_assignment.7.matchability.weight 256
+FROZEN log_assignment.7.matchability.bias 1
+FROZEN log_assignment.7.final_proj.weight 65536
+FROZEN log_assignment.7.final_proj.bias 256
+TRAIN log_assignment.8.matchability.weight 256
+TRAIN log_assignment.8.matchability.bias 1
+TRAIN log_assignment.8.final_proj.weight 65536
+TRAIN log_assignment.8.final_proj.bias 256
+FROZEN _detector.encoder.layers.0.weight 1728
+FROZEN _detector.encoder.layers.0.bias 64
+FROZEN _detector.encoder.layers.1.weight 64
+FROZEN _detector.encoder.layers.1.bias 64
+FROZEN _detector.encoder.layers.4.weight 73728
+FROZEN _detector.encoder.layers.4.bias 128
+FROZEN _detector.encoder.layers.5.weight 128
+FROZEN _detector.encoder.layers.5.bias 128
+FROZEN _detector.encoder.layers.8.weight 294912
+FROZEN _detector.encoder.layers.8.bias 256
+FROZEN _detector.encoder.layers.9.weight 256
+FROZEN _detector.encoder.layers.9.bias 256
+FROZEN _detector.encoder.layers.11.weight 589824
+FROZEN _detector.encoder.layers.11.bias 256
+FROZEN _detector.encoder.layers.12.weight 256
+FROZEN _detector.encoder.layers.12.bias 256
+FROZEN _detector.encoder.layers.15.weight 1179648
+FROZEN _detector.encoder.layers.15.bias 512
+FROZEN _detector.encoder.layers.16.weight 512
+FROZEN _detector.encoder.layers.16.bias 512
+FROZEN _detector.encoder.layers.18.weight 2359296
+FROZEN _detector.encoder.layers.18.bias 512
+FROZEN _detector.encoder.layers.19.weight 512
+FROZEN _detector.encoder.layers.19.bias 512
+FROZEN _detector.decoder.layers.8.block1.0.weight 262144
+FROZEN _detector.decoder.layers.8.block1.0.bias 512
+FROZEN _detector.decoder.layers.8.block1.1.weight 512
+FROZEN _detector.decoder.layers.8.block1.1.bias 512
+FROZEN _detector.decoder.layers.8.block1.3.weight 262144
+FROZEN _detector.decoder.layers.8.block1.3.bias 512
+FROZEN _detector.decoder.layers.8.hidden_blocks.0.0.weight 12800
+FROZEN _detector.decoder.layers.8.hidden_blocks.0.0.bias 512
+FROZEN _detector.decoder.layers.8.hidden_blocks.0.1.weight 512
+FROZEN _detector.decoder.layers.8.hidden_blocks.0.1.bias 512
+FROZEN _detector.decoder.layers.8.hidden_blocks.0.3.weight 262144
+FROZEN _detector.decoder.layers.8.hidden_blocks.0.3.bias 512
+FROZEN _detector.decoder.layers.8.hidden_blocks.1.0.weight 12800
+FROZEN _detector.decoder.layers.8.hidden_blocks.1.0.bias 512
+FROZEN _detector.decoder.layers.8.hidden_blocks.1.1.weight 512
+FROZEN _detector.decoder.layers.8.hidden_blocks.1.1.bias 512
+FROZEN _detector.decoder.layers.8.hidden_blocks.1.3.weight 262144
+FROZEN _detector.decoder.layers.8.hidden_blocks.1.3.bias 512
+FROZEN _detector.decoder.layers.8.hidden_blocks.2.0.weight 12800
+FROZEN _detector.decoder.layers.8.hidden_blocks.2.0.bias 512
+FROZEN _detector.decoder.layers.8.hidden_blocks.2.1.weight 512
+FROZEN _detector.decoder.layers.8.hidden_blocks.2.1.bias 512
+FROZEN _detector.decoder.layers.8.hidden_blocks.2.3.weight 262144
+FROZEN _detector.decoder.layers.8.hidden_blocks.2.3.bias 512
+FROZEN _detector.decoder.layers.8.out_conv.weight 131584
+FROZEN _detector.decoder.layers.8.out_conv.bias 257
+FROZEN _detector.decoder.layers.4.block1.0.weight 131072
+FROZEN _detector.decoder.layers.4.block1.0.bias 256
+FROZEN _detector.decoder.layers.4.block1.1.weight 256
+FROZEN _detector.decoder.layers.4.block1.1.bias 256
+FROZEN _detector.decoder.layers.4.block1.3.weight 65536
+FROZEN _detector.decoder.layers.4.block1.3.bias 256
+FROZEN _detector.decoder.layers.4.hidden_blocks.0.0.weight 6400
+FROZEN _detector.decoder.layers.4.hidden_blocks.0.0.bias 256
+FROZEN _detector.decoder.layers.4.hidden_blocks.0.1.weight 256
+FROZEN _detector.decoder.layers.4.hidden_blocks.0.1.bias 256
+FROZEN _detector.decoder.layers.4.hidden_blocks.0.3.weight 65536
+FROZEN _detector.decoder.layers.4.hidden_blocks.0.3.bias 256
+FROZEN _detector.decoder.layers.4.hidden_blocks.1.0.weight 6400
+FROZEN _detector.decoder.layers.4.hidden_blocks.1.0.bias 256
+FROZEN _detector.decoder.layers.4.hidden_blocks.1.1.weight 256
+FROZEN _detector.decoder.layers.4.hidden_blocks.1.1.bias 256
+FROZEN _detector.decoder.layers.4.hidden_blocks.1.3.weight 65536
+FROZEN _detector.decoder.layers.4.hidden_blocks.1.3.bias 256
+FROZEN _detector.decoder.layers.4.hidden_blocks.2.0.weight 6400
+FROZEN _detector.decoder.layers.4.hidden_blocks.2.0.bias 256
+FROZEN _detector.decoder.layers.4.hidden_blocks.2.1.weight 256
+FROZEN _detector.decoder.layers.4.hidden_blocks.2.1.bias 256
+FROZEN _detector.decoder.layers.4.hidden_blocks.2.3.weight 65536
+FROZEN _detector.decoder.layers.4.hidden_blocks.2.3.bias 256
+FROZEN _detector.decoder.layers.4.out_conv.weight 33024
+FROZEN _detector.decoder.layers.4.out_conv.bias 129
+FROZEN _detector.decoder.layers.2.block1.0.weight 16384
+FROZEN _detector.decoder.layers.2.block1.0.bias 64
+FROZEN _detector.decoder.layers.2.block1.1.weight 64
+FROZEN _detector.decoder.layers.2.block1.1.bias 64
+FROZEN _detector.decoder.layers.2.block1.3.weight 4096
+FROZEN _detector.decoder.layers.2.block1.3.bias 64
+FROZEN _detector.decoder.layers.2.hidden_blocks.0.0.weight 1600
+FROZEN _detector.decoder.layers.2.hidden_blocks.0.0.bias 64
+FROZEN _detector.decoder.layers.2.hidden_blocks.0.1.weight 64
+FROZEN _detector.decoder.layers.2.hidden_blocks.0.1.bias 64
+FROZEN _detector.decoder.layers.2.hidden_blocks.0.3.weight 4096
+FROZEN _detector.decoder.layers.2.hidden_blocks.0.3.bias 64
+FROZEN _detector.decoder.layers.2.hidden_blocks.1.0.weight 1600
+FROZEN _detector.decoder.layers.2.hidden_blocks.1.0.bias 64
+FROZEN _detector.decoder.layers.2.hidden_blocks.1.1.weight 64
+FROZEN _detector.decoder.layers.2.hidden_blocks.1.1.bias 64
+FROZEN _detector.decoder.layers.2.hidden_blocks.1.3.weight 4096
+FROZEN _detector.decoder.layers.2.hidden_blocks.1.3.bias 64
+FROZEN _detector.decoder.layers.2.hidden_blocks.2.0.weight 1600
+FROZEN _detector.decoder.layers.2.hidden_blocks.2.0.bias 64
+FROZEN _detector.decoder.layers.2.hidden_blocks.2.1.weight 64
+FROZEN _detector.decoder.layers.2.hidden_blocks.2.1.bias 64
+FROZEN _detector.decoder.layers.2.hidden_blocks.2.3.weight 4096
+FROZEN _detector.decoder.layers.2.hidden_blocks.2.3.bias 64
+FROZEN _detector.decoder.layers.2.out_conv.weight 2112
+FROZEN _detector.decoder.layers.2.out_conv.bias 33
+FROZEN _detector.decoder.layers.1.block1.0.weight 3072
+FROZEN _detector.decoder.layers.1.block1.0.bias 32
+FROZEN _detector.decoder.layers.1.block1.1.weight 32
+FROZEN _detector.decoder.layers.1.block1.1.bias 32
+FROZEN _detector.decoder.layers.1.block1.3.weight 1024
+FROZEN _detector.decoder.layers.1.block1.3.bias 32
+FROZEN _detector.decoder.layers.1.hidden_blocks.0.0.weight 800
+FROZEN _detector.decoder.layers.1.hidden_blocks.0.0.bias 32
+FROZEN _detector.decoder.layers.1.hidden_blocks.0.1.weight 32
+FROZEN _detector.decoder.layers.1.hidden_blocks.0.1.bias 32
+FROZEN _detector.decoder.layers.1.hidden_blocks.0.3.weight 1024
+FROZEN _detector.decoder.layers.1.hidden_blocks.0.3.bias 32
+FROZEN _detector.decoder.layers.1.hidden_blocks.1.0.weight 800
+FROZEN _detector.decoder.layers.1.hidden_blocks.1.0.bias 32
+FROZEN _detector.decoder.layers.1.hidden_blocks.1.1.weight 32
+FROZEN _detector.decoder.layers.1.hidden_blocks.1.1.bias 32
+FROZEN _detector.decoder.layers.1.hidden_blocks.1.3.weight 1024
+FROZEN _detector.decoder.layers.1.hidden_blocks.1.3.bias 32
+FROZEN _detector.decoder.layers.1.hidden_blocks.2.0.weight 800
+FROZEN _detector.decoder.layers.1.hidden_blocks.2.0.bias 32
+FROZEN _detector.decoder.layers.1.hidden_blocks.2.1.weight 32
+FROZEN _detector.decoder.layers.1.hidden_blocks.2.1.bias 32
+FROZEN _detector.decoder.layers.1.hidden_blocks.2.3.weight 1024
+FROZEN _detector.decoder.layers.1.hidden_blocks.2.3.bias 32
+FROZEN _detector.decoder.layers.1.out_conv.weight 64
+FROZEN _detector.decoder.layers.1.out_conv.bias 2
+FROZEN _descriptor.encoder.vgg.layers.0.weight 1728
+FROZEN _descriptor.encoder.vgg.layers.0.bias 64
+FROZEN _descriptor.encoder.vgg.layers.1.weight 64
+FROZEN _descriptor.encoder.vgg.layers.1.bias 64
+FROZEN _descriptor.encoder.vgg.layers.3.weight 36864
+FROZEN _descriptor.encoder.vgg.layers.3.bias 64
+FROZEN _descriptor.encoder.vgg.layers.4.weight 64
+FROZEN _descriptor.encoder.vgg.layers.4.bias 64
+FROZEN _descriptor.encoder.vgg.layers.7.weight 73728
+FROZEN _descriptor.encoder.vgg.layers.7.bias 128
+FROZEN _descriptor.encoder.vgg.layers.8.weight 128
+FROZEN _descriptor.encoder.vgg.layers.8.bias 128
+FROZEN _descriptor.encoder.vgg.layers.10.weight 147456
+FROZEN _descriptor.encoder.vgg.layers.10.bias 128
+FROZEN _descriptor.encoder.vgg.layers.11.weight 128
+FROZEN _descriptor.encoder.vgg.layers.11.bias 128
+FROZEN _descriptor.encoder.vgg.layers.14.weight 294912
+FROZEN _descriptor.encoder.vgg.layers.14.bias 256
+FROZEN _descriptor.encoder.vgg.layers.15.weight 256
+FROZEN _descriptor.encoder.vgg.layers.15.bias 256
+FROZEN _descriptor.encoder.vgg.layers.17.weight 589824
+FROZEN _descriptor.encoder.vgg.layers.17.bias 256
+FROZEN _descriptor.encoder.vgg.layers.18.weight 256
+FROZEN _descriptor.encoder.vgg.layers.18.bias 256
+FROZEN _descriptor.encoder.vgg.layers.20.weight 589824
+FROZEN _descriptor.encoder.vgg.layers.20.bias 256
+FROZEN _descriptor.encoder.vgg.layers.21.weight 256
+FROZEN _descriptor.encoder.vgg.layers.21.bias 256
+FROZEN _descriptor.encoder.vgg.layers.23.weight 589824
+FROZEN _descriptor.encoder.vgg.layers.23.bias 256
+FROZEN _descriptor.encoder.vgg.layers.24.weight 256
+FROZEN _descriptor.encoder.vgg.layers.24.bias 256
+FROZEN _descriptor.encoder.vgg.layers.27.weight 1179648
+FROZEN _descriptor.encoder.vgg.layers.27.bias 512
+FROZEN _descriptor.encoder.vgg.layers.28.weight 512
+FROZEN _descriptor.encoder.vgg.layers.28.bias 512
+FROZEN _descriptor.encoder.vgg.layers.30.weight 2359296
+FROZEN _descriptor.encoder.vgg.layers.30.bias 512
+FROZEN _descriptor.encoder.vgg.layers.31.weight 512
+FROZEN _descriptor.encoder.vgg.layers.31.bias 512
+FROZEN _descriptor.encoder.vgg.layers.33.weight 2359296
+FROZEN _descriptor.encoder.vgg.layers.33.bias 512
+FROZEN _descriptor.encoder.vgg.layers.34.weight 512
+FROZEN _descriptor.encoder.vgg.layers.34.bias 512
+FROZEN _descriptor.encoder.vgg.layers.36.weight 2359296
+FROZEN _descriptor.encoder.vgg.layers.36.bias 512
+FROZEN _descriptor.encoder.vgg.layers.37.weight 512
+FROZEN _descriptor.encoder.vgg.layers.37.bias 512
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.cls_token 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.pos_embed 1402880
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.mask_token 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.patch_embed.proj.weight 602112
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.patch_embed.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.0.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.1.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.2.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.3.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.4.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.5.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.6.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.7.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.8.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.9.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.10.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.11.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.12.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.13.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.14.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.15.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.16.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.17.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.18.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.19.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.20.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.21.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.22.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.norm1.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.norm1.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.attn.qkv.weight 3145728
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.attn.qkv.bias 3072
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.attn.proj.weight 1048576
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.attn.proj.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.ls1.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.norm2.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.norm2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.mlp.fc1.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.mlp.fc1.bias 4096
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.mlp.fc2.weight 4194304
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.mlp.fc2.bias 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.blocks.23.ls2.gamma 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.norm.weight 1024
+FROZEN _descriptor.encoder.frozen_dinov2.dinov2_vitl14.norm.bias 1024
+FROZEN _descriptor.decoder.layers.14.block1.0.weight 786432
+FROZEN _descriptor.decoder.layers.14.block1.0.bias 768
+FROZEN _descriptor.decoder.layers.14.block1.1.weight 768
+FROZEN _descriptor.decoder.layers.14.block1.1.bias 768
+FROZEN _descriptor.decoder.layers.14.block1.3.weight 589824
+FROZEN _descriptor.decoder.layers.14.block1.3.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.0.0.weight 19200
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.0.0.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.0.1.weight 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.0.1.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.0.3.weight 589824
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.0.3.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.1.0.weight 19200
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.1.0.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.1.1.weight 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.1.1.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.1.3.weight 589824
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.1.3.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.2.0.weight 19200
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.2.0.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.2.1.weight 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.2.1.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.2.3.weight 589824
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.2.3.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.3.0.weight 19200
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.3.0.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.3.1.weight 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.3.1.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.3.3.weight 589824
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.3.3.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.4.0.weight 19200
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.4.0.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.4.1.weight 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.4.1.bias 768
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.4.3.weight 589824
+FROZEN _descriptor.decoder.layers.14.hidden_blocks.4.3.bias 768
+FROZEN _descriptor.decoder.layers.14.out_conv.weight 589824
+FROZEN _descriptor.decoder.layers.14.out_conv.bias 768
+FROZEN _descriptor.decoder.layers.8.block1.0.weight 524288
+FROZEN _descriptor.decoder.layers.8.block1.0.bias 512
+FROZEN _descriptor.decoder.layers.8.block1.1.weight 512
+FROZEN _descriptor.decoder.layers.8.block1.1.bias 512
+FROZEN _descriptor.decoder.layers.8.block1.3.weight 262144
+FROZEN _descriptor.decoder.layers.8.block1.3.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.0.0.weight 12800
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.0.0.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.0.1.weight 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.0.1.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.0.3.weight 262144
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.0.3.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.1.0.weight 12800
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.1.0.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.1.1.weight 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.1.1.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.1.3.weight 262144
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.1.3.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.2.0.weight 12800
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.2.0.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.2.1.weight 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.2.1.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.2.3.weight 262144
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.2.3.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.3.0.weight 12800
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.3.0.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.3.1.weight 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.3.1.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.3.3.weight 262144
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.3.3.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.4.0.weight 12800
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.4.0.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.4.1.weight 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.4.1.bias 512
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.4.3.weight 262144
+FROZEN _descriptor.decoder.layers.8.hidden_blocks.4.3.bias 512
+FROZEN _descriptor.decoder.layers.8.out_conv.weight 262144
+FROZEN _descriptor.decoder.layers.8.out_conv.bias 512
+FROZEN _descriptor.decoder.layers.4.block1.0.weight 131072
+FROZEN _descriptor.decoder.layers.4.block1.0.bias 256
+FROZEN _descriptor.decoder.layers.4.block1.1.weight 256
+FROZEN _descriptor.decoder.layers.4.block1.1.bias 256
+FROZEN _descriptor.decoder.layers.4.block1.3.weight 65536
+FROZEN _descriptor.decoder.layers.4.block1.3.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.0.0.weight 6400
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.0.0.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.0.1.weight 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.0.1.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.0.3.weight 65536
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.0.3.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.1.0.weight 6400
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.1.0.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.1.1.weight 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.1.1.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.1.3.weight 65536
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.1.3.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.2.0.weight 6400
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.2.0.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.2.1.weight 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.2.1.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.2.3.weight 65536
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.2.3.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.3.0.weight 6400
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.3.0.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.3.1.weight 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.3.1.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.3.3.weight 65536
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.3.3.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.4.0.weight 6400
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.4.0.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.4.1.weight 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.4.1.bias 256
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.4.3.weight 65536
+FROZEN _descriptor.decoder.layers.4.hidden_blocks.4.3.bias 256
+FROZEN _descriptor.decoder.layers.4.out_conv.weight 98304
+FROZEN _descriptor.decoder.layers.4.out_conv.bias 384
+FROZEN _descriptor.decoder.layers.2.block1.0.weight 16384
+FROZEN _descriptor.decoder.layers.2.block1.0.bias 64
+FROZEN _descriptor.decoder.layers.2.block1.1.weight 64
+FROZEN _descriptor.decoder.layers.2.block1.1.bias 64
+FROZEN _descriptor.decoder.layers.2.block1.3.weight 4096
+FROZEN _descriptor.decoder.layers.2.block1.3.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.0.0.weight 1600
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.0.0.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.0.1.weight 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.0.1.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.0.3.weight 4096
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.0.3.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.1.0.weight 1600
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.1.0.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.1.1.weight 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.1.1.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.1.3.weight 4096
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.1.3.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.2.0.weight 1600
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.2.0.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.2.1.weight 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.2.1.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.2.3.weight 4096
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.2.3.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.3.0.weight 1600
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.3.0.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.3.1.weight 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.3.1.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.3.3.weight 4096
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.3.3.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.4.0.weight 1600
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.4.0.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.4.1.weight 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.4.1.bias 64
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.4.3.weight 4096
+FROZEN _descriptor.decoder.layers.2.hidden_blocks.4.3.bias 64
+FROZEN _descriptor.decoder.layers.2.out_conv.weight 18432
+FROZEN _descriptor.decoder.layers.2.out_conv.bias 288
+FROZEN _descriptor.decoder.layers.1.block1.0.weight 3072
+FROZEN _descriptor.decoder.layers.1.block1.0.bias 32
+FROZEN _descriptor.decoder.layers.1.block1.1.weight 32
+FROZEN _descriptor.decoder.layers.1.block1.1.bias 32
+FROZEN _descriptor.decoder.layers.1.block1.3.weight 1024
+FROZEN _descriptor.decoder.layers.1.block1.3.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.0.0.weight 800
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.0.0.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.0.1.weight 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.0.1.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.0.3.weight 1024
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.0.3.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.1.0.weight 800
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.1.0.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.1.1.weight 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.1.1.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.1.3.weight 1024
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.1.3.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.2.0.weight 800
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.2.0.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.2.1.weight 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.2.1.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.2.3.weight 1024
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.2.3.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.3.0.weight 800
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.3.0.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.3.1.weight 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.3.1.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.3.3.weight 1024
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.3.3.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.4.0.weight 800
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.4.0.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.4.1.weight 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.4.1.bias 32
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.4.3.weight 1024
+FROZEN _descriptor.decoder.layers.1.hidden_blocks.4.3.bias 32
+FROZEN _descriptor.decoder.layers.1.out_conv.weight 8224
+FROZEN _descriptor.decoder.layers.1.out_conv.bias 257
+PARAMETERS {'total': 341523567, 'trainable': 1316609}
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_7_s_021_v3d.jpg 3.191578104648532 0.6840362178627402
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_8_s_007_v3d.jpg 62.46071337028353 0.6028473491314799
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_14_s_041_v3d.jpg 30.88919116419629 0.6044974268879741
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_1_s_035_v3d.jpg 24.284390203808435 0.5926263309083879
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_1_s_049_v3d.jpg 4.040418677759882 0.19008280895650387
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_12_s_071_v3d.jpg 4.293922709376823 0.19251943612471223
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_13_s_035_v3d.jpg 11.735222654220069 0.19238383695483208
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_9_s_036_v3d.jpg 49.54709828638647 0.6012678521219641
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_12_s_033_v3d.jpg 1.263690569197918 0.601277912966907
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_6_s_031_v3d.jpg 19.78638578429699 0.5969532879535109
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_5_s_003_v3d.jpg 2.588016324072354 0.19288953603245318
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_10_s_028_v3d.jpg 3.790330938474443 0.6100078839808702
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_3_s_046_v3d.jpg 3.076247430782312 0.19214356713928282
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_3_s_036_v3d.jpg 52.18047288486134 0.5866188411600888
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_8_s_083_v3d.jpg 3.213991875268172 0.19100061804056168
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_3_s_025_v3d.jpg 44.23972235105105 0.5951414718292654
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_8_s_069_v3d.jpg 2.784685570506217 0.1899318411014974
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_14_s_030_v3d.jpg 7.6367014281456775 0.1920785780530423
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_4_s_019_v3d.jpg 29.842636269783807 0.1896720197983086
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_14_s_098_v3d.jpg 6.476606051053368 0.1945791149046272
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_9_s_056_v3d.jpg 3.091071308627081 0.18977576005272567
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_2_s_029_v3d.jpg 94.52637874744134 0.5950287629384547
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_2_s_038_v3d.jpg 3.336082615092154 0.19443343509919941
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_5_s_059_v3d.jpg 89.06122164766822 0.5946905049495399
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_12_s_037_v3d.jpg 14.06652199245026 0.6040602948050946
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_7_s_089_v3d.jpg 129.73150473760384 0.5943329450674355
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_7_s_031_v3d.jpg 2.169021791783615 0.19495101599022746
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_11_s_054_v3d.jpg 17.898368044617634 0.5914628501050174
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_14_s_089_v3d.jpg 6.875852501722781 0.6052252550143749
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_10_s_084_v3d.jpg 12.195862656714477 0.5930769687984139
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_10_s_041_v3d.jpg 3.0589953566459647 0.19490217580460012
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_14_s_033_v3d.jpg 14.845495612341322 0.42930300906300545
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_5_s_091_v3d.jpg 3.69287627498398 0.19096175115555525
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_3_s_027_v3d.jpg 113.53557066923008 0.6036879390012473
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_0_s_090_v3d.jpg 4.20116996572263 0.19075918104499578
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_2_s_070_v3d.jpg 1.8006307931385286 0.5949772489257157
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_0_s_009_v3d.jpg 4.954202423824747 0.19351956900209188
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_9_s_012_v3d.jpg 9.774163756275971 0.5976764869410545
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_0_s_008_v3d.jpg 4.13423731587242 0.19100822089239955
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_6_s_080_v3d.jpg 21.76310295712633 0.5951503799296916
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_2_s_068_v3d.jpg 3.9859406733763323 0.19181247102096677
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_13_s_080_v3d.jpg 26.484002477212922 0.6007824339903891
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_10_s_007_v3d.jpg 3.595072549478212 0.19319574907422066
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_1_s_002_v3d.jpg 61.3643775858268 0.5997630970086902
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_11_s_086_v3d.jpg 3.1071319093707728 0.19195170002058148
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_4_s_057_v3d.jpg 77.82639890719314 0.593267573043704
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_3_s_022_v3d.jpg 3.281497873865047 0.1926568509079516
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_12_s_020_v3d.jpg 3.048239549659404 0.6129117631353438
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_9_s_002_v3d.jpg 2.6414928944911313 0.1928652198985219
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_11_s_035_v3d.jpg 1.8586346455126526 0.6007640780881047
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_5_s_037_v3d.jpg 3.1322050350888917 0.19139797217212617
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_10_s_076_v3d.jpg 3.3115266031293835 0.25240551587194204
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_6_s_011_v3d.jpg 2.8114359521043015 0.19707889598794281
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_13_s_005_v3d.jpg 10.258528399774017 0.6035979748703539
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_2_s_060_v3d.jpg 3.8071613423773765 0.19196728197857738
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_9_s_054_v3d.jpg 22.383762002627183 0.6027301270514727
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_11_s_049_v3d.jpg 3.3529262861929423 0.19812780618667603
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_6_s_055_v3d.jpg 114.27862233687709 0.6033084969967604
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_8_s_081_v3d.jpg 2.969861837951105 0.19230513204820454
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_11_s_082_v3d.jpg 6.097947099543611 0.6034155269153416
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_10_s_086_v3d.jpg 12.620286666205788 0.19216880179010332
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_0_s_050_v3d.jpg 57.528160460600056 0.601356339873746
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_4_s_062_v3d.jpg 3.052520410249846 0.19509189995005727
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_4_s_077_v3d.jpg 25.131750668032744 0.594623917946592
+{'step': 1, 'loss': 0.012843794655054808, 'gradient_norm': 0.8614593148231506}
+{'step': 2, 'loss': 0.015782333677634597, 'gradient_norm': 1.0646942853927612}
+{'step': 3, 'loss': 0.048443923122249544, 'gradient_norm': 2.3772740364074707}
+{'step': 4, 'loss': 0.008694050600752234, 'gradient_norm': 0.6017287969589233}
+{'step': 5, 'loss': 0.01861525676213205, 'gradient_norm': 1.1731770038604736}
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_7_s_021_v3d.jpg 3.2286658142696507 0.021468526916578412
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_8_s_007_v3d.jpg 32.3374148440742 0.1773174691479653
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_14_s_041_v3d.jpg 30.889188228762343 0.17059586592949927
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_1_s_035_v3d.jpg 25.687920066488473 0.18071331596001983
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_1_s_049_v3d.jpg 4.14531368717517 0.024892323184758425
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_12_s_071_v3d.jpg 4.212851535598152 0.02139928680844605
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_13_s_035_v3d.jpg 11.548656646011011 0.022579706041142344
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_9_s_036_v3d.jpg 50.27555728715331 0.16874554916284978
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_12_s_033_v3d.jpg 1.2636883348299124 0.1788650481030345
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_6_s_031_v3d.jpg 19.78638578429699 0.17451112298294902
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_5_s_003_v3d.jpg 2.58223164206166 0.024796183919534087
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_10_s_028_v3d.jpg 3.535698709934953 0.17150303605012596
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_3_s_046_v3d.jpg 3.076247430782312 0.020909196930006146
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_3_s_036_v3d.jpg 48.12244917956031 0.1797313168644905
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_8_s_083_v3d.jpg 3.213991875268172 0.025007873075082898
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_3_s_025_v3d.jpg 43.39629032467291 0.16963806794956326
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_8_s_069_v3d.jpg 2.784680683727814 0.02119150711223483
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_14_s_030_v3d.jpg 7.636703264246131 0.022058345843106508
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_4_s_019_v3d.jpg 29.86173712679373 0.021067467983812094
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_14_s_098_v3d.jpg 6.476606051053368 0.022492666030302644
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_9_s_056_v3d.jpg 3.130615107621169 0.022857765899971128
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_2_s_029_v3d.jpg 85.44963997339848 0.16815292998217046
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_2_s_038_v3d.jpg 3.336082615092154 0.022557676071301103
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_5_s_059_v3d.jpg 44.89311844546167 0.1756422221660614
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_12_s_037_v3d.jpg 32.53712507861155 0.17139351600781083
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_7_s_089_v3d.jpg 140.3617445445242 0.18623676104471087
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_7_s_031_v3d.jpg 2.169021791783615 0.02092189691029489
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_11_s_054_v3d.jpg 17.898368044617634 0.16891631903126836
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_14_s_089_v3d.jpg 5.313527288172883 0.17484072200022638
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_10_s_084_v3d.jpg 12.195862656714477 0.17375615518540144
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_10_s_041_v3d.jpg 3.090218747772284 0.025170583045110106
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_14_s_033_v3d.jpg 14.395348829901101 0.08963877405039966
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_5_s_091_v3d.jpg 3.69287627498398 0.021136708091944456
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_3_s_027_v3d.jpg 113.53557066923008 0.1745333329308778
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_0_s_090_v3d.jpg 4.20116996572263 0.024054734967648983
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_2_s_070_v3d.jpg 2.541395443320634 0.1748934229835868
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_0_s_009_v3d.jpg 4.954202423824747 0.02089865691959858
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_9_s_012_v3d.jpg 5.065616993222727 0.17382617387920618
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_0_s_008_v3d.jpg 4.135563121776246 0.020937788067385554
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_6_s_080_v3d.jpg 21.76310295712633 0.16910244897007942
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_2_s_068_v3d.jpg 3.977820886019787 0.022564296144992113
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_13_s_080_v3d.jpg 44.430738569299834 0.17790508014149964
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_10_s_007_v3d.jpg 3.5534507557860517 0.02102245786227286
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_1_s_002_v3d.jpg 8.736750470964646 0.17334436485543847
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_11_s_086_v3d.jpg 3.107133687231053 0.02359964489005506
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_4_s_057_v3d.jpg 60.072396565379094 0.1770518501289189
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_3_s_022_v3d.jpg 3.281497193785591 0.02104583801701665
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_12_s_020_v3d.jpg 3.048239549659404 0.17941312794573605
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_9_s_002_v3d.jpg 2.6235471577313665 0.021124417893588543
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_11_s_035_v3d.jpg 2.5323870698613042 0.1743251639418304
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_5_s_037_v3d.jpg 3.1477065715602053 0.020981607027351856
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_10_s_076_v3d.jpg 3.2692797295633045 0.05341503280214965
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_6_s_011_v3d.jpg 2.8114359521043015 0.025416332995519042
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_13_s_005_v3d.jpg 10.258528399774017 0.1692563290707767
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_2_s_060_v3d.jpg 3.8071613423773765 0.020971937105059624
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_9_s_054_v3d.jpg 22.383762002627183 0.1807256368920207
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_11_s_049_v3d.jpg 3.6258103737125733 0.02386754401959479
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_6_s_055_v3d.jpg 40.988161630112906 0.16861955006606877
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_8_s_081_v3d.jpg 2.9642452010948546 0.02089473814703524
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_11_s_082_v3d.jpg 2.616526155355336 0.1770495509263128
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_10_s_086_v3d.jpg 12.628134691377776 0.021058627869933844
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_0_s_050_v3d.jpg 48.18330421899882 0.17411310505121946
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_4_s_062_v3d.jpg 3.052520410249846 0.02347305486910045
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_4_s_077_v3d.jpg 33.22665969194817 0.16810981114394963
+{'step': 6, 'loss': 0.018754283781163394, 'gradient_norm': 1.0829828977584839}
+{'step': 7, 'loss': 0.01329640398034826, 'gradient_norm': 0.8346026539802551}
+{'step': 8, 'loss': 0.01205858332104981, 'gradient_norm': 0.7039948105812073}
+{'step': 9, 'loss': 0.024159793014405295, 'gradient_norm': 1.5183407068252563}
+{'step': 10, 'loss': 0.030784819915425032, 'gradient_norm': 2.0751733779907227}
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_7_s_021_v3d.jpg 3.207842903914511 0.021552046993747354
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_8_s_007_v3d.jpg 62.46071337028353 0.18083264818415046
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_14_s_041_v3d.jpg 31.00200167487104 0.1742808949202299
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_1_s_035_v3d.jpg 25.687920066488473 0.1725692469626665
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_1_s_049_v3d.jpg 4.053205814036291 0.0212452479172498
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_12_s_071_v3d.jpg 4.635349986163928 0.022132905898615718
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_13_s_035_v3d.jpg 11.606444449473607 0.022776804864406586
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_9_s_036_v3d.jpg 8.018066716550774 0.17620817199349403
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_12_s_033_v3d.jpg 2.208935107133037 0.17852338985539973
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_6_s_031_v3d.jpg 22.61052595861786 0.18145491695031524
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_5_s_003_v3d.jpg 2.58223164206166 0.022464135894551873
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_10_s_028_v3d.jpg 3.0211260479584734 0.1775817610323429
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_3_s_046_v3d.jpg 3.076247430782312 0.021168758161365986
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_3_s_036_v3d.jpg 48.12244917956031 0.17189851705916226
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_8_s_083_v3d.jpg 3.213991875268172 0.021231546998023987
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_3_s_025_v3d.jpg 66.17810746404773 0.17344268504530191
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_8_s_069_v3d.jpg 2.778935676773278 0.023223415948450565
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_14_s_030_v3d.jpg 7.582457401144826 0.026729492004960775
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_4_s_019_v3d.jpg 29.86173712679373 0.02111258707009256
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_14_s_098_v3d.jpg 6.476606051053368 0.022505566012114286
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_9_s_056_v3d.jpg 3.087197770613835 0.02099757781252265
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_2_s_029_v3d.jpg 85.44963997339848 0.16915817116387188
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_2_s_038_v3d.jpg 3.3644992999742116 0.02265486610122025
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_5_s_059_v3d.jpg 80.30518755275492 0.18345186510123312
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_12_s_037_v3d.jpg 14.06652199245026 0.1724526269827038
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_7_s_089_v3d.jpg 140.3617445445242 0.17206896701827645
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_7_s_031_v3d.jpg 2.2003654361121434 0.021217826986685395
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_11_s_054_v3d.jpg 11.047976085658796 0.17974065896123648
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_14_s_089_v3d.jpg 5.118092682838251 0.17211357806809247
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_10_s_084_v3d.jpg 11.587885639825718 0.18155961693264544
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_10_s_041_v3d.jpg 3.0524115595787467 0.02245813701301813
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_14_s_033_v3d.jpg 12.239846101774662 0.11650782590731978
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_5_s_091_v3d.jpg 3.69287627498398 0.021279197884723544
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_3_s_027_v3d.jpg 113.53557066923008 0.17412059498019516
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_0_s_090_v3d.jpg 4.20116996572263 0.021174937020987272
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_2_s_070_v3d.jpg 1.485610162243021 0.17324094590730965
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_0_s_009_v3d.jpg 4.7564263223883545 0.02113825688138604
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_9_s_012_v3d.jpg 61.7483141002886 0.17636554292403162
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_0_s_008_v3d.jpg 4.135973894234783 0.021010778145864606
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_6_s_080_v3d.jpg 21.76310295712633 0.17251956718973815
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_2_s_068_v3d.jpg 3.9742349256992178 0.02398762502707541
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_13_s_080_v3d.jpg 26.484002477212922 0.17644279287196696
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_10_s_007_v3d.jpg 3.5534507557860517 0.02116938796825707
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_1_s_002_v3d.jpg 5.320094257759036 0.17379133612848818
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_11_s_086_v3d.jpg 3.107133687231053 0.02095647808164358
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_4_s_057_v3d.jpg 48.102226768857854 0.16999862994998693
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_3_s_022_v3d.jpg 3.259943830345919 0.021549626952037215
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_12_s_020_v3d.jpg 2.738704059747261 0.18319084588438272
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_9_s_002_v3d.jpg 2.6447041052710736 0.021462457021698356
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_11_s_035_v3d.jpg 1.7085205672524906 0.18051905906759202
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_5_s_037_v3d.jpg 3.1477065715602053 0.02539687301032245
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_10_s_076_v3d.jpg 3.496155539951579 0.046716181095689535
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_6_s_011_v3d.jpg 2.8114359521043015 0.022266995860263705
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_13_s_005_v3d.jpg 47.53545793775339 0.1706968687940389
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_2_s_060_v3d.jpg 3.8071613423773765 0.021070197923108935
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_9_s_054_v3d.jpg 55.38546732942317 0.17272832803428173
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_11_s_049_v3d.jpg 3.3529177060310777 0.021293637109920382
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_6_s_055_v3d.jpg 114.27862233687709 0.17434626608155668
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_8_s_081_v3d.jpg 2.9642452010948546 0.022937666159123182
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_11_s_082_v3d.jpg 3.8241462356731115 0.17483858484774828
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_10_s_086_v3d.jpg 12.603013521399866 0.021222558105364442
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_0_s_050_v3d.jpg 56.24396655659905 0.18493487499654293
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_4_s_062_v3d.jpg 3.052520410249846 0.02269542613066733
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_4_s_077_v3d.jpg 33.22665969194817 0.16845493204891682
+{'step': 11, 'loss': 0.012796382885426283, 'gradient_norm': 0.7360147833824158}
+{'step': 12, 'loss': 0.009830200346186757, 'gradient_norm': 0.6034083962440491}
+{'step': 13, 'loss': 0.015534140868112445, 'gradient_norm': 0.901047945022583}
+{'step': 14, 'loss': 0.00830927980132401, 'gradient_norm': 0.5135086178779602}
+{'step': 15, 'loss': 0.06673316447995603, 'gradient_norm': 3.2190685272216797}
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_7_s_021_v3d.jpg 3.207842903914511 0.0216560170520097
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_8_s_007_v3d.jpg 32.30738962711935 0.17121334979310632
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_14_s_041_v3d.jpg 31.900837296401125 0.175283475080505
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_1_s_035_v3d.jpg 25.687920066488473 0.17378738708794117
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_1_s_049_v3d.jpg 4.041479071287237 0.021342346910387278
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_12_s_071_v3d.jpg 4.022122361829923 0.021853327052667737
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_13_s_035_v3d.jpg 11.831267385547397 0.022718336200341582
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_9_s_036_v3d.jpg 8.018066716550774 0.18521165498532355
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_12_s_033_v3d.jpg 3.4986753042515084 0.1768260640092194
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_6_s_031_v3d.jpg 19.33594994951301 0.1737311170436442
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_5_s_003_v3d.jpg 2.5836744428147016 0.021533716935664415
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_10_s_028_v3d.jpg 3.861244332471578 0.17616390390321612
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_3_s_046_v3d.jpg 3.076247430782312 0.023206406040117145
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_3_s_036_v3d.jpg 48.12244917956031 0.17339810798875988
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_8_s_083_v3d.jpg 3.213991875268172 0.02154563693329692
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_3_s_025_v3d.jpg 66.17810746404773 0.1823846681509167
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_8_s_069_v3d.jpg 2.778935676773278 0.022401286056265235
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_14_s_030_v3d.jpg 8.938989147603952 0.08101023477502167
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_4_s_019_v3d.jpg 29.86173712679373 0.021135957911610603
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_14_s_098_v3d.jpg 5.886555619649181 0.022846265928819776
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_9_s_056_v3d.jpg 3.087197770613835 0.021314276847988367
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_2_s_029_v3d.jpg 65.93196100835151 0.17370201693847775
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_2_s_038_v3d.jpg 3.3580548053425368 0.021249877056106925
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_5_s_059_v3d.jpg 15.864420845237898 0.17204889911226928
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_12_s_037_v3d.jpg 10.756455398962439 0.17902705213055015
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_7_s_089_v3d.jpg 31.186742825758326 0.1730213980190456
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_7_s_031_v3d.jpg 2.1738915088561965 0.023200565949082375
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_11_s_054_v3d.jpg 51.99040109866151 0.18096961895935237
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_14_s_089_v3d.jpg 5.796312889869336 0.17284210794605315
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_10_s_084_v3d.jpg 14.885226200168097 0.17248759884387255
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_10_s_041_v3d.jpg 3.0524115595787467 0.02116720797494054
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_14_s_033_v3d.jpg 13.79340053150246 0.09370122198015451
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_5_s_091_v3d.jpg 3.69287627498398 0.02307530608959496
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_3_s_027_v3d.jpg 113.53557066923008 0.17496475600637496
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_0_s_090_v3d.jpg 4.184375462339062 0.021231876919046044
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_2_s_070_v3d.jpg 2.0611547881593197 0.18053500005044043
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_0_s_009_v3d.jpg 4.677655391910805 0.023044136120006442
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_9_s_012_v3d.jpg 5.065663377117659 0.17238848889246583
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_0_s_008_v3d.jpg 4.151310606931125 0.02121814782731235
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_6_s_080_v3d.jpg 37.40012991997324 0.17306981794536114
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_2_s_068_v3d.jpg 3.9742349256992178 0.021377528086304665
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_13_s_080_v3d.jpg 26.484002477212922 0.17480526701547205
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_10_s_007_v3d.jpg 3.5534507557860517 0.022684375988319516
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_1_s_002_v3d.jpg 45.94006683570069 0.17260797903873026
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_11_s_086_v3d.jpg 3.094518427895844 0.02120527788065374
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_4_s_057_v3d.jpg 79.82429482062798 0.18018637993372977
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_3_s_022_v3d.jpg 3.266020882317168 0.022091075778007507
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_12_s_020_v3d.jpg 2.738704059747261 0.17881338205188513
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_9_s_002_v3d.jpg 2.6447041052710736 0.021169118117541075
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_11_s_035_v3d.jpg 2.9402480328474994 0.1770575048867613
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_5_s_037_v3d.jpg 3.1367322188567304 0.02126976801082492
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_10_s_076_v3d.jpg 3.9744692556153836 0.044981713173910975
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_6_s_011_v3d.jpg 2.8114359521043015 0.021452576853334904
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_13_s_005_v3d.jpg 43.89716919020164 0.1779220229946077
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_2_s_060_v3d.jpg 3.804537933901794 0.021208557998761535
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_9_s_054_v3d.jpg 59.41429969061809 0.17106120102107525
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_11_s_049_v3d.jpg 3.564752207871285 0.021668907953426242
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_6_s_055_v3d.jpg 39.730704021348686 0.18234699894674122
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_8_s_081_v3d.jpg 2.942157072705956 0.021310047945007682
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_11_s_082_v3d.jpg 4.218900930205564 0.11091937380842865
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_10_s_086_v3d.jpg 12.603013521399866 0.021332908188924193
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_0_s_050_v3d.jpg 97.32105673422029 0.17367810779251158
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_4_s_062_v3d.jpg 3.008614286910897 0.021335097029805183
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_4_s_077_v3d.jpg 69.53050981904121 0.17255264008417726
+{'step': 16, 'loss': 0.008084928151220083, 'gradient_norm': 0.5361288189888}
+{'step': 17, 'loss': 0.009947296930477023, 'gradient_norm': 0.662004292011261}
+{'step': 18, 'loss': 0.03434569691307843, 'gradient_norm': 1.6971932649612427}
+{'step': 19, 'loss': 0.005393868952523917, 'gradient_norm': 0.3636448383331299}
+{'step': 20, 'loss': 0.012270005652680993, 'gradient_norm': 0.7771637439727783}
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_7_s_021_v3d.jpg 3.2080934053352372 0.02155434782616794
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_8_s_007_v3d.jpg 32.30738962711935 0.1723218101542443
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_14_s_041_v3d.jpg 31.927479828979813 0.18119701114483178
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_1_s_035_v3d.jpg 25.687920066488473 0.17446849797852337
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_1_s_049_v3d.jpg 4.041479071287237 0.021343427011743188
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_12_s_071_v3d.jpg 4.710728532732334 0.021872306941077113
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_13_s_035_v3d.jpg 11.831267385547397 0.022776297060772777
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_9_s_036_v3d.jpg 8.018066716550774 0.17323385900817811
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_12_s_033_v3d.jpg 4.67899075419035 0.17987199290655553
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_6_s_031_v3d.jpg 25.387997874967432 0.17486137710511684
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_5_s_003_v3d.jpg 2.5821471159616793 0.021523608127608895
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_10_s_028_v3d.jpg 4.176858318603422 0.18102958099916577
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_3_s_046_v3d.jpg 3.076247430782312 0.02380343503318727
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_3_s_036_v3d.jpg 48.12244917956031 0.17122415197081864
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_8_s_083_v3d.jpg 3.228703467882181 0.02111673797480762
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_3_s_025_v3d.jpg 66.17810746404773 0.17371470900252461
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_8_s_069_v3d.jpg 2.778935676773278 0.021209446946159005
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_14_s_030_v3d.jpg 8.938989147603952 0.04372388403862715
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_4_s_019_v3d.jpg 29.86173712679373 0.021157787879928946
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_14_s_098_v3d.jpg 12.82481950410678 0.02279935614205897
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_9_s_056_v3d.jpg 3.087197770613835 0.021249087993055582
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_2_s_029_v3d.jpg 69.21127359378389 0.17752100504003465
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_2_s_038_v3d.jpg 3.3580548053425368 0.020907178055495024
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_5_s_059_v3d.jpg 15.864420845237898 0.17016006307676435
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_12_s_037_v3d.jpg 10.756455398962439 0.1855822168290615
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_7_s_089_v3d.jpg 31.186742825758326 0.1704550830181688
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_7_s_031_v3d.jpg 2.1738915088561965 0.027865770971402526
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_11_s_054_v3d.jpg 18.27811517096069 0.17332228901796043
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_14_s_089_v3d.jpg 7.097592755555832 0.17872876394540071
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_10_s_084_v3d.jpg 3.2108874335961226 0.17360435891896486
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_10_s_041_v3d.jpg 3.0552759237497273 0.021193878026679158
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_14_s_033_v3d.jpg 15.235816119189321 0.09230614406988025
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_5_s_091_v3d.jpg 3.69287627498398 0.022597956005483866
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_3_s_027_v3d.jpg 78.86130359862103 0.18164497101679444
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_0_s_090_v3d.jpg 4.184375462339062 0.021220657974481583
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_2_s_070_v3d.jpg 2.347936033643744 0.17450794903561473
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_0_s_009_v3d.jpg 4.844511069184533 0.021511567989364266
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_9_s_012_v3d.jpg 5.065663377117659 0.17163131199777126
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_0_s_008_v3d.jpg 4.151310606931125 0.02295745606534183
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_6_s_080_v3d.jpg 37.40012991997324 0.1753172769676894
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_2_s_068_v3d.jpg 3.975715889595097 0.021271267905831337
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_13_s_080_v3d.jpg 26.484002477212922 0.1720584810245782
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_14_10_s_007_v3d.jpg 3.5534507557860517 0.022684727096930146
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_1_s_002_v3d.jpg 40.72775768549726 0.1786625438835472
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_11_s_086_v3d.jpg 3.0883567460529884 0.02129800687544048
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_4_s_057_v3d.jpg 97.88496828194144 0.17205322091467679
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_3_s_022_v3d.jpg 3.266016174545336 0.02319255587644875
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_12_s_020_v3d.jpg 2.738704059747261 0.17746502510271966
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_9_s_002_v3d.jpg 2.630223358905933 0.022797977086156607
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_11_s_035_v3d.jpg 2.813088024124604 0.18225780013017356
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_5_s_037_v3d.jpg 3.1367322188567304 0.0213714970741421
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_10_s_076_v3d.jpg 4.0186994175468325 0.04484367300756276
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_6_s_011_v3d.jpg 2.8121587124635936 0.021421537967398763
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_13_s_005_v3d.jpg 43.89716919020164 0.19095739210024476
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_2_s_060_v3d.jpg 3.826200885683331 0.021183997858315706
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_12_9_s_054_v3d.jpg 59.41429969061809 0.17088985303416848
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_11_s_049_v3d.jpg 3.564752207871285 0.021216388093307614
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_6_s_055_v3d.jpg 39.730704021348686 0.17266904097050428
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_8_s_081_v3d.jpg 2.9223895623562974 0.021025408059358597
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_11_s_082_v3d.jpg 2.564829347439603 0.18146415217779577
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_12_10_s_086_v3d.jpg 12.603013521399866 0.02211738796904683
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_14_0_s_050_v3d.jpg 97.32105673422029 0.17437356896698475
+eval Taipei Bearing_UAV_90K/cityb/uav_254k_36bc_b15_s100/blk_13_4_s_062_v3d.jpg 3.0878541393611867 0.021238418063148856
+eval Tokyo Bearing_UAV_90K/citya/uav_254k_34bc_b15_s100/blk_13_4_s_077_v3d.jpg 69.53050981904121 0.18397156894207

@@ -1,0 +1,41 @@
+pipeline fixed_angle0 0 public
+pipeline fixed_angle0 0 old_finetuned_step100
+pipeline fixed_angle0 1 old_finetuned_step100
+pipeline fixed_angle0 1 public
+pipeline fixed_angle0 2 public
+pipeline fixed_angle0 2 old_finetuned_step100
+pipeline fixed_angle0 3 old_finetuned_step100
+pipeline fixed_angle0 3 public
+pipeline fixed_angle0 4 public
+pipeline fixed_angle0 4 old_finetuned_step100
+pipeline adaptive 0 public
+pipeline adaptive 0 old_finetuned_step100
+pipeline adaptive 1 old_finetuned_step100
+pipeline adaptive 1 public
+pipeline adaptive 2 public
+pipeline adaptive 2 old_finetuned_step100
+pipeline adaptive 3 old_finetuned_step100
+pipeline adaptive 3 public
+pipeline adaptive 4 public
+pipeline adaptive 4 old_finetuned_step100
+CUDA compute matcher_only 0 public
+CUDA compute matcher_only 0 old_finetuned_step100
+CUDA compute matcher_only 1 old_finetuned_step100
+CUDA compute matcher_only 1 public
+CUDA compute matcher_only 2 public
+CUDA compute matcher_only 2 old_finetuned_step100
+CUDA compute matcher_only 3 old_finetuned_step100
+CUDA compute matcher_only 3 public
+CUDA compute matcher_only 4 public
+CUDA compute matcher_only 4 old_finetuned_step100
+CUDA compute detector_descriptor_pair 0 public
+CUDA compute detector_descriptor_pair 0 old_finetuned_step100
+CUDA compute detector_descriptor_pair 1 old_finetuned_step100
+CUDA compute detector_descriptor_pair 1 public
+CUDA compute detector_descriptor_pair 2 public
+CUDA compute detector_descriptor_pair 2 old_finetuned_step100
+CUDA compute detector_descriptor_pair 3 old_finetuned_step100
+CUDA compute detector_descriptor_pair 3 public
+CUDA compute detector_descriptor_pair 4 public
+CUDA compute detector_descriptor_pair 4 old_finetuned_step100
+DONE {'delta_total_s': 0.00192034020437859, 'search_count_component_s': 0.0, 'per_angle_cost_component_s': 0.0019203402043786316, 'identity': 'delta = (angles_ft-angles_public)*cost_public + angles_ft*(cost_ft-cost_public)', 'limitation': 'Descriptive aggregate decomposition, not causal attribution. Per-angle cost also contains preprocessing, transfers, geometry and Python overhead. Pure matcher CUDA measurements are separate.'}
