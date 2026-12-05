@@ -1,0 +1,3 @@
+r4_recoveries,wide_steps,mode,protocol,segments,steps,wall_s,r4_calls,median_m,final_m,map_coverage,delta_time_s,delta_final_m
+0,0,r1,continuous,1,89,38.46811644500008,0,12.38490300859024,5.50192256869004,1.0,0.0,0.0
+0,8,r1_r4,continuous,1,89,128.51609674199997,20,12.38490300859024,5.50192256869004,1.0,90.0479802969999,0.0
